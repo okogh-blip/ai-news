@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AIニュース</title>
+<meta name="claude:search" content="国内外のAIニュース記事とX(旧Twitter)の注目ポスト・X記事、海外でバズったポストの日本語訳を一か所にまとめて読めるニュースリーダー。記事はアプリ内の詳細画面でClaudeの解説を読み、その話題について質問できる。ニュース・X・海外バズの切り替え、モデル・製品、画像・動画・音楽、企業・市場、規制・安全、研究・活用、国内のカテゴリで絞り込み、キーワード検索、既読管理、あとで読む保存ができる。空色のヘッダーに件数が並び、日付ごとに記事カードが続く。ボタン一つでClaudeがWeb検索して最新の記事とポストを追加する、RSSリーダーやニュースアグリゲーターのようなアプリ。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700&family=Inter:wght@400;600&family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1726);--ink:light-dark(#10223a,#e8f1fa);--mut:light-dark(#4a5d74,#a3b6ca);--line:light-dark(#dde7f0,#1f344d);--band:light-dark(#4fb3e8,#0f2338);--bandink:light-dark(#0b1726,#eaf4fc);--acc:#ff7a1a;--card:light-dark(#ffffff,#10213a);--soft:light-dark(#eaf6fd,#132c47)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,"Noto Sans JP","Hiragino Sans",sans-serif;overflow-x:clip}
+h1,h2,.num{font-family:Outfit,"Noto Sans JP","Hiragino Sans",sans-serif}
+a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 16px}.scroll{overflow-x:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:var(--band);color:var(--bandink);padding:28px 0 18px}
+.top{display:flex;flex-wrap:wrap;gap:16px;align-items:flex-end;justify-content:space-between}
+h1{margin:0;font-size:clamp(34px,7vw,52px);line-height:1.05;font-weight:700}
+.sub{margin:6px 0 0;font-size:15px;opacity:.88}
+#refresh{min-height:48px;padding:0 22px;border:0;border-radius:999px;background:var(--acc);color:#fff;font-weight:600;font-size:16px}
+#refresh:disabled{opacity:.65;cursor:progress}
+.stats{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-top:22px}
+.stat{border-top:2px solid currentColor;padding-top:8px}
+.num{font-size:clamp(28px,6vw,42px);font-weight:700;line-height:1}
+.lbl{font-size:13px;opacity:.88}
+#status{margin:12px 0 0;font-size:14px;min-height:1.5em}
+</style>
+<header>
+<div class="wrap">
+<div class="top">
+<div><h1>AIニュース</h1><p class="sub" id="upd">記事を読み込み中…</p></div>
+<button id="refresh" type="button">最新を取得</button>
+</div>
+<div class="stats">
+<div class="stat"><div class="num" id="sToday">–</div><div class="lbl">今日</div></div>
+<div class="stat"><div class="num" id="sWeek">–</div><div class="lbl">7日間</div></div>
+<div class="stat"><div class="num" id="sX">–</div><div class="lbl">うちX</div></div>
+<div class="stat"><div class="num" id="sUnread">–</div><div class="lbl">未読</div></div>
+<div class="stat"><div class="num" id="sSaved">–</div><div class="lbl">保存</div></div>
+</div>
+<p id="status" role="status"></p>
+</div>
+</header>
+
+<style>
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:10px 0}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.tabs{display:flex;gap:2px;background:var(--soft);border-radius:999px;padding:3px;flex:none}
+.tabs button{border:0;background:none;border-radius:999px;padding:0 14px;min-height:40px;font-size:14px}
+.tabs button[aria-pressed=true]{background:var(--ink);color:var(--bg);font-weight:600}
+#q{flex:1 1 180px;min-height:44px;font-size:16px;padding:0 14px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink)}
+.chips{display:flex;gap:6px;margin-top:10px;padding-bottom:2px}
+.chips button{flex:none;border:1px solid var(--line);background:var(--card);border-radius:999px;min-height:40px;padding:0 13px;font-size:14px;display:flex;align-items:center;gap:6px}
+.chips button[aria-pressed=true]{border-color:var(--ink);background:var(--ink);color:var(--bg);font-weight:600}
+.dot{width:9px;height:9px;border-radius:50%;flex:none;display:inline-block}
+</style>
+<div class="bar">
+<div class="wrap">
+<div class="row">
+<div class="tabs" role="group" aria-label="表示">
+<button type="button" data-tab="all" aria-pressed="true">すべて</button>
+<button type="button" data-tab="unread" aria-pressed="false">未読</button>
+<button type="button" data-tab="saved" aria-pressed="false">保存</button>
+</div>
+<div class="tabs" role="group" aria-label="種類">
+<button type="button" data-kind="all" aria-pressed="true">両方</button>
+<button type="button" data-kind="news" aria-pressed="false">ニュース</button>
+<button type="button" data-kind="x" aria-pressed="false">X</button>
+<button type="button" data-kind="buzz" aria-pressed="false">海外バズ</button>
+</div>
+<input id="q" type="search" placeholder="キーワードで検索(例: Gemini、動画)" aria-label="キーワード検索">
+</div>
+<div class="chips scroll" id="chips" role="group" aria-label="カテゴリ"></div>
+</div>
+</div>
+
+<style>
+main{padding:4px 0 40px}
+.day{margin:28px 0 10px;font-size:22px;line-height:1.2;display:flex;gap:10px;align-items:baseline}
+.day small{font:400 13px Inter,"Noto Sans JP",sans-serif;color:var(--mut)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;gap:6px}
+.card.read{opacity:.55}
+.hero{grid-column:1/-1;background:var(--soft);border-color:transparent;padding:18px 20px}
+.hero h3{font-size:clamp(20px,3.2vw,26px)}
+.meta{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:13px;color:var(--mut);align-items:center}
+.cat{display:inline-flex;align-items:center;gap:6px;color:var(--ink);font-weight:600}
+.xb{display:inline-grid;place-items:center;width:20px;height:20px;border-radius:5px;background:var(--ink);color:var(--bg);font:700 12px/1 Inter,sans-serif}
+.who{display:inline-flex;align-items:center;gap:6px;color:var(--ink)}
+.views{color:var(--acc);font-weight:600}
+.ja{background:var(--soft);border-radius:10px;padding:10px 12px;font-size:15px;line-height:1.65;color:var(--ink)}
+.ja b{display:block;font-size:12px;color:var(--mut);margin-bottom:2px}
+.card .why{font-size:14px}
+.card h3{margin:0;font-size:17px;line-height:1.45}
+.card{cursor:pointer}
+.tl{background:none;border:0;padding:0;margin:0;text-align:start;font:inherit;color:inherit;line-height:inherit;cursor:pointer}
+.tl:hover{text-decoration:underline}
+.card p{margin:0;font-size:15px;color:var(--mut)}
+.act{display:flex;gap:6px;margin-top:auto;padding-top:6px}
+.act button{border:1px solid var(--line);background:none;border-radius:10px;min-height:40px;padding:0 12px;font-size:14px}
+.act button[aria-pressed=true]{border-color:var(--acc);color:var(--acc);font-weight:600}
+.empty{padding:56px 0;text-align:center;color:var(--mut)}
+footer{border-top:1px solid var(--line);padding:20px 0 36px;font-size:13px;color:var(--mut)}
+footer p{margin:0 0 6px;max-width:70ch}
+</style>
+<main class="wrap"><div id="list"><p class="empty">記事を読み込み中…</p></div></main>
+
+<style>
+body.lock{overflow:hidden}
+#sheet{position:fixed;inset:0;z-index:30;background:var(--bg);overflow-y:auto;overscroll-behavior:contain}
+#sheet[hidden]{display:none}
+.shbar{position:sticky;top:0;z-index:1;background:var(--bg);border-bottom:1px solid var(--line)}
+.shbar .in{max-width:760px;margin:0 auto;padding:8px 16px;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.shbar button{min-height:44px;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:0 16px;font-size:15px}
+.shbar button[aria-pressed=true]{border-color:var(--acc);color:var(--acc);font-weight:600}
+.shbody{max-width:760px;margin:0 auto;padding:18px 16px 64px}
+#shTitle{font-size:clamp(24px,5vw,32px);line-height:1.3;margin:10px 0 12px}
+.lead{font-size:17px;margin:14px 0 0}
+.sec{font-size:20px;line-height:1.3;margin:28px 0 6px;padding-top:18px;border-top:1px solid var(--line)}
+.prose h3{font-size:16px;margin:18px 0 4px}
+.prose p,.prose li{font-size:16px}.prose p{margin:4px 0}
+.prose ul{padding-inline-start:1.2em;margin:4px 0}
+.mut{color:var(--mut);font-size:15px}
+.pri{min-height:44px;border:0;border-radius:999px;background:var(--acc);color:#fff;font-weight:600;padding:0 22px;font-size:15px;margin-top:8px}
+.ghost{min-height:40px;border:1px solid var(--line);background:none;border-radius:10px;padding:0 14px;font-size:14px;margin-top:14px}
+.srcd{margin-top:14px;font-size:14px;color:var(--mut)}.srcd summary{cursor:pointer;min-height:32px}
+.srcs{padding-inline-start:1.2em;margin:6px 0;font-size:14px}.srcs a{color:var(--mut);overflow-wrap:anywhere}
+.q{background:var(--ink);color:var(--bg);border-radius:16px 16px 4px 16px;padding:10px 14px;margin:14px 0 6px auto;max-width:85%;width:fit-content}
+.a{background:var(--soft);border-radius:16px 16px 16px 4px;padding:10px 14px;max-width:94%}
+.a.err{color:var(--mut)}
+.sugg{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.sugg button{min-height:40px;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:0 12px;font-size:14px}
+#shForm{display:flex;gap:8px;margin-top:12px}
+#shQ{flex:1;min-height:44px;font-size:16px;padding:0 14px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink)}
+#shForm button{min-height:44px;border:0;border-radius:12px;background:var(--ink);color:var(--bg);padding:0 16px;font-weight:600}
+#shForm button:disabled{opacity:.5}
+.orig{margin-top:32px;font-size:13px;color:var(--mut)}.orig a{color:var(--mut)}
+</style>
+<div id="sheet" hidden role="dialog" aria-modal="true" aria-labelledby="shTitle">
+<div class="shbar"><div class="in"><button type="button" id="shBack">← 一覧へ</button><button type="button" id="shSave" aria-pressed="false">あとで読む</button></div></div>
+<div class="shbody">
+<div class="meta" id="shMeta"></div>
+<h2 id="shTitle"></h2>
+<div id="shJa"></div>
+<p class="lead" id="shSum"></p>
+<section class="prose" id="shDetail"></section>
+<section>
+<h2 class="sec">この話題について質問</h2>
+<div class="prose" id="shQa"></div>
+<div class="sugg" id="shSugg"><button type="button">もっとかんたんに説明して</button><button type="button">日本への影響は？</button><button type="button">出てくる用語を解説して</button></div>
+<form id="shForm"><input id="shQ" type="text" placeholder="気になることを質問" aria-label="この話題について質問" autocomplete="off"><button type="submit">質問</button></form>
+</section>
+<p class="orig">出典: <a id="shSrc" href="#" target="_blank" rel="noopener"></a></p>
+</div>
+</div>
+<footer><div class="wrap">
+<p>記事をタップするとアプリ内で詳細が開きます。見出し・要約・解説はClaudeが元記事や複数の情報源をもとに日本語で書いたもので、元記事の全文ではありません。解説は記事を取得するときに一緒に作って保存するので、開けばすぐ読めます。解説がまだない記事は、アプリを開いている間に裏で順番に作ります(解説の作成と質問にはあなたの利用枠を使います)。</p>
+<p>記事は毎日7時ごろと18時ごろに自動で追加されます(アプリを開いていなくても更新され、開いている間に届いた記事はそのまま一覧に現れます)。すぐに最新を見たいときは「最新を取得」を押してください。</p>
+<p>「最新を取得」はClaudeがWeb検索して、ニュース記事とXの投稿・X記事を追加します(あなたの利用枠を使います)。Xは検索で見つかる公開ポストに限られ、タイムラインのすべてではありません。「海外バズ」の日本語訳は、英語などの投稿の要点を日本語にしたもので、全文の直訳ではありません。取得するのは、いま選んでいる種類(両方・ニュース・X・海外バズ)の分だけです。既読はこの端末だけ、保存はアカウントに記録されます。</p>
+</div></footer>
+
+<script>
+{
+const CATS=[["all","すべて",""],["model","モデル・製品","#4fb3e8"],["creative","画像・動画・音楽","#e0559b"],["biz","企業・市場","#7c5cff"],["policy","規制・安全","#e5484d"],["research","研究・活用","#12a594"],["jp","国内","#f5a524"]];
+const LABEL={},COLOR={};for(const[k,l,c]of CATS){LABEL[k]=l;COLOR[k]=c}
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const ymd=d=>d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
+const today=()=>ymd(new Date());
+const pd=s=>{const[y,m,d]=String(s).split("-").map(Number);return new Date(y||2000,(m||1)-1,d||1)};
+const WD="日月火水木金土";
+const dayLabel=s=>{const d=pd(s),n=Math.round((pd(today())-d)/864e5),base=`${d.getMonth()+1}月${d.getDate()}日(${WD[d.getDay()]})`;return n===0?["今日",base]:n===1?["昨日",base]:[base,n>1&&n<7?n+"日前":""]};
+const normUrl=u=>String(u).trim().replace(/#.*$/,"").replace(/\/+$/,"");
+const hash=s=>{let h=5381;for(const c of s)h=(Math.imul(h,33)^c.codePointAt(0))>>>0;return "n"+h.toString(36)};
+let items=[],saved=new Set(),read=new Set(),state={cat:"all",tab:"all",kind:"all",q:"",open:""},restored=false,filling=false,fillStarted=false,db=null,uid=null,loaded=false;
+const XRE=/^https:\/\/(?:www\.|mobile\.)?(?:x|twitter)\.com\/([A-Za-z0-9_]{1,15}|i)\/(status|article|trending)\/\d+/i;
+const ls=(k,v)=>{try{if(v===undefined)return JSON.parse(localStorage.getItem(k)||"[]");localStorage.setItem(k,JSON.stringify(v))}catch(e){return[]}};
+read=new Set(ls("ainews-read"));
+const status=t=>{$("status").textContent=t};
+
+$("chips").innerHTML=CATS.map(([k,l,c])=>`<button type="button" data-cat="${k}" aria-pressed="false">${c?`<span class="dot" style="background:${c}"></span>`:""}${l}</button>`).join("");
+
+function stats(){
+  const t=today(),wk=ymd(new Date(Date.now()-6*864e5));
+  $("sToday").textContent=items.filter(i=>i.date===t).length;
+  $("sWeek").textContent=items.filter(i=>i.date>=wk).length;
+  $("sX").textContent=items.filter(i=>i.kind==="x"&&i.date>=wk).length;
+  $("sUnread").textContent=items.filter(i=>!read.has(i.id)).length;
+  $("sSaved").textContent=items.filter(i=>saved.has(i.id)).length;
+  const last=items.reduce((m,i)=>i.added>m?i.added:m,"");
+  if(loaded){const d=last?new Date(last):null,left=items.filter(i=>!i.detail).length;$("upd").textContent=`全${items.length}件`+(d&&!isNaN(d)?` · 最終追加 ${d.getMonth()+1}月${d.getDate()}日 ${String(d.getHours()).padStart(2,"0")}:${String(d.getMinutes()).padStart(2,"0")}`:"")+(left&&filling?` · 解説を準備中(残り${left}件)`:" · 自動更新 毎日7時・18時ごろ")}
+}
+
+function metaHtml(i){
+  const c=LABEL[i.cat]&&i.cat!=="all"?i.cat:"biz";
+  const who=i.kind==="x"?`<span class="who"><span class="xb" aria-label="X">X</span>${esc(i.source)}</span>${i.handle&&i.handle!==i.source?`<span>${esc(i.handle)}</span>`:""}`:`<span>${esc(i.source)}</span>`;
+  const d=pd(i.date);
+  return `<span class="cat"><span class="dot" style="background:${COLOR[c]}"></span>${LABEL[c]}</span>${who}${i.views?`<span class="views">${esc(i.views)}</span>`:""}<span>${d.getMonth()+1}/${d.getDate()}</span>`;
+}
+
+function render(){
+  for(const b of document.querySelectorAll("[data-cat]"))b.setAttribute("aria-pressed",String(b.dataset.cat===state.cat));
+  for(const b of document.querySelectorAll("[data-tab]"))b.setAttribute("aria-pressed",String(b.dataset.tab===state.tab));
+  for(const b of document.querySelectorAll("[data-kind]"))b.setAttribute("aria-pressed",String(b.dataset.kind===state.kind));
+  if($("q").value!==state.q)$("q").value=state.q;
+  stats();
+  if(!loaded)return;
+  const q=state.q.trim().toLowerCase();
+  const list=items.filter(i=>(state.kind==="all"||(state.kind==="buzz"?i.buzz:i.kind===state.kind))&&(state.cat==="all"||i.cat===state.cat)&&(state.tab==="all"||(state.tab==="unread"?!read.has(i.id):saved.has(i.id)))&&(!q||(i.title+" "+i.summary+" "+i.source+" "+i.handle+" "+i.ja).toLowerCase().includes(q)));
+  if(!list.length){$("list").innerHTML=`<p class="empty">${items.length?"条件に合う記事はありません。":"まだ記事がありません。「最新を取得」を押すと集めます。"}</p>`;return}
+  const heroOk=state.cat==="all"&&state.tab==="all"&&(state.kind==="all"||state.kind==="news")&&!q;
+  let html="",cur=null;
+  list.forEach((i,n)=>{
+    if(i.date!==cur){if(cur!==null)html+="</div>";cur=i.date;const[a,b]=dayLabel(cur);html+=`<h2 class="day">${esc(a)} <small>${esc(b)}</small></h2><div class="grid">`}
+    const s=saved.has(i.id),r=read.has(i.id);
+    html+=`<article class="card${r?" read":""}${heroOk&&n===0&&i.kind!=="x"?" hero":""}" data-id="${esc(i.id)}"><div class="meta">${metaHtml(i)}</div><h3><button type="button" class="tl">${esc(i.title)}</button></h3>${i.ja?`<div class="ja"><b>日本語訳(要点)</b>${esc(i.ja)}</div>`:""}<p${i.ja?' class="why"':""}>${esc(i.summary)}</p><div class="act"><button type="button" data-save aria-pressed="${s}">${s?"保存済み":"あとで読む"}</button><button type="button" data-read aria-pressed="${r}">${r?"既読":"既読にする"}</button></div></article>`;
+  });
+  $("list").innerHTML=html+"</div>";
+}
+
+const clean=(x,id)=>{
+  if(!x||typeof x!=="object")return null;
+  let url=normUrl(x.url||"");
+  if(!/^https:\/\//.test(url)||!x.title)return null;
+  const m=url.match(XRE);
+  if(x.kind==="x"&&!m)return null;
+  let handle="",source=String(x.source||"");
+  if(m){
+    url=m[0].replace(/^https:\/\/[^/]+/i,"https://x.com");
+    handle=String(x.handle||"").trim();
+    if(m[1]==="i")handle=handle||"Xのトレンド";else if(!handle.startsWith("@"))handle="@"+(handle||m[1]);
+    source=String(x.author||x.source||handle);
+  }
+  return{id:id||hash(url),kind:m?"x":"news",handle:handle.slice(0,40),buzz:!!(m&&x.buzz),views:String(x.views||"").slice(0,30),ja:String(x.ja||"").slice(0,600),detail:String(x.detail||"").slice(0,5000),dsrc:Array.isArray(x.dsrc)?x.dsrc.filter(s=>/^https:\/\//.test(s?.url||"")).slice(0,10).map(s=>({title:String(s.title||s.url).slice(0,140),url:String(s.url)})):[],title:String(x.title).slice(0,160),summary:String(x.summary||"").slice(0,400),url,source:source.slice(0,60),date:/^\d{4}-\d{2}-\d{2}$/.test(x.date)?x.date:today(),cat:LABEL[x.cat]&&x.cat!=="all"?x.cat:"biz",added:String(x.added||"")};
+};
+const sortItems=()=>items.sort((a,b)=>a.date<b.date?1:a.date>b.date?-1:a.added<b.added?1:a.added>b.added?-1:0);
+
+async function toggleSave(id){
+  const on=!saved.has(id);
+  on?saved.add(id):saved.delete(id);render();
+  if(db&&uid){try{const d=db.doc(`data/users/${uid}/${id}`);on?await d.set({saved:true,at:new Date().toISOString()}):await d.delete()}catch(e){status("保存の記録に失敗しました")}}
+  else ls("ainews-saved",[...saved]);
+}
+
+$("list").addEventListener("click",e=>{
+  const card=e.target.closest(".card");if(!card)return;const id=card.dataset.id;
+  if(e.target.closest("[data-save]"))return toggleSave(id);
+  if(e.target.closest("[data-read]")){read.has(id)?read.delete(id):read.add(id);ls("ainews-read",[...read].slice(-3000));render();return}
+  openSheet(id,true);
+});
+
+/* ---- 詳細画面 ---- */
+let openId=null;const genning=new Map(),errs=new Map(),qa={};
+const lines=t=>{let h="",ul=false;const end=()=>{if(ul){h+="</ul>";ul=false}};
+  for(const raw of String(t||"").split("\n")){const l=raw.trim().replace(/\*\*/g,"");
+    if(!l){end();continue}
+    if(/^#{1,4}\s/.test(l)){end();h+=`<h3>${esc(l.replace(/^#+\s*/,""))}</h3>`;continue}
+    if(/^(?:[-*]\s+|・)/.test(l)){if(!ul){h+="<ul>";ul=true}h+=`<li>${esc(l.replace(/^(?:[-*]\s+|・)/,""))}</li>`;continue}
+    end();h+=`<p>${esc(l)}</p>`}
+  end();return h};
+const srcList=a=>`<ul class="srcs">${a.filter(s=>/^https:\/\//.test(s.url)).map(s=>`<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title||s.url)}</a></li>`).join("")}</ul>`;
+const srcOf=r=>(r?.sources||[]).filter(s=>/^https:\/\//.test(s?.url||"")).slice(0,10).map(s=>({title:String(s.title||s.url).slice(0,140),url:String(s.url)}));
+const why2=e=>e?.code==="rate_limited"?"利用上限に達しました。少し待ってから試してください。":e?.code==="not_granted"?"Claudeへの依頼が許可されていません。":"うまく作れませんでした。もう一度お試しください。";
+const cur=()=>items.find(x=>x.id===openId);
+
+function openSheet(id,auto){
+  const i=items.find(x=>x.id===id);if(!i)return;
+  openId=id;state.open=id;
+  if(!read.has(id)){read.add(id);ls("ainews-read",[...read].slice(-3000))}
+  fillSheet(i);$("sheet").hidden=false;document.body.classList.add("lock");$("sheet").scrollTop=0;$("shBack").focus();
+  if(auto&&!i.detail&&!genning.has(id)&&!errs.has(id))makeDetail(i);
+  render();
+}
+function closeSheet(){
+  const id=openId;openId=null;state.open="";$("sheet").hidden=true;document.body.classList.remove("lock");render();
+  const el=document.querySelector(`.card[data-id="${CSS.escape(id||"")}"] .tl`);if(el)el.focus();
+}
+function fillSheet(i){
+  $("shMeta").innerHTML=metaHtml(i);
+  $("shTitle").textContent=i.title;
+  $("shJa").innerHTML=i.ja?`<div class="ja"><b>日本語訳(要点)</b>${esc(i.ja)}</div>`:"";
+  $("shSum").textContent=i.summary;
+  const s=saved.has(i.id);$("shSave").textContent=s?"保存済み":"あとで読む";$("shSave").setAttribute("aria-pressed",String(s));
+  $("shSrc").href=i.url;$("shSrc").textContent=`${i.source}${i.kind==="x"?" のポスト":""}(元のページを開く)`;
+  drawDetail(i);drawQa(i);
+}
+function drawDetail(i){
+  const g=genning.get(i.id),box=$("shDetail"),head=`<h2 class="sec">Claudeの解説</h2>`;
+  if(g){box.innerHTML=head+(g.text?lines(g.text):`<p class="mut" role="status">情報源を調べて解説を書いています…</p>`);return}
+  if(i.detail){box.innerHTML=head+lines(i.detail)+(i.dsrc.length?`<details class="srcd"><summary>参考にした情報源(${i.dsrc.length}件)</summary>${srcList(i.dsrc)}</details>`:"")+`<button type="button" class="ghost" data-make>解説を作り直す</button>`;return}
+  box.innerHTML=head+`<p class="mut">${esc(errs.get(i.id)||"まだ解説がありません。")}</p><button type="button" class="pri" data-make>解説を作る</button>`;
+}
+const redraw=id=>{if(openId===id){const i=cur();if(i)drawDetail(i)}};
+const detailPrompt=i=>`あなたはAIニュースをわかりやすく伝える解説者です。次の${i.kind==="x"?"Xのポスト":"ニュース"}について、Web検索で複数の情報源を確かめたうえで、日本語で解説してください。元記事や投稿の文章をそのまま写したり長く引用したりせず、確かめた事実をもとに自分の言葉で書いてください。確かめられないことは推測で埋めず「未確認」と書いてください。
+
+見出し: ${i.title}
+要約: ${i.summary}${i.ja?`\n投稿の要点(日本語訳): ${i.ja}`:""}
+${i.kind==="x"?`投稿者: ${i.source} ${i.handle}`:`媒体: ${i.source}`}
+日付: ${i.date}
+URL: ${i.url}
+
+次の形式のプレーンテキストだけを出力してください(前置きや締めの言葉は不要)。
+## ひとことで
+1〜2文
+## ポイント
+- 3〜5項目
+## 背景
+2〜4文
+## なぜ重要か
+- 2〜3項目
+## 今後の注目点
+- 1〜3項目`;
+async function makeDetail(i){
+  const id=i.id;errs.delete(id);
+  const sample=await window.claude?.use?.("sample");
+  if(!sample){errs.set(id,"この表示ではClaudeに解説を頼めません。claude.aiで開いてください。");redraw(id);return}
+  let web=false;try{web=!!(await sample.limits()).webSearch}catch(e){}
+  genning.set(id,{text:""});redraw(id);
+  try{
+    const r=await sample(detailPrompt(i),{webSearch:web,onText:({text})=>{genning.set(id,{text});redraw(id)}});
+    const upd={detail:String(r.text||"").trim().slice(0,5000),dsrc:srcOf(r),dAt:new Date().toISOString()};
+    genning.delete(id);
+    const it=items.find(x=>x.id===id);if(it)Object.assign(it,upd);
+    if(db){try{await db.doc("news/"+id).update(upd)}catch(e){try{const{id:_,...rest}=it||i;await db.doc("news/"+id).set({...rest,...upd})}catch(e2){}}}
+  }catch(e){genning.delete(id);errs.set(id,why2(e))}
+  redraw(id);
+}
+function drawQa(i){
+  $("shQa").innerHTML=(qa[i.id]||[]).map(t=>`<div class="q">${esc(t.q)}</div><div class="a${t.err?" err":""}">${t.a?lines(t.a):`<p class="mut">考えています…</p>`}${t.src?.length?`<details class="srcd"><summary>情報源(${t.src.length}件)</summary>${srcList(t.src)}</details>`:""}</div>`).join("");
+}
+const ctx=i=>`次のAIニュースについての質問に、日本語でわかりやすく答えてください(長くても400字程度)。必要ならWeb検索で確かめ、分からないことは分からないと書いてください。記事の文章をそのまま写さず、自分の言葉で答えてください。
+見出し: ${i.title}
+要約: ${i.summary}${i.ja?`\n投稿の要点: ${i.ja}`:""}
+媒体/投稿者: ${i.source} ${i.handle||""} / 日付: ${i.date} / URL: ${i.url}${i.detail?`\n解説: ${i.detail.slice(0,1500)}`:""}`;
+async function ask(q){
+  const i=cur();q=q.trim();if(!i||!q)return;
+  const btn=document.querySelector("#shForm button");
+  const sample=await window.claude?.use?.("sample");
+  const h=qa[i.id]||(qa[i.id]=[]),turn={q,a:"",src:[]};h.push(turn);$("shQ").value="";
+  if(!sample){turn.a="この表示ではClaudeに質問できません。";turn.err=true;drawQa(i);return}
+  let web=false;try{web=!!(await sample.limits()).webSearch}catch(e){}
+  btn.disabled=true;drawQa(i);
+  const done=h.filter(t=>t!==turn&&t.a&&!t.err),msgs=[];
+  done.forEach((t,k)=>msgs.push({role:"user",content:(k?"":ctx(i)+"\n\n")+"質問: "+t.q},{role:"assistant",content:t.a}));
+  msgs.push({role:"user",content:(done.length?"":ctx(i)+"\n\n")+"質問: "+q});
+  try{const r=await sample(msgs,{webSearch:web,cache:false,onText:({text})=>{turn.a=text;if(openId===i.id)drawQa(i)}});turn.a=String(r.text||"").trim()||"答えを得られませんでした。";turn.src=srcOf(r)}
+  catch(e){turn.a=why2(e);turn.err=true}
+  btn.disabled=false;if(openId===i.id)drawQa(i);
+}
+$("shBack").addEventListener("click",closeSheet);
+$("shSave").addEventListener("click",async()=>{if(!openId)return;await toggleSave(openId);const i=cur();if(i)fillSheet(i)});
+$("shDetail").addEventListener("click",e=>{if(e.target.closest("[data-make]")){const i=cur();if(i&&!genning.has(i.id))makeDetail(i)}});
+$("shForm").addEventListener("submit",e=>{e.preventDefault();ask($("shQ").value)});
+$("shSugg").addEventListener("click",e=>{const b=e.target.closest("button");if(b)ask(b.textContent)});
+addEventListener("keydown",e=>{if(e.key==="Escape"&&openId)closeSheet()});
+
+/* 解説がまだない記事を、アプリを開いている間に新しい順に1件ずつ作る */
+async function fill(){
+  if(filling)return;
+  const sample=await window.claude?.use?.("sample");
+  if(!sample)return;
+  try{if(!(await sample.limits()).webSearch)return}catch(e){return}
+  filling=true;stats();
+  for(let n=0;n<200;n++){
+    const i=items.find(x=>!x.detail&&!genning.has(x.id)&&!errs.has(x.id));
+    if(!i)break;
+    await makeDetail(i);
+    if(errs.has(i.id))break;
+  }
+  filling=false;stats();
+}
+$("chips").addEventListener("click",e=>{const b=e.target.closest("[data-cat]");if(b){state.cat=b.dataset.cat;render()}});
+document.querySelector(".bar").addEventListener("click",e=>{
+  const b=e.target.closest("[data-tab]");if(b){state.tab=b.dataset.tab;render()}
+  const k=e.target.closest("[data-kind]");if(k){state.kind=k.dataset.kind;render()}
+});
+$("q").addEventListener("input",e=>{state.q=e.target.value;render()});
+
+$("refresh").addEventListener("click",async()=>{
+  const btn=$("refresh");
+  const sample=await window.claude?.use?.("sample");
+  if(!sample){status("この表示ではClaudeに検索を頼めません。claude.aiで開いてください。");return}
+  let lim={};try{lim=await sample.limits()}catch(e){}
+  if(!lim.webSearch){status("Web検索が使えないため、最新記事を取得できません。");return}
+  btn.disabled=true;status("Claudeが最新のAIニュースを検索しています…");
+  const known=items.filter(i=>i.kind!=="x").slice(0,50).map(i=>"- "+i.title).join("\n")||"(なし)";
+  const knownX=items.filter(i=>i.kind==="x").slice(0,40).map(i=>"- "+i.url).join("\n")||"(なし)";
+  const promptX=`今日は${today()}(日本時間)です。Web検索で、X(旧Twitter、x.com)に直近3日以内に投稿されたAI関連の注目ポストやX記事(長文記事)を8件前後探してください。検索語に site:x.com を付けて探してください。
+AI企業や製品の公式アカウント(OpenAI、Google、Anthropic、Meta、Mistralなど)の発表、研究者や開発者の話題になった投稿、日本語でAIニュースを発信しているアカウントの投稿やまとめ記事を、バランスよく含めてください。画像・動画生成AIの話題も入れてください。
+次の投稿は登録済みなので除外してください:
+${knownX}
+
+出力はJSON配列だけにしてください(前後の説明文やコードフェンスは不要)。各要素の形式:
+{"title":"投稿内容を表す日本語の見出し(40字以内。自分の言葉で)","summary":"投稿の要点を日本語で(60〜100字。原文を写さず言い換える)","ja":"英語など日本語以外の投稿のときだけ、投稿の内容を日本語に訳した要点(80〜140字。全文の直訳ではなく自然な日本語で言い換える)。日本語の投稿なら空文字","url":"https://x.com/ユーザー名/status/数字 または https://x.com/ユーザー名/article/数字","author":"アカウントの表示名","handle":"@ユーザー名","date":"投稿日 YYYY-MM-DD","cat":"model|creative|biz|policy|research|jp のどれか","kind":"x"}
+URLが上の形で確かめられない投稿は入れないでください。cat の意味: model=新モデル・製品・機能, creative=画像・動画・音楽などクリエイティブ, biz=企業・資金・市場, policy=規制・訴訟・安全, research=研究・活用事例, jp=日本国内の話題`;
+  const promptB=`今日は${today()}(日本時間)です。Web検索で、海外(主に英語圏)のX(旧Twitter、x.com)で直近3日以内に大きくバズったAI関連のポストを8件前後探してください。検索語に site:x.com を付け、表示回数・いいね・リポストが多い投稿や、Xのトレンドになった話題を優先してください。
+新モデルのデモ、驚きの活用例、AI企業の発表や騒動、安全性をめぐる議論、画像・動画生成の作例などを幅広く含めてください。
+次の投稿は登録済みなので除外してください:
+${knownX}
+
+出力はJSON配列だけにしてください(前後の説明文やコードフェンスは不要)。各要素の形式:
+{"title":"日本語の見出し(40字以内。自分の言葉で)","ja":"投稿の内容を日本語に訳した要点(80〜140字。全文の直訳ではなく、言っていることが伝わる自然な日本語で言い換える)","summary":"なぜ話題になっているか・背景を日本語で(50〜90字)","views":"分かる範囲の反響(例: 表示330万、いいね2.1万)。不明なら空文字","url":"https://x.com/ユーザー名/status/数字 または https://x.com/i/trending/数字","author":"アカウントの表示名","handle":"@ユーザー名","date":"投稿日 YYYY-MM-DD","cat":"model|creative|biz|policy|research|jp のどれか","kind":"x","buzz":true}
+URLが上の形で確かめられない投稿は入れないでください。`;
+  const prompt=`今日は${today()}(日本時間)です。Web検索で、直近3日以内に公開されたAI関連の重要ニュースを12件前後集めてください。
+日本語か英語の媒体から、日本と海外の両方を選んでください。1つの話題を扱う個別の記事を選び、複数の話題を並べた日刊まとめ・ダイジェストのページは避けてください。新モデル・製品、画像/動画/音楽の生成AI、企業・市場の動き、規制・安全、研究・活用事例、日本国内の話題をバランスよく含めてください。
+次の記事は登録済みなので同じ話題は除外してください:
+${known}
+
+出力はJSON配列だけにしてください(前後の説明文やコードフェンスは不要)。各要素の形式:
+{"title":"日本語の見出し(40字以内。自分の言葉で)","summary":"日本語の要約(60〜100字。原文を写さず言い換える)","url":"実在する記事のURL(https)","source":"媒体名","date":"記事の公開日 YYYY-MM-DD","cat":"model|creative|biz|policy|research|jp のどれか"}
+cat の意味: model=新モデル・製品・機能, creative=画像・動画・音楽などクリエイティブ, biz=企業・資金・市場, policy=規制・訴訟・安全, research=研究・活用事例, jp=日本国内の話題`;
+  const have=new Set(items.map(i=>i.id));
+  const DETAIL=`
+
+各要素には、上の項目に加えて次の2つも必ず入れてください(アプリ内で記事を開いたとき、待たずに読めるようにするためです):
+"detail": アプリ内で読む解説。見出しごとに改行(\\n)で区切ったプレーンテキストで、"## ひとことで\\n1〜2文\\n## ポイント\\n- 3〜4項目\\n## 背景\\n1〜3文\\n## なぜ重要か\\n- 1〜2項目\\n## 今後の注目点\\n- 1〜2項目" の形にする。元の文章を写さず、確かめた事実をもとに自分の言葉で書く。確かめられないことは推測せず「未確認」と書く。
+"sources": 確かめた情報源の配列 [{"title":"ページ名","url":"https://..."}](1〜3件)`;
+  const run=async(p,label,isX,isB)=>{
+    const r=await sample(p+DETAIL,{webSearch:true,onText:({text})=>status(`${label}… ${text.length}文字受信`)});
+    const t=String(r.text||""),a=t.indexOf("["),b=t.lastIndexOf("]");
+    if(a<0||b<a)throw new Error("format");
+    const arr=JSON.parse(t.slice(a,b+1));let n=0;
+    for(const x of Array.isArray(arr)?arr:[]){
+      const it=clean({...x,dsrc:x.sources||x.dsrc,kind:isX?"x":x.kind==="x"?"x":"news",buzz:isB||!!x.buzz,added:new Date().toISOString()});
+      if(it&&it.detail)it.dAt=new Date().toISOString();
+      if(!it||have.has(it.id))continue;have.add(it.id);n++;
+      const{id,...doc}=it;
+      if(db){try{await db.doc("news/"+id).set(doc)}catch(e){items.push(it)}}else items.push(it);
+    }
+    if(!db){sortItems();render()}
+    return n;
+  };
+  const why=e=>e?.code==="rate_limited"?"利用上限に達しました":e?.code==="not_granted"?"Claudeへの依頼が許可されていません":"取得に失敗しました";
+  const jobs={news:[["ニュース",prompt,false,false]],x:[["X",promptX,true,false],["海外バズ",promptB,true,true]],buzz:[["海外バズ",promptB,true,true]]};
+  jobs.all=[...jobs.news,...jobs.x];
+  let msg=[];
+  for(const[name,p,isX,isB]of jobs[state.kind]||jobs.all){
+    try{const n=await run(p,`${name}を検索・${isB?"翻訳":"要約"}中`,isX,isB);msg.push(`${name}${n}件`)}
+    catch(e){msg.push(`${name}: ${why(e)}`);if(e?.code==="rate_limited"||e?.code==="not_granted")break}
+  }
+  status(`追加: ${msg.join(" / ")}`);
+  setTimeout(fill,1500);
+  btn.disabled=false;
+});
+
+addEventListener("claude:export",e=>e.detail.setRows("#list",items.map(i=>({"日付":i.date,"種類":i.kind==="x"?"X":"ニュース","カテゴリ":LABEL[i.cat]||"","見出し":i.title,"日本語訳":i.ja,"要約":i.summary,"反響":i.views,"媒体":i.source,"URL":i.url,"既読":read.has(i.id)?"はい":"","保存":saved.has(i.id)?"はい":""}))));
+
+async function boot(){
+  const timer=setTimeout(()=>{if(!loaded)$("upd").textContent="読み込みに時間がかかっています…"},10000);
+  db=await window.claude?.use?.("db");
+  if(!db){clearTimeout(timer);loaded=true;$("upd").textContent="記事の保存先に接続できません(claude.aiにサインインして開いてください)";saved=new Set(ls("ainews-saved"));render();return}
+  db.collection("news").onSnapshot(snap=>{
+    clearTimeout(timer);loaded=true;
+    items=snap.docs.map(d=>{const x=d.data();return clean(x,d.id||hash(normUrl(x.url||"")))}).filter(Boolean);
+    sortItems();render();
+    if(openId){const i=cur();if(i&&!genning.has(openId))drawDetail(i)}
+    else if(state.open&&!restored){restored=true;openSheet(state.open,false)}
+    if(!fillStarted){fillStarted=true;setTimeout(fill,2000)}
+  },()=>{clearTimeout(timer);loaded=true;$("upd").textContent="記事を読み込めませんでした";render()});
+  try{
+    const user=await window.claude?.use?.("user");
+    uid=user?await user.id():null;
+    if(uid)db.collection(`data/users/${uid}`).onSnapshot(s=>{saved=new Set(s.docs.map(d=>d.id));render()});
+    else{saved=new Set(ls("ainews-saved"));render()}
+  }catch(e){saved=new Set(ls("ainews-saved"));render()}
+}
+
+const hot=window.claude?.hot;
+hot?.snapshot?.(()=>state);
+const start=d=>{if(d&&typeof d==="object")for(const k of["cat","tab","kind","q","open"])if(typeof d[k]==="string")state[k]=d[k];render();boot()};
+hot?.ready?hot.ready(start):start(hot?.data??{});
+}
+</script>
+</body>
+</html>

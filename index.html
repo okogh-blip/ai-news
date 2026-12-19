@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>AIニュース</title>
+<meta name="description" content="国内外のAIニュースとXの注目ポスト、海外でバズったポストの日本語訳を、解説付きでまとめて読めるニュースアプリ。">
+<meta name="theme-color" content="#4fb3e8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f2338" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="AIニュース">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700&family=Inter:wght@400;600&family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1726);--ink:light-dark(#10223a,#e8f1fa);--mut:light-dark(#4a5d74,#a3b6ca);--line:light-dark(#dde7f0,#1f344d);--band:light-dark(#4fb3e8,#0f2338);--bandink:light-dark(#0b1726,#eaf4fc);--acc:#ff7a1a;--card:light-dark(#ffffff,#10213a);--soft:light-dark(#eaf6fd,#132c47)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,"Noto Sans JP","Hiragino Sans",sans-serif;overflow-x:clip}
+h1,h2,.num{font-family:Outfit,"Noto Sans JP","Hiragino Sans",sans-serif}
+a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(16px,env(safe-area-inset-right)) 0 max(16px,env(safe-area-inset-left))}.scroll{overflow-x:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:var(--band);color:var(--bandink);padding:calc(28px + env(safe-area-inset-top)) 0 18px}
+.top{display:flex;flex-wrap:wrap;gap:16px;align-items:flex-end;justify-content:space-between}
+h1{margin:0;font-size:clamp(34px,7vw,52px);line-height:1.05;font-weight:700}
+.sub{margin:6px 0 0;font-size:15px;opacity:.88}
+#reload{min-height:48px;padding:0 22px;border:0;border-radius:999px;background:var(--acc);color:#fff;font-weight:600;font-size:16px}
+#reload:disabled{opacity:.65;cursor:progress}
+.stats{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-top:22px}
+.stat{border-top:2px solid currentColor;padding-top:8px}
+.num{font-size:clamp(28px,6vw,42px);font-weight:700;line-height:1}
+.lbl{font-size:13px;opacity:.88}
+#status{margin:12px 0 0;font-size:14px;min-height:1.5em}
+</style>
+<header>
+<div class="wrap">
+<div class="top">
+<div><h1>AIニュース</h1><p class="sub" id="upd">記事を読み込み中…</p></div>
+<button id="reload" type="button">再読み込み</button>
+</div>
+<div class="stats">
+<div class="stat"><div class="num" id="sToday">–</div><div class="lbl">今日</div></div>
+<div class="stat"><div class="num" id="sWeek">–</div><div class="lbl">7日間</div></div>
+<div class="stat"><div class="num" id="sX">–</div><div class="lbl">うちX</div></div>
+<div class="stat"><div class="num" id="sUnread">–</div><div class="lbl">未読</div></div>
+<div class="stat"><div class="num" id="sSaved">–</div><div class="lbl">保存</div></div>
+</div>
+<p id="status" role="status"></p>
+</div>
+</header>
+
+<style>
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:10px 0}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.tabs{display:flex;gap:2px;background:var(--soft);border-radius:999px;padding:3px;flex:none}
+.tabs button{border:0;background:none;border-radius:999px;padding:0 14px;min-height:40px;font-size:14px}
+.tabs button[aria-pressed=true]{background:var(--ink);color:var(--bg);font-weight:600}
+#q{flex:1 1 180px;min-height:44px;font-size:16px;padding:0 14px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink)}
+.chips{display:flex;gap:6px;margin-top:10px;padding-bottom:2px}
+.chips button{flex:none;border:1px solid var(--line);background:var(--card);border-radius:999px;min-height:40px;padding:0 13px;font-size:14px;display:flex;align-items:center;gap:6px}
+.chips button[aria-pressed=true]{border-color:var(--ink);background:var(--ink);color:var(--bg);font-weight:600}
+.dot{width:9px;height:9px;border-radius:50%;flex:none;display:inline-block}
+</style>
+<div class="bar">
+<div class="wrap">
+<div class="row">
+<div class="tabs" role="group" aria-label="表示">
+<button type="button" data-tab="all" aria-pressed="true">すべて</button>
+<button type="button" data-tab="unread" aria-pressed="false">未読</button>
+<button type="button" data-tab="saved" aria-pressed="false">保存</button>
+</div>
+<div class="tabs" role="group" aria-label="種類">
+<button type="button" data-kind="all" aria-pressed="true">両方</button>
+<button type="button" data-kind="news" aria-pressed="false">ニュース</button>
+<button type="button" data-kind="x" aria-pressed="false">X</button>
+<button type="button" data-kind="buzz" aria-pressed="false">海外バズ</button>
+</div>
+<input id="q" type="search" placeholder="キーワードで検索(例: Gemini、動画)" aria-label="キーワード検索">
+</div>
+<div class="chips scroll" id="chips" role="group" aria-label="カテゴリ"></div>
+</div>
+</div>
+
+<style>
+main{padding:4px 0 40px}
+.day{margin:28px 0 10px;font-size:22px;line-height:1.2;display:flex;gap:10px;align-items:baseline}
+.day small{font:400 13px Inter,"Noto Sans JP",sans-serif;color:var(--mut)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;gap:6px;cursor:pointer}
+.card.read{opacity:.55}
+.hero{grid-column:1/-1;background:var(--soft);border-color:transparent;padding:18px 20px}
+.hero h3{font-size:clamp(20px,3.2vw,26px)}
+.meta{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:13px;color:var(--mut);align-items:center}
+.cat{display:inline-flex;align-items:center;gap:6px;color:var(--ink);font-weight:600}
+.xb{display:inline-grid;place-items:center;width:20px;height:20px;border-radius:5px;background:var(--ink);color:var(--bg);font:700 12px/1 Inter,sans-serif}
+.who{display:inline-flex;align-items:center;gap:6px;color:var(--ink)}
+.views{color:var(--acc);font-weight:600}
+.ja{background:var(--soft);border-radius:10px;padding:10px 12px;font-size:15px;line-height:1.65;color:var(--ink)}
+.ja b{display:block;font-size:12px;color:var(--mut);margin-bottom:2px}
+.card .why{font-size:14px}
+.card h3{margin:0;font-size:17px;line-height:1.45}
+.tl{background:none;border:0;padding:0;margin:0;text-align:start;font:inherit;color:inherit;line-height:inherit;cursor:pointer}
+.tl:hover{text-decoration:underline}
+.card p{margin:0;font-size:15px;color:var(--mut)}
+.act{display:flex;gap:6px;margin-top:auto;padding-top:6px}
+.act button{border:1px solid var(--line);background:none;border-radius:10px;min-height:40px;padding:0 12px;font-size:14px}
+.act button[aria-pressed=true]{border-color:var(--acc);color:var(--acc);font-weight:600}
+.empty{padding:56px 0;text-align:center;color:var(--mut)}
+#more{display:block;margin:24px auto 0;min-height:44px;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:0 22px;font-size:15px}
+footer{border-top:1px solid var(--line);padding:20px 0 calc(36px + env(safe-area-inset-bottom));font-size:13px;color:var(--mut)}
+footer p{margin:0 0 6px;max-width:70ch}
+</style>
+<main class="wrap"><div id="list"><p class="empty">記事を読み込み中…</p></div><button type="button" id="more" hidden>もっと見る</button></main>
+
+<style>
+body.lock{overflow:hidden}
+#sheet{position:fixed;inset:0;z-index:30;background:var(--bg);overflow-y:auto;overscroll-behavior:contain}
+#sheet[hidden]{display:none}
+.shbar{position:sticky;top:0;z-index:1;background:var(--bg);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top)}
+.shbar .in{max-width:760px;margin:0 auto;padding:8px 16px;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.shbar button{min-height:44px;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:0 16px;font-size:15px}
+.shbar button[aria-pressed=true]{border-color:var(--acc);color:var(--acc);font-weight:600}
+.shbody{max-width:760px;margin:0 auto;padding:18px 16px calc(64px + env(safe-area-inset-bottom))}
+#shTitle{font-size:clamp(24px,5vw,32px);line-height:1.3;margin:10px 0 12px}
+.lead{font-size:17px;margin:14px 0 0}
+.sec{font-size:20px;line-height:1.3;margin:28px 0 6px;padding-top:18px;border-top:1px solid var(--line)}
+.prose h3{font-size:16px;margin:18px 0 4px}
+.prose p,.prose li{font-size:16px}.prose p{margin:4px 0}
+.prose ul{padding-inline-start:1.2em;margin:4px 0}
+.mut{color:var(--mut);font-size:15px}
+.srcd{margin-top:14px;font-size:14px;color:var(--mut)}.srcd summary{cursor:pointer;min-height:32px}
+.srcs{padding-inline-start:1.2em;margin:6px 0;font-size:14px}.srcs a{color:var(--mut);overflow-wrap:anywhere}
+.orig{margin-top:32px;font-size:13px;color:var(--mut)}.orig a{color:var(--mut)}
+</style>
+<div id="sheet" hidden role="dialog" aria-modal="true" aria-labelledby="shTitle">
+<div class="shbar"><div class="in"><button type="button" id="shBack">← 一覧へ</button><button type="button" id="shSave" aria-pressed="false">あとで読む</button></div></div>
+<div class="shbody">
+<div class="meta" id="shMeta"></div>
+<h2 id="shTitle"></h2>
+<div id="shJa"></div>
+<p class="lead" id="shSum"></p>
+<section class="prose" id="shDetail"></section>
+<p class="orig">出典: <a id="shSrc" href="#" target="_blank" rel="noopener"></a></p>
+</div>
+</div>
+
+<footer><div class="wrap">
+<p>記事は毎日7時ごろと18時ごろに自動で追加されます。見出し・要約・解説・日本語訳はClaudeが元記事や複数の情報源をもとに日本語で書いたもので、元記事の全文ではありません。「海外バズ」の日本語訳は投稿の要点を日本語にしたもので、全文の直訳ではありません。</p>
+<p>Xの投稿は検索で見つかる公開ポストに限られます。既読と「あとで読む」は、この端末のブラウザにだけ記録されます。</p>
+</div></footer>
+
+<script>
+{
+const CATS=[["all","すべて",""],["model","モデル・製品","#4fb3e8"],["creative","画像・動画・音楽","#e0559b"],["biz","企業・市場","#7c5cff"],["policy","規制・安全","#e5484d"],["research","研究・活用","#12a594"],["jp","国内","#f5a524"]];
+const LABEL={},COLOR={};for(const[k,l,c]of CATS){LABEL[k]=l;COLOR[k]=c}
+const PAGE=60;
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const ymd=d=>d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
+const today=()=>ymd(new Date());
+const pd=s=>{const[y,m,d]=String(s).split("-").map(Number);return new Date(y||2000,(m||1)-1,d||1)};
+const WD="日月火水木金土";
+const dayLabel=s=>{const d=pd(s),n=Math.round((pd(today())-d)/864e5),base=`${d.getMonth()+1}月${d.getDate()}日(${WD[d.getDay()]})`;return n===0?["今日",base]:n===1?["昨日",base]:[base,n>1&&n<7?n+"日前":""]};
+const ls=(k,v)=>{try{if(v===undefined)return JSON.parse(localStorage.getItem(k)||"[]");localStorage.setItem(k,JSON.stringify(v))}catch(e){return[]}};
+const status=t=>{$("status").textContent=t};
+const https=u=>/^https:\/\//.test(String(u||""));
+
+let items=[],shown=PAGE,loaded=false,openId=null;
+const state={cat:"all",tab:"all",kind:"all",q:""};
+const read=new Set(ls("ainews-read")),saved=new Set(ls("ainews-saved"));
+
+$("chips").innerHTML=CATS.map(([k,l,c])=>`<button type="button" data-cat="${k}" aria-pressed="false">${c?`<span class="dot" style="background:${c}"></span>`:""}${l}</button>`).join("");
+
+const clean=x=>{
+  if(!x||typeof x!=="object"||!https(x.url)||!x.title||!x.id)return null;
+  return{id:String(x.id),kind:x.kind==="x"?"x":"news",handle:String(x.handle||""),buzz:!!x.buzz,views:String(x.views||""),ja:String(x.ja||""),detail:String(x.detail||""),dsrc:Array.isArray(x.dsrc)?x.dsrc.filter(s=>https(s?.url)).slice(0,10):[],title:String(x.title),summary:String(x.summary||""),url:String(x.url),source:String(x.source||""),date:/^\d{4}-\d{2}-\d{2}$/.test(x.date)?x.date:today(),cat:LABEL[x.cat]&&x.cat!=="all"?x.cat:"biz",added:String(x.added||"")};
+};
+
+function stats(){
+  const t=today(),wk=ymd(new Date(Date.now()-6*864e5));
+  $("sToday").textContent=items.filter(i=>i.date===t).length;
+  $("sWeek").textContent=items.filter(i=>i.date>=wk).length;
+  $("sX").textContent=items.filter(i=>i.kind==="x"&&i.date>=wk).length;
+  $("sUnread").textContent=items.filter(i=>!read.has(i.id)).length;
+  $("sSaved").textContent=items.filter(i=>saved.has(i.id)).length;
+  if(!loaded)return;
+  const last=items.reduce((m,i)=>i.added>m?i.added:m,""),d=last?new Date(last):null;
+  $("upd").textContent=`全${items.length}件`+(d&&!isNaN(d)?` · 最終追加 ${d.getMonth()+1}月${d.getDate()}日 ${String(d.getHours()).padStart(2,"0")}:${String(d.getMinutes()).padStart(2,"0")}`:"")+" · 自動更新 毎日7時・18時ごろ";
+}
+
+function metaHtml(i){
+  const who=i.kind==="x"?`<span class="who"><span class="xb" aria-label="X">X</span>${esc(i.source)}</span>${i.handle&&i.handle!==i.source?`<span>${esc(i.handle)}</span>`:""}`:`<span>${esc(i.source)}</span>`;
+  const d=pd(i.date);
+  return `<span class="cat"><span class="dot" style="background:${COLOR[i.cat]}"></span>${LABEL[i.cat]}</span>${who}${i.views?`<span class="views">${esc(i.views)}</span>`:""}<span>${d.getMonth()+1}/${d.getDate()}</span>`;
+}
+
+function render(){
+  for(const b of document.querySelectorAll("[data-cat]"))b.setAttribute("aria-pressed",String(b.dataset.cat===state.cat));
+  for(const b of document.querySelectorAll("[data-tab]"))b.setAttribute("aria-pressed",String(b.dataset.tab===state.tab));
+  for(const b of document.querySelectorAll("[data-kind]"))b.setAttribute("aria-pressed",String(b.dataset.kind===state.kind));
+  stats();
+  if(!loaded)return;
+  const q=state.q.trim().toLowerCase();
+  const all=items.filter(i=>(state.kind==="all"||(state.kind==="buzz"?i.buzz:i.kind===state.kind))&&(state.cat==="all"||i.cat===state.cat)&&(state.tab==="all"||(state.tab==="unread"?!read.has(i.id):saved.has(i.id)))&&(!q||(i.title+" "+i.summary+" "+i.source+" "+i.handle+" "+i.ja+" "+i.detail).toLowerCase().includes(q)));
+  $("more").hidden=all.length<=shown;
+  if(!all.length){$("list").innerHTML=`<p class="empty">${items.length?"条件に合う記事はありません。":"まだ記事がありません。"}</p>`;return}
+  const list=all.slice(0,shown),heroOk=state.cat==="all"&&state.tab==="all"&&(state.kind==="all"||state.kind==="news")&&!q;
+  let html="",cur=null;
+  list.forEach((i,n)=>{
+    if(i.date!==cur){if(cur!==null)html+="</div>";cur=i.date;const[a,b]=dayLabel(cur);html+=`<h2 class="day">${esc(a)} <small>${esc(b)}</small></h2><div class="grid">`}
+    const s=saved.has(i.id),r=read.has(i.id);
+    html+=`<article class="card${r?" read":""}${heroOk&&n===0&&i.kind!=="x"?" hero":""}" data-id="${esc(i.id)}"><div class="meta">${metaHtml(i)}</div><h3><button type="button" class="tl">${esc(i.title)}</button></h3>${i.ja?`<div class="ja"><b>日本語訳(要点)</b>${esc(i.ja)}</div>`:""}<p${i.ja?' class="why"':""}>${esc(i.summary)}</p><div class="act"><button type="button" data-save aria-pressed="${s}">${s?"保存済み":"あとで読む"}</button><button type="button" data-read aria-pressed="${r}">${r?"既読":"既読にする"}</button></div></article>`;
+  });
+  $("list").innerHTML=html+"</div>";
+}
+
+const toggleSave=id=>{saved.has(id)?saved.delete(id):saved.add(id);ls("ainews-saved",[...saved]);render()};
+const markRead=id=>{if(!read.has(id)){read.add(id);ls("ainews-read",[...read].slice(-5000))}};
+
+/* 詳細画面 */
+const lines=t=>{let h="",ul=false;const end=()=>{if(ul){h+="</ul>";ul=false}};
+  for(const raw of String(t||"").split("\n")){const l=raw.trim().replace(/\*\*/g,"");
+    if(!l){end();continue}
+    if(/^#{1,4}\s/.test(l)){end();h+=`<h3>${esc(l.replace(/^#+\s*/,""))}</h3>`;continue}
+    if(/^(?:[-*]\s+|・)/.test(l)){if(!ul){h+="<ul>";ul=true}h+=`<li>${esc(l.replace(/^(?:[-*]\s+|・)/,""))}</li>`;continue}
+    end();h+=`<p>${esc(l)}</p>`}
+  end();return h};
+const srcList=a=>`<ul class="srcs">${a.map(s=>`<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title||s.url)}</a></li>`).join("")}</ul>`;
+
+function fillSheet(i){
+  $("shMeta").innerHTML=metaHtml(i);
+  $("shTitle").textContent=i.title;
+  $("shJa").innerHTML=i.ja?`<div class="ja"><b>日本語訳(要点)</b>${esc(i.ja)}</div>`:"";
+  $("shSum").textContent=i.summary;
+  const s=saved.has(i.id);$("shSave").textContent=s?"保存済み":"あとで読む";$("shSave").setAttribute("aria-pressed",String(s));
+  $("shDetail").innerHTML=`<h2 class="sec">Claudeの解説</h2>`+(i.detail?lines(i.detail)+(i.dsrc.length?`<details class="srcd"><summary>参考にした情報源(${i.dsrc.length}件)</summary>${srcList(i.dsrc)}</details>`:""):`<p class="mut">この記事の解説はまだありません。次の自動更新で追加されることがあります。</p>`);
+  $("shSrc").href=i.url;$("shSrc").textContent=`${i.source}${i.kind==="x"?" のポスト":""}(元のページを開く)`;
+}
+function showSheet(id){
+  const i=items.find(x=>x.id===id);if(!i)return false;
+  openId=id;markRead(id);fillSheet(i);
+  $("sheet").hidden=false;document.body.classList.add("lock");$("sheet").scrollTop=0;$("shBack").focus();render();
+  return true;
+}
+function hideSheet(){
+  if(!openId)return;const id=openId;openId=null;
+  $("sheet").hidden=true;document.body.classList.remove("lock");render();
+  const el=document.querySelector(`.card[data-id="${CSS.escape(id)}"] .tl`);if(el)el.focus();
+}
+/* 記事ごとに #記事id のアドレスを付け、端末の「戻る」でも一覧に戻れるようにする */
+const openSheet=id=>{if(showSheet(id))history.pushState({sheet:id},"","#"+id)};
+const closeSheet=()=>{if(history.state&&history.state.sheet)history.back();else{hideSheet();history.replaceState(null,"",location.pathname+location.search)}};
+addEventListener("popstate",()=>{const id=location.hash.slice(1);if(id&&items.some(x=>x.id===id))showSheet(id);else hideSheet()});
+
+$("list").addEventListener("click",e=>{
+  const card=e.target.closest(".card");if(!card)return;const id=card.dataset.id;
+  if(e.target.closest("[data-save]"))return toggleSave(id);
+  if(e.target.closest("[data-read]")){read.has(id)?read.delete(id):read.add(id);ls("ainews-read",[...read].slice(-5000));render();return}
+  openSheet(id);
+});
+$("shBack").addEventListener("click",closeSheet);
+$("shSave").addEventListener("click",()=>{if(!openId)return;toggleSave(openId);const i=items.find(x=>x.id===openId);if(i)fillSheet(i)});
+addEventListener("keydown",e=>{if(e.key==="Escape"&&openId)closeSheet()});
+$("chips").addEventListener("click",e=>{const b=e.target.closest("[data-cat]");if(b){state.cat=b.dataset.cat;shown=PAGE;render()}});
+document.querySelector(".bar").addEventListener("click",e=>{
+  const b=e.target.closest("[data-tab]");if(b){state.tab=b.dataset.tab;shown=PAGE;render()}
+  const k=e.target.closest("[data-kind]");if(k){state.kind=k.dataset.kind;shown=PAGE;render()}
+});
+$("q").addEventListener("input",e=>{state.q=e.target.value;shown=PAGE;render()});
+$("more").addEventListener("click",()=>{shown+=PAGE;render()});
+
+async function load(manual){
+  const btn=$("reload");btn.disabled=true;if(manual)status("読み込み中…");
+  try{
+    const res=await fetch("data/news.json?t="+Date.now(),{cache:"no-store"});
+    if(!res.ok)throw new Error(res.status);
+    const arr=await res.json();
+    const before=new Set(items.map(i=>i.id));
+    items=(Array.isArray(arr)?arr:[]).map(clean).filter(Boolean).sort((a,b)=>a.date<b.date?1:a.date>b.date?-1:a.added<b.added?1:a.added>b.added?-1:0);
+    loaded=true;render();
+    if(manual){const n=items.filter(i=>!before.has(i.id)).length;status(n?`新しい記事が${n}件あります。`:"新しい記事はありません。")}
+    const id=location.hash.slice(1);if(id&&!openId&&items.some(x=>x.id===id))showSheet(id);
+  }catch(e){loaded=true;render();$("upd").textContent="記事を読み込めませんでした。通信状態を確かめて「再読み込み」を押してください。"}
+  btn.disabled=false;
+}
+$("reload").addEventListener("click",()=>load(true));
+document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible"&&loaded)load(false)});
+render();load(false);
+}
+</script>
+</body>
+</html>
