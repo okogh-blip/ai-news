@@ -1,0 +1,1872 @@
+[
+{
+"id": "claude-fable-5-2",
+"name": "Claude Fable 5.2",
+"company": "Anthropic",
+"country": "米国",
+"type": "llm",
+"tier": "最上位",
+"open": false,
+"released": "2026-11-09",
+"context": "100万トークン",
+"price": "$8 / $40",
+"desc": "Anthropic(米国)の最上位モデル「Fable」の最新版。難しいプログラミング、長時間のエージェント作業、科学の推論で特に強く、総合指標では全モデルで1位。中身は同社のMythos 5.2と同じで、生物・サイバー分野の安全策を加えた一般向け版にあたる。料金は高め。",
+"can": [
+"複雑で長いプログラミング作業",
+"科学・研究レベルの推論",
+"何時間も続くエージェント作業",
+"100万トークンの長い資料の読み込み"
+],
+"notes": [
+"FrontierCode 2.0:49.1%(Anthropic発表、xhigh設定)",
+"Coding Agent Index v2.1:58でOpus 5.5と同率1位(Artificial Analysis)"
+],
+"keys": [
+"Fable 5.2",
+"Fable"
+],
+"scores": {
+"aa": 62,
+"arena": 1507,
+"cost": 32.63,
+"time": 51.4
+},
+"scoreAt": {
+"aa": "2026-12-19",
+"arena": "2026-12-17"
+},
+"src": [
+{
+"title": "Artificial Analysis(リーダーボード)",
+"url": "https://artificialanalysis.ai/leaderboards/models"
+},
+{
+"title": "LMArena(文章部門)",
+"url": "https://arena.ai/leaderboard/text"
+},
+{
+"title": "The New Stack:Fable 5.2とOpus 5.5の比較",
+"url": "https://thenewstack.io/claude-fable-5-2-vs-opus-5-5/"
+}
+],
+"added": "2026-12-20T00:40:00.000Z"
+},
+{
+"id": "gpt-6-3-astra",
+"name": "GPT-6.3 Astra",
+"company": "OpenAI",
+"country": "米国",
+"type": "llm",
+"tier": "最上位",
+"open": false,
+"released": "2026-12-11",
+"context": "100万トークン",
+"price": "$8 / $40",
+"desc": "OpenAI(米国)のフラッグシップ「Astra」シリーズの最新版。音声と動画を直接理解でき、行き詰まっても粘り続ける最長24時間の持続モードを持つ。人が回答を見比べて投票するArenaの文章部門で1位。ChatGPT、Codex、APIで使える。",
+"can": [
+"音声・動画を含む入力の理解",
+"パソコン操作と長時間のコーディング",
+"3D・映像・設計など専門ソフトを使う作業",
+"ChatGPTの有料プランで利用(利用枠は前モデルの3倍)"
+],
+"notes": [
+"Terminal-Bench 4.1:67.3%(OpenAI発表)",
+"FrontierCode 2.0:48.4%(Artificial Analysis計測)"
+],
+"keys": [
+"GPT-6.3 Astra",
+"GPT-6.3"
+],
+"scores": {
+"aa": 61,
+"arena": 1550,
+"cost": 8.06,
+"time": 16.4
+},
+"scoreAt": {
+"aa": "2026-12-19",
+"arena": "2026-12-17"
+},
+"src": [
+{
+"title": "Artificial Analysis(リーダーボード)",
+"url": "https://artificialanalysis.ai/leaderboards/models"
+},
+{
+"title": "LMArena(文章部門)",
+"url": "https://arena.ai/leaderboard/text"
+},
+{
+"title": "OpenAI:GPT-6.3 Astraの発表",
+"url": "https://openai.com/index/introducing-gpt-6-3-astra"
+},
+{
+"title": "The New Stack:GPT-6.3 Astra",
+"url": "https://thenewstack.io/openai-gpt-6-3-astra"
+}
+],
+"added": "2026-12-20T00:40:00.000Z"
+},
+{
+"id": "gemini-4-neon",
+"name": "Gemini 4 Neon",
+"company": "Google",
+"country": "米国",
+"type": "llm",
+"tier": "上位",
+"open": false,
+"released": "2026-11-18",
+"context": "100万トークン",
+"price": "",
+"desc": "Google(米国)のGemini 4シリーズの1つ。最上位のCarbonより「よく、安く、速い」と位置づけられ、複雑な作業を何度もくり返す用途に向く。総合指標ではGoogleのモデルで最高。Geminiアプリでは有料のProプランで使える。",
+"can": [
+"分析など複雑な作業を手ごろな費用で",
+"Geminiアプリ(Pro)とAPIで利用",
+"100万トークンの長い入力"
+],
+"notes": [],
+"keys": [
+"Gemini 4 Neon"
+],
+"scores": {
+"aa": 59,
+"arena": 1514,
+"cost": 7.52,
+"time": 20.8
+},
+"scoreAt": {
+"aa": "2026-12-19",
+"arena": "2026-12-17"
+},
+"src": [
+{
+"title": "Artificial Analysis(リーダーボード)",
+"url": "https://artificialanalysis.ai/leaderboards/models"
+},
+{
+"title": "LMArena(文章部門)",
+"url": "https://arena.ai/leaderboard/text"
+},
+{
+"title": "MindStudio:Gemini 4のラインナップ解説",
+"url": "https://www.mindstudio.ai/blog/google-gemini-4-model-lineup"
+},
+{
+"title": "Fello AI:Gemini 4の4モデル比較",
+"url": "https://felloai.com/gemini-4-models-compared/"
+}
+],
+"added": "2026-12-20T00:40:00.000Z"
+},
+{
+"id": "claude-opus-5-5",
+"name": "Claude Opus 5.5",
+"company": "Anthropic",
+"country": "米国",
+"type": "llm",
+"tier": "上位",
+"open": false,
+"released": "2026-09-22",
+"context": "100万トークン",
+"price": "$4 / $20",
+"desc": "Anthropic(米国)のClaude 5.5ファミリーの最上位。慎重な判断が必要な複雑な仕事向けに作られ、コーディングエージェントの評価では最上位クラス。Fable 5.2より安く、速く動く。",
+"can": [
+"判断力が必要な複雑な業務",
+"Claude Codeでの長いコーディング作業",
+"文書・資料の作成"
+],
+"notes": [
+"Coding Agent Index v2.1:58でFable 5.2と同率1位(Artificial Analysis)",
+"FrontierCode 2.0:45.5%(Anthropic発表)"
+],
+"keys": [
+"Opus 5.5"
+],
+"scores": {
+"aa": 55,
+"arena": 1504,
+"cost": 12.22,
+"time": 28.9
+},
+"scoreAt": {
+"aa": "2026-12-19",
+"arena": "2026-12-17"
+},
+"src": [
+{
+"title": "Artificial Analysis(リーダーボード)",
+"url": "https://artificialanalysis.ai/leaderboards/models"
+},
+{
+"title": "LMArena(文章部門)",
+"url": "https://arena.ai/leaderboard/text"
+},
+{
+"title": "The New Stack:Fable 5.2とOpus 5.5の比較",
+"url": "https://thenewstack.io/claude-fable-5-2-vs-opus-5-5/"
+}
+],
+"added": "2026-12-20T00:40:00.000Z"
+},
+{
+"id": "gemini-4-carbon",
+"name": "Gemini 4 Carbon",
+"company": "Google",
+"country": "米国",
+"type": "llm",
+"tier": "最上位",
+"open": false,
+"released": "2026-11-10",
+"context": "100万トークン",
+"price": "$4 / $20",
+"desc": "Google(米国)のGemini 4シリーズで最も強力なモデル。いちばん難しい長時間の問題向けで、1回ごとに深く考える。Arenaの文章部門では2位。Geminiアプリでは最上位のAI Ultraプランで使える。10月28日にプレビュー公開された。",
+"can": [
+"長時間のエージェント型コーディング",
+"難しい問題の推論",
+"Geminiアプリ(AI Ultra)とAPIで利用"
+],
+"notes": [],
+"keys": [
+"Gemini 4 Carbon"
+],
+"scores": {
+"aa": 55,
+"arena": 1527,
+"cost": 8.8,
+"time": 25.6
+},
+"scoreAt": {
+"aa": "2026-12-19",
+"arena": "2026-12-17"
+},
+"src": [
+{
+"title": "Artificial Analysis(リーダーボード)",
+"url": "https://artificialanalysis.ai/leaderboards/models"
+},
+{
+"title": "LMArena(文章部門)",
+"url": "https://arena.ai/leaderboard/text"
+},
+{
+"title": "Labellerr:Gemini 4の4モデル比較",
+"url": "https://labellerr.com/blog/gemini-4-models-argon-carbon-hydrogen-and-neon-compared"
+}
+],
+"added": "2026-12-20T00:40:00.000Z"
+},
+{
+"id": "gemini-helium",
+"name": "Gemini Helium",
+"company": "Google",
+"country": "米国",
+"type": "llm",
+"tier": "軽量・高速",
+"open": false,
+"released": "2026-12-18",
+"context": "100万トークン",
+"price": "",
+"desc": "Google DeepMind(米国)が12月に出した、速さと効率を重視したモデル。一部のコーディング作業の費用を2〜3割下げられるとし、総合指標ではCarbonと同じ55点を半分以下の費用で出している。",
+"can": [
+"安く速いコーディング",
+"Gemini APIとGeminiアプリで利用(無料ユーザーにも提供)"
+],
+"notes": [],
+"keys": [
+"Helium"
+],
+"scores": {
+"aa": 55,
+"arena": 1496,
+"cost": 3.8,
+"time": 10.6
+},
+"scoreAt": {
+"aa": "2026-12-19",
+"arena": "2026-12-17"
+},
+"src": [
+{
+"title": "Artificial Analysis(リーダーボード)",
+"url": "https://artificialanalysis.ai/leaderboards/models"
+},
+{
+"title": "LMArena(文章部門)",
+"url": "https://arena.ai/leaderboard/text"
+},
+{
+"title": "Google公式(X)",
+"url": "https://x.com/NewsFromGoogle/status/2134030775007732194"
+}
+],
+"added": "2026-12-20T00:40:00.000Z"
+},
+{
+"id": "gpt-6-2-sol",
+"name": "GPT-6.2 Sol",
+"company": "OpenAI",
+"country": "米国",
+"type": "llm",
+"tier": "中位",
+"open": false,
+"released": "2026-11-17",
+"context": "100万トークン",
+"price": "",
+"desc": "OpenAI(米国)の費用対効果を重視した「Sol」シリーズの最新版。Astraよりずっと安い費用で上位に近い点数を出し、総合指標54を1タスク約1ドルで達成している。",
+"can": [
+"日常的な業務やコーディングを低コストで",
+"大量の処理"
+],
+"notes": [],
+"keys": [
+"GPT-6.2 Sol",
+"6.2 Sol"
+],
+"scores": {
+"aa": 54,
+"cost": 1.14,
+"time": 12.1
+},
+"scoreAt": {
+"aa": "2026-12-19"
+},
+"src": [
+{
+"title": "Artificial Analysis(リーダーボード)",
+"url": "https://artificialanalysis.ai/leaderboards/models"
+},
+{
+"title": "Artificial Analysis:GPT-6.2の評価",
+"url": "https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5"
+}
+],
+"added": "2026-12-20T00:40:00.000Z"
+},
+{
+"id": "claude-sonnet-5-5",
+"name": "Claude Sonnet 5.5",
+"company": "Anthropic",
+"country": "米国",
+"type": "llm",
+"tier": "中位",
+"open": false,
+"released": "2026-09-28",
+"context": "100万トークン",
+"price": "$2 / $10",
+"desc": "Anthropic(米国)の中位モデル。Opus 5.5の半額で、日常的な作業、バグ修正、文書・スライド・表計算の作成に強い。前のSonnet 5より3割以上速く、多くの作業で最大3割安い。",
+"can": [
+"日常業務とバグ修正",
+"文書・スライド・表計算の作成",
+"パソコン操作(OSWorld 2.1で80.1%)"
+],
+"notes": [
+"Terminal-Bench 4.0:70.6%(Anthropic発表)",
+"OSWorld 2.1:80.1%(Anthropic発表)"
+],
+"keys": [
+"Sonnet 5.5"
+],
+"scores": {
+"aa": 52,
+"cost": 12.25,
+"time": 39.0
+},
+"scoreAt": {
+"aa": "2026-12-19"
+},
+"src": [
+{
+"title": "Artificial Analysis(リーダーボード)",
+"url": "https://artificialanalysis.ai/leaderboards/models"
+},
+{
+"title": "The New Stack:Sonnet 5.5",
+"url": "https://thenewstack.io/claude-sonnet-55-launch/"
+},
+{
+"title": "Impress Watch:Sonnet 5.5公開",
+"url": "https://www.watch.impress.co.jp/docs/news/2143947.html"
+}
+],
+"added": "2026-12-20T00:40:00.000Z"
+},
+{
+"id": "gemini-4-hydrogen",
+"name": "Gemini 4 Hydrogen",
+"company": "Google",
+"country": "米国",
+"type": "llm",
+"tier": "軽量・高速",
+"open": false,
+"released": "2026-11-12",
+"context": "100万トークン",
+"price": "$1.50 / $7.50",
+"desc": "Google(米国)のGemini 4シリーズの高速・低価格モデル。日々のタスクやエージェントの下請け作業向けで、Geminiの無料プランでも使える。Carbonをもとに作られている。",
+"can": [
+"日常的なコーディングや作業を速く安く",
+"Geminiの無料プランで利用"
+],
+"notes": [],
+"keys": [
+"Hydrogen"
+],
+"scores": {
+"aa": 50,
+"cost": 3.61,
+"time": 14.7
+},
+"scoreAt": {
+"aa": "2026-12-19"
+},
+"src": [
+{
+"title": "Artificial Analysis(リーダーボード)",
+"url": "https://artificialanalysis.ai/leaderboards/models"
+},
+{
+"title": "Yotta Labs:Gemini 4の使い分け",
+"url": "https://www.yottalabs.ai/post/gemini-4-neon-vs-hydrogen-vs-carbon-vs-argon-pricing-api"
+}
+],
+"added": "2026-12-20T00:40:00.000Z"
+},
+{
+"id": "gpt-6-1-terra",
+"name": "GPT-6.1 Terra",
+"company": "OpenAI",
+"country": "米国",
+"type": "llm",
+"tier": "未確認",
+"open": false,
+"released": "",
+"context": "100万トークン",
+"price": "",
+"desc": "OpenAI(米国)のGPT-6系列のモデルの1つ。AIがMacをリアルタイムで操作する「Skydive」で使われていると紹介されている。位置づけや公開日の詳細は未確認。",
+"can": [
+"パソコンのリアルタイム操作(Skydive)"
+],
+"notes": [],
+"keys": [
+"Terra"
+],
+"scores": {
+"aa": 47,
+"cost": 1.08,
+"time": 22.1
+},
+"scoreAt": {
+"aa": "2026-12-19"
+},
+"src": [
+{
+"title": "Artificial Analysis(リーダーボード)",
+"url": "https://artificialanalysis.ai/leaderboards/models"
+},
+{
+"title": "Skydiveの解説(X)",
+"url": "https://x.com/anomsiiwa/status/2132562851114143803"
+}
+],
+"added": "2026-12-20T00:40:00.000Z"
+},
+{
+"id": "muse-wonder-full",
+"name": "Muse Wonder Full",
+"company": "Meta",
+"country": "米国",
+"type": "llm",
+"tier": "最上位",
+"open": false,
+"released": "2026-10-12",
+"context": "100万トークン",
+"price": "",
+"desc": "Meta(米国)の最上位モデル「Muse Wonder」と同時に発表された上位版。いちばん難しい問題向けで、Meta Model APIやMuse Codeの契約で使う(重みは非公開)。",
+"can": [
+"難しい問題の推論",
+"長時間のエージェント作業"
+],
+"notes": [],
+"keys": [
+"Wonder Full"
+],
+"scores": {
+"aa": 46
+},
+"scoreAt": {
+"aa": "2026-12-19"
+},
+"src": [
+{
+"title": "Artificial Analysis(リーダーボード)",
+"url": "https://artificialanalysis.ai/leaderboards/models"
+},
+{
+"title": "Towards AI:Museの5モデル",
+"url": "https://pub.towardsai.net/meta-now-sells-five-muse-models-most-developers-should-use-one-of-them-844f6c86fb90"
+}
+],
+"added": "2026-12-20T00:40:00.000Z"
+},
+{
+"id": "kimi-k3-1-pro",
+"name": "Kimi K3.1 Pro",
+"company": "Moonshot AI",
+"country": "中国",
+"type": "llm",
+"tier": "最上位(オープン)",
+"open": true,
+"released": "2026-10-23",
+"context": "100万トークン",
+"price": "",
+"desc": "中国のMoonshot AIが出した、3兆パラメーター級のオープンウェイトモデル。重みが公開されていて自前の環境でも動かせ、オープンなモデルでは最上位クラス。コーディング、エージェント作業、3D、金融調査を得意とする。2〜3倍速い高速版もある。",
+"can": [
+"自前のサーバーでの運用(重みを公開)",
+"コーディングとエージェント作業",
+"3D・金融調査などの専門作業"
+],
+"notes": [
+"Terminal-Bench 4.0:65.7%(Moonshot発表)"
+],
+"keys": [
+"Kimi K3.1",
+"Kimi"
+],
+"scores": {
+"aa": 43,
+"cost": 4.59,
+"time": 38.0
+},
+"scoreAt": {
+"aa": "2026-12-19"
+},
+"src": [
+{
+"title": "Artificial Analysis(リーダーボード)",
+"url": "https://artificialanalysis.ai/leaderboards/models"
+},
+{
+"title": "Unite.AI:Kimi K3.1 Pro",
+"url": "https://unite.ai/moonshot-ai-releases-kimi-k3-1-pro-first-model-in-new-k3-1-series"
+}
+],
+"added": "2026-12-20T00:40:00.000Z"
+},
+{
+"id": "minimax-m4",
+"name": "MiniMax-M4",
+"company": "MiniMax",
+"country": "中国",
+"type": "llm",
+"tier": "上位",
+"open": null,
+"released": "2026-12-03",
+"context": "100万トークン",
+"price": "",
+"desc": "中国のMiniMaxが12月に出したモデル。総パラメーター2.74兆(動くのは660億)で100万トークンの文脈に対応し、中国製のAIチップ向けに調整されている。重みは安全性評価の後に公開予定とされる。",
+"can": [
+"エージェント作業とコーディング",
+"MiniMax APIとMiniMax Codeで利用"
+],
+"notes": [],
+"keys": [
+"MiniMax-M4",
+"MiniMax M4"
+],
+"scores": {
+"aa": 43,
+"cost": 1.91,
+"time": 36.2
+},
+"scoreAt": {
+"aa": "2026-12-19"
+},
+"src": [
+{
+"title": "Artificial Analysis(リーダーボード)",
+"url": "https://artificialanalysis.ai/leaderboards/models"
+},
+{
+"title": "BetaNews:MiniMax M4",
+"url": "https://betanews.com/article/minimax-m4-model-api-launch/"
+}
+],
+"added": "2026-12-20T00:40:00.000Z"
+},
+{
+"id": "muse-wonder",
+"name": "Muse Wonder",
+"company": "Meta",
+"country": "米国",
+"type": "llm",
+"tier": "上位",
+"open": false,
+"released": "2026-10-12",
+"context": "100万トークン",
+"price": "",
+"desc": "Meta(米国)が本格的に最先端を狙ったMuseシリーズの上位モデル。複雑なソフトウェア開発や長時間のエージェント作業向けで、テキスト・画像・動画・音声・PDFを入力できる。Arenaの文章部門では5位。",
+"can": [
+"複雑なソフトウェア開発",
+"長時間のエージェント作業",
+"画像・動画・音声・PDFの読み取り"
+],
+"notes": [],
+"keys": [
+"Muse Wonder"
+],
+"scores": {
+"aa": 40,
+"arena": 1513,
+"cost": 7.83,
+"time": 14.7
+},
+"scoreAt": {
+"aa": "2026-12-19",
+"arena": "2026-12-17"
+},
+"src": [
+{
+"title": "Artificial Analysis(リーダーボード)",
+"url": "https://artificialanalysis.ai/leaderboards/models"
+},
+{
+"title": "LMArena(文章部門)",
+"url": "https://arena.ai/leaderboard/text"
+},
+{
+"title": "Hakky:Museモデルの比較",
+"url": "https://book.st-hakky.com/data-science/muse-models-comparison"
+}
+],
+"added": "2026-12-20T00:40:00.000Z"
+},
+{
+"id": "qwen4-max",
+"name": "Qwen4 Max",
+"company": "Alibaba",
+"country": "中国",
+"type": "llm",
+"tier": "上位",
+"open": false,
+"released": "2026-11-16",
+"context": "98.4万トークン",
+"price": "$1.50 / $4.50",
+"desc": "中国のアリババ(Qwen)のフラッグシップ。前の世代のQwen3.8-Maxは重みを公開したが、Qwen4 MaxはAPIのみの提供に戻った。小型のQwen4-35B-A3Bは重みが公開されている。",
+"can": [
+"Alibaba CloudのAPIで利用",
+"中国語・多言語の処理"
+],
+"notes": [],
+"keys": [
+"Qwen4"
+],
+"scores": {
+"aa": 39,
+"cost": 3.72,
+"time": 23.6
+},
+"scoreAt": {
+"aa": "2026-12-19"
+},
+"src": [
+{
+"title": "Artificial Analysis(リーダーボード)",
+"url": "https://artificialanalysis.ai/leaderboards/models"
+},
+{
+"title": "The New Stack:Qwen4-Max",
+"url": "https://thenewstack.io/qwen4-max-alibaba-open-weights/"
+}
+],
+"added": "2026-12-20T00:40:00.000Z"
+},
+{
+"id": "deepseek-v4-1-flash-1214",
+"name": "DeepSeek V4.1 Flash 1214",
+"company": "DeepSeek",
+"country": "中国",
+"type": "llm",
+"tier": "軽量・低価格",
+"open": null,
+"released": "2026-12-14",
+"context": "100万トークン",
+"price": "",
+"desc": "中国のDeepSeekが12月に出した低価格モデル。総合指標38を1タスク1ドル未満で出す費用対効果の高さが特徴。重みの公開状況は未確認。",
+"can": [
+"低コストでの大量処理",
+"コーディング"
+],
+"notes": [],
+"keys": [
+"DeepSeek V4.1",
+"DeepSeek-V4.1"
+],
+"scores": {
+"aa": 38,
+"cost": 0.97,
+"time": 16.7
+},
+"scoreAt": {
+"aa": "2026-12-19"
+},
+"src": [
+{
+"title": "Artificial Analysis(リーダーボード)",
+"url": "https://artificialanalysis.ai/leaderboards/models"
+},
+{
+"title": "ASCII:DeepSeek V4.1 Flash",
+"url": "https://ascii.jp/elem/000/004/461/4461229"
+}
+],
+"added": "2026-12-20T00:40:00.000Z"
+},
+{
+"id": "glm-5-4",
+"name": "GLM-5.4",
+"company": "Z.ai",
+"country": "中国",
+"type": "llm",
+"tier": "上位",
+"open": null,
+"released": "",
+"context": "100万トークン",
+"price": "",
+"desc": "中国の智譜AI(海外ブランドはZ.ai)の最新フラッグシップ。今のところ月額プラン(Lite・Pro・Max)で提供され、重みは安全性評価の後に公開予定とされる。",
+"can": [
+"コーディング(月額プランで利用)"
+],
+"notes": [],
+"keys": [
+"GLM-5.4"
+],
+"scores": {
+"aa": 37,
+"cost": 6.62,
+"time": 15.3
+},
+"scoreAt": {
+"aa": "2026-12-19"
+},
+"src": [
+{
+"title": "Artificial Analysis(リーダーボード)",
+"url": "https://artificialanalysis.ai/leaderboards/models"
+},
+{
+"title": "Tech Insider:12月の新モデル",
+"url": "https://tech-insider.org/new-ai-models-december-qwen4-35b-a3b-glm-5-4-minimax-m4-weights/"
+}
+],
+"added": "2026-12-20T00:40:00.000Z"
+},
+{
+"id": "muse-ember-1-1",
+"name": "Muse Ember 1.1",
+"company": "Meta",
+"country": "米国",
+"type": "llm",
+"tier": "小型・低価格",
+"open": false,
+"released": "",
+"context": "100万トークン",
+"price": "",
+"desc": "Meta(米国)のMuseシリーズでいちばん小さく安いモデル。ツール呼び出し、データの抽出、長い文書の読み取りなど、エージェントが毎日くり返す作業向け。テキスト・画像・音声・動画を理解でき、総合指標37を1タスク約9セントで出す。",
+"can": [
+"くり返しの多いエージェント作業",
+"画像・音声・動画の読み取り",
+"大量処理を安く"
+],
+"notes": [],
+"keys": [
+"Muse Ember",
+"Ember"
+],
+"scores": {
+"aa": 37,
+"cost": 0.0882,
+"time": 7.4
+},
+"scoreAt": {
+"aa": "2026-12-19"
+},
+"src": [
+{
+"title": "Artificial Analysis(リーダーボード)",
+"url": "https://artificialanalysis.ai/leaderboards/models"
+},
+{
+"title": "Zapier:Metaのモデル解説",
+"url": "https://zapier.com/blog/llama-meta/"
+}
+],
+"added": "2026-12-20T00:40:00.000Z"
+},
+{
+"id": "mistral-5-flash",
+"name": "Mistral 5 Flash",
+"company": "Mistral AI",
+"country": "フランス",
+"type": "llm",
+"tier": "上位(オープン)",
+"open": true,
+"released": "2026-12-17",
+"context": "100万トークン",
+"price": "",
+"desc": "フランスのMistral AIがNVIDIAと共同で事前学習したオープンウェイトモデル(プレビュー)。総パラメーター422B(動くのは24B)で、100万トークンの文脈、画像入力、ツール呼び出しに対応する。欧州発の高性能オープンモデル。",
+"can": [
+"自前の環境での運用(重みを公開)",
+"画像を含む入力",
+"ツールを使うエージェント作業"
+],
+"notes": [],
+"keys": [
+"Mistral 5"
+],
+"scores": {
+"aa": 37,
+"cost": 0.99,
+"time": 10.2
+},
+"scoreAt": {
+"aa": "2026-12-19"
+},
+"src": [
+{
+"title": "Artificial Analysis(リーダーボード)",
+"url": "https://artificialanalysis.ai/leaderboards/models"
+},
+{
+"title": "TechCrunch:Mistral 5",
+"url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models"
+}
+],
+"added": "2026-12-20T00:40:00.000Z"
+},
+{
+"id": "step-5",
+"name": "Step 5",
+"company": "StepFun",
+"country": "中国",
+"type": "llm",
+"tier": "上位",
+"open": false,
+"released": "",
+"context": "100万トークン",
+"price": "",
+"desc": "中国のStepFun(階躍星辰)のフラッグシップ。重みの公開予定は確認されていない。1タスクにかかる時間が約8分と短いのが特徴。",
+"can": [
+"速い応答が必要な作業"
+],
+"notes": [],
+"keys": [
+"Step 5",
+"StepFun"
+],
+"scores": {
+"aa": 36,
+"cost": 1.93,
+"time": 7.6
+},
+"scoreAt": {
+"aa": "2026-12-19"
+},
+"src": [
+{
+"title": "Artificial Analysis(リーダーボード)",
+"url": "https://artificialanalysis.ai/leaderboards/models"
+},
+{
+"title": "AF.NET:中国の主要5モデル",
+"url": "https://af.net/realtime/five-chinese-ai-flagships-launch-without-open-weights/"
+}
+],
+"added": "2026-12-20T00:40:00.000Z"
+},
+{
+"id": "amazon-ergo",
+"name": "Amazon Ergo",
+"company": "Amazon",
+"country": "米国",
+"type": "llm",
+"tier": "上位(オープン)",
+"open": true,
+"released": "2026-12-02",
+"context": "100万トークン",
+"price": "",
+"desc": "Amazon(米国)が約1年ぶりに出した、1.1兆パラメーターのオープンウェイトモデル。企業のAIエージェント向けに、速さと安さを売りにしている。ベゾス氏が自ら紹介した。",
+"can": [
+"企業のエージェント作業",
+"自前の環境での運用(重みを公開)",
+"AWSでの利用"
+],
+"notes": [],
+"keys": [
+"Ergo"
+],
+"scores": {
+"aa": 35,
+"cost": 2.12,
+"time": 9.2
+},
+"scoreAt": {
+"aa": "2026-12-19"
+},
+"src": [
+{
+"title": "Artificial Analysis(リーダーボード)",
+"url": "https://artificialanalysis.ai/leaderboards/models"
+},
+{
+"title": "ASCII:Amazon Ergo",
+"url": "https://ascii.jp/elem/000/004/457/4457081"
+}
+],
+"added": "2026-12-20T00:40:00.000Z"
+},
+{
+"id": "claude-haiku-5-5",
+"name": "Claude Haiku 5.5",
+"company": "Anthropic",
+"country": "米国",
+"type": "llm",
+"tier": "小型・高速",
+"open": false,
+"released": "2026-10-07",
+"context": "100万トークン",
+"price": "",
+"desc": "Anthropic(米国)のClaudeでいちばん速く安いモデル。要約、分類、データベースへの問い合わせなど、量が多くくり返しの多い作業向け。前のHaiku 4.5より約75%安く動かせるとしている。",
+"can": [
+"要約・分類などの大量処理",
+"速い応答が必要なアプリ"
+],
+"notes": [],
+"keys": [
+"Haiku 5.5"
+],
+"scores": {
+"aa": 34,
+"cost": 2.28,
+"time": 18.1
+},
+"scoreAt": {
+"aa": "2026-12-19"
+},
+"src": [
+{
+"title": "Artificial Analysis(リーダーボード)",
+"url": "https://artificialanalysis.ai/leaderboards/models"
+},
+{
+"title": "9to5Mac:Haiku 5.5",
+"url": "https://9to5mac.com/2026/10/07/anthropic-upgrades-claude-with-new-haiku-5-5-model-details-here/"
+}
+],
+"added": "2026-12-20T00:40:00.000Z"
+},
+{
+"id": "grok-4-7",
+"name": "Grok 4.7",
+"company": "SpaceXAI",
+"country": "米国",
+"type": "llm",
+"tier": "上位",
+"open": false,
+"released": "2026-09-21",
+"context": "50万トークン",
+"price": "$2 / $6",
+"desc": "イーロン・マスク氏のSpaceXAI(旧xAI)のフラッグシップ。コーディングと知識作業向けで、同等のモデルの半額・2倍速をうたう。Cursorや自社のGrok Buildですぐ使える。",
+"can": [
+"コーディング(Cursor・Grok Build)",
+"弁護士・金融アナリストなどの専門作業"
+],
+"notes": [],
+"keys": [
+"Grok 4.7"
+],
+"scores": {
+"aa": 34,
+"cost": 14.89,
+"time": 21.0
+},
+"scoreAt": {
+"aa": "2026-12-19"
+},
+"src": [
+{
+"title": "Artificial Analysis(リーダーボード)",
+"url": "https://artificialanalysis.ai/leaderboards/models"
+},
+{
+"title": "Impress 窓の杜:Grok 4.7",
+"url": "https://forest.watch.impress.co.jp/docs/news/2142592.html"
+}
+],
+"added": "2026-12-20T00:40:00.000Z"
+},
+{
+"id": "mistral-5-nano",
+"name": "Mistral 5 Nano",
+"company": "Mistral AI",
+"country": "フランス",
+"type": "llm",
+"tier": "小型(オープン)",
+"open": true,
+"released": "2026-12-17",
+"context": "100万トークン",
+"price": "",
+"desc": "Mistral 5の小型版(プレビュー)。総パラメーター95B(動くのは約7B)で、H100 1枚で動かせる。手元のGPUで高性能なモデルを動かしたい用途向け。",
+"can": [
+"手元のGPU1枚での運用",
+"100万トークンの長い入力"
+],
+"notes": [],
+"keys": [
+"Mistral 5 Nano"
+],
+"scores": {
+"aa": 33,
+"cost": 0.56,
+"time": 6.1
+},
+"scoreAt": {
+"aa": "2026-12-19"
+},
+"src": [
+{
+"title": "Artificial Analysis(リーダーボード)",
+"url": "https://artificialanalysis.ai/leaderboards/models"
+},
+{
+"title": "TechCrunch:Mistral 5",
+"url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models"
+}
+],
+"added": "2026-12-20T00:40:00.000Z"
+},
+{
+"id": "muse-glimmer-1-5",
+"name": "Muse Glimmer 1.5",
+"company": "Meta",
+"country": "米国",
+"type": "llm",
+"tier": "小型(オープン)",
+"open": true,
+"released": "",
+"context": "100万トークン",
+"price": "",
+"desc": "Meta(米国)のオープンウェイトの小型モデル。自分のパソコンで動かし、ローカルのエージェントに使う想定。パラメーター数500億未満のオープンモデルの中では、Artificial Analysisの評価で首位とされる。",
+"can": [
+"自分のパソコンでの実行",
+"ローカルのエージェント"
+],
+"notes": [],
+"keys": [
+"Glimmer"
+],
+"scores": {
+"aa": 31
+},
+"scoreAt": {
+"aa": "2026-12-19"
+},
+"src": [
+{
+"title": "Artificial Analysis(リーダーボード)",
+"url": "https://artificialanalysis.ai/leaderboards/models"
+},
+{
+"title": "Artificial Analysis(X)",
+"url": "https://x.com/ArtificialAnlys/status/2134039175263662298"
+}
+],
+"added": "2026-12-20T00:40:00.000Z"
+},
+{
+"id": "mimo-v2-6-pro",
+"name": "MiMo-V2.6-Pro",
+"company": "Xiaomi",
+"country": "中国",
+"type": "llm",
+"tier": "中位",
+"open": null,
+"released": "",
+"context": "100万トークン",
+"price": "",
+"desc": "中国のシャオミ(Xiaomi)のモデル。Arenaでは「最先端に近い性能を10分の1の価格で」使える日常向けモデルとして紹介されている。総合指標の評価では1タスク約30セントと安い。",
+"can": [
+"日常的なチャット",
+"低コストでの利用"
+],
+"notes": [],
+"keys": [
+"MiMo"
+],
+"scores": {
+"aa": 27,
+"arena": 1480,
+"cost": 0.32,
+"time": 52.2
+},
+"scoreAt": {
+"aa": "2026-12-19",
+"arena": "2026-12-17"
+},
+"src": [
+{
+"title": "Artificial Analysis(リーダーボード)",
+"url": "https://artificialanalysis.ai/leaderboards/models"
+},
+{
+"title": "LMArena(文章部門)",
+"url": "https://arena.ai/leaderboard/text"
+}
+],
+"added": "2026-12-20T00:40:00.000Z"
+},
+{
+"id": "gpt-6-luna",
+"name": "GPT-6 Luna",
+"company": "OpenAI",
+"country": "米国",
+"type": "llm",
+"tier": "小型・低価格",
+"open": false,
+"released": "2026-09-22",
+"context": "100万トークン",
+"price": "",
+"desc": "OpenAI(米国)のGPT-6系列でいちばん安いモデル。前の世代から50%値下げされ、高い設定ではGPT-5.6 Solに近い性能を約100分の1の費用で出すとされる。",
+"can": [
+"大量の処理を安く",
+"簡単なコーディングや分類"
+],
+"notes": [],
+"keys": [
+"Luna"
+],
+"scores": {
+"aa": 24,
+"cost": 0.27,
+"time": 10.5
+},
+"scoreAt": {
+"aa": "2026-12-19"
+},
+"src": [
+{
+"title": "Artificial Analysis(リーダーボード)",
+"url": "https://artificialanalysis.ai/leaderboards/models"
+},
+{
+"title": "OpenAI:GPT-6 Sol・Lunaの発表",
+"url": "https://openai.com/index/introducing-gpt-6-sol-and-luna"
+}
+],
+"added": "2026-12-20T00:40:00.000Z"
+},
+{
+"id": "inkling-2-mini",
+"name": "Inkling 2 Mini",
+"company": "Thinking Machines Lab",
+"country": "米国",
+"type": "llm",
+"tier": "小型(オープン)",
+"open": true,
+"released": "2026-11-20",
+"context": "100万トークン",
+"price": "",
+"desc": "OpenAIの元幹部らが設立したThinking Machines Lab(米国)のオープンウェイトモデル。「ループ型トランスフォーマー」という仕組みで、動くパラメーター数のわりに性能が高い。",
+"can": [
+"自前の環境での運用(重みを公開)",
+"効率重視の推論"
+],
+"notes": [],
+"keys": [
+"Inkling"
+],
+"scores": {
+"aa": 19,
+"cost": 0.71,
+"time": 46.3
+},
+"scoreAt": {
+"aa": "2026-12-19"
+},
+"src": [
+{
+"title": "Artificial Analysis(リーダーボード)",
+"url": "https://artificialanalysis.ai/leaderboards/models"
+},
+{
+"title": "Artificial Analysis:Inkling 2 Mini",
+"url": "https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5"
+}
+],
+"added": "2026-12-20T00:40:00.000Z"
+},
+{
+"id": "intellect-4",
+"name": "INTELLECT-4",
+"company": "Prime Intellect",
+"country": "米国",
+"type": "llm",
+"tier": "中位(オープン)",
+"open": true,
+"released": "2026-12-18",
+"context": "",
+"price": "",
+"desc": "米国のスタートアップPrime IntellectのオープンウェイトモデルでMITライセンス。総パラメーター284B(動くのは13B)で、長時間のコーディングや知的作業、複数エージェントのとりまとめを得意とする。独立機関による総合評価はまだない。",
+"can": [
+"長時間のコーディング",
+"複数エージェントのとりまとめ",
+"Hugging FaceやvLLMで公開初日から利用"
+],
+"notes": [],
+"keys": [
+"INTELLECT-4"
+],
+"scores": {},
+"scoreAt": {},
+"src": [
+{
+"title": "Prime Intellect(X)",
+"url": "https://x.com/PrimeIntellect/status/2134141352564969675"
+}
+],
+"added": "2026-12-20T00:40:00.000Z"
+},
+{
+"id": "muse-spark-1-3",
+"name": "Muse Spark 1.3",
+"company": "Meta",
+"country": "米国",
+"type": "llm",
+"tier": "中位",
+"open": false,
+"released": "",
+"context": "",
+"price": "",
+"desc": "Meta(米国)の中位モデル。大規模なエージェント・コーディング作業向けで、費用を抑えたいクラウド用途の第一候補とされる。重みを公開した「Muse Spark Open」(総816B、動くのは42B)もある。",
+"can": [
+"エージェント・コーディング作業",
+"費用を抑えたクラウド利用"
+],
+"notes": [],
+"keys": [
+"Muse Spark"
+],
+"scores": {
+"arena": 1497
+},
+"scoreAt": {
+"arena": "2026-12-17"
+},
+"src": [
+{
+"title": "LMArena(文章部門)",
+"url": "https://arena.ai/leaderboard/text"
+},
+{
+"title": "Scaler:Museモデルの解説",
+"url": "https://www.scaler.com/topics/meta-muse-models-explained-wonder-vs-spark-vs-glimmer-vs-code/"
+}
+],
+"added": "2026-12-20T00:40:00.000Z"
+},
+{
+"id": "gemini-4-argon",
+"name": "Gemini 4 Argon",
+"company": "Google",
+"country": "米国",
+"type": "llm",
+"tier": "上位",
+"open": false,
+"released": "2026-10-13",
+"context": "100万トークン",
+"price": "",
+"desc": "Gemini 4シリーズで最初に出たモデル。「効率的な最先端推論モデル」とされ、Carbonより応答が速く、使うトークンも少ない。安定した本番運用向けで、Arenaの文章部門では3位。",
+"can": [
+"安定した本番運用",
+"速い応答の推論"
+],
+"notes": [],
+"keys": [
+"Gemini 4 Argon",
+"Argon"
+],
+"scores": {
+"arena": 1523
+},
+"scoreAt": {
+"arena": "2026-12-17"
+},
+"src": [
+{
+"title": "LMArena(文章部門)",
+"url": "https://arena.ai/leaderboard/text"
+},
+{
+"title": "Yotta Labs:Gemini 4の使い分け",
+"url": "https://www.yottalabs.ai/post/gemini-4-neon-vs-hydrogen-vs-carbon-vs-argon-pricing-api"
+}
+],
+"added": "2026-12-20T00:40:00.000Z"
+},
+{
+"id": "gpt-image-2-5-sunburst",
+"name": "GPT-Image-2.5 Sunburst",
+"company": "OpenAI",
+"country": "米国",
+"type": "image",
+"tier": "",
+"open": null,
+"released": "",
+"context": "",
+"price": "",
+"desc": "OpenAI(米国)のGPT-Imageシリーズの画像生成モデル。人が見比べて投票するArenaの画像生成部門で1位。",
+"can": [],
+"notes": [],
+"keys": [
+"GPT-Image-2.5 Sunburst"
+],
+"scores": {
+"arena": 1428
+},
+"scoreAt": {
+"arena": "2026-12-16"
+},
+"src": [
+{
+"title": "LMArena(画像生成部門)",
+"url": "https://arena.ai/leaderboard/image/text-to-image"
+}
+],
+"added": "2026-12-20T00:40:00.000Z"
+},
+{
+"id": "gpt-image-2-6-sunburst",
+"name": "GPT-Image-2.6 Sunburst",
+"company": "OpenAI",
+"country": "米国",
+"type": "image",
+"tier": "",
+"open": null,
+"released": "",
+"context": "",
+"price": "",
+"desc": "OpenAI(米国)のGPT-Imageシリーズの新しい版(Medium設定)。Arenaの画像生成部門で2位。",
+"can": [],
+"notes": [],
+"keys": [
+"GPT-Image-2.6 Sunburst"
+],
+"scores": {
+"arena": 1415
+},
+"scoreAt": {
+"arena": "2026-12-16"
+},
+"src": [
+{
+"title": "LMArena(画像生成部門)",
+"url": "https://arena.ai/leaderboard/image/text-to-image"
+}
+],
+"added": "2026-12-20T00:40:00.000Z"
+},
+{
+"id": "mai-image-2-7",
+"name": "MAI-Image-2.7",
+"company": "Microsoft",
+"country": "米国",
+"type": "image",
+"tier": "",
+"open": null,
+"released": "",
+"context": "",
+"price": "",
+"desc": "Microsoft(米国)のAI部門MAIが開発した画像生成モデル。",
+"can": [],
+"notes": [],
+"keys": [
+"MAI-Image-2.7"
+],
+"scores": {
+"arena": 1378
+},
+"scoreAt": {
+"arena": "2026-12-16"
+},
+"src": [
+{
+"title": "LMArena(画像生成部門)",
+"url": "https://arena.ai/leaderboard/image/text-to-image"
+}
+],
+"added": "2026-12-20T00:40:00.000Z"
+},
+{
+"id": "muse-image-2",
+"name": "Muse Image 2",
+"company": "Meta",
+"country": "米国",
+"type": "image",
+"tier": "",
+"open": null,
+"released": "",
+"context": "",
+"price": "",
+"desc": "Meta(米国)が12月16日に出した画像生成モデル。写真のような画像からさまざまな画風のイラストまで作れ、画像の中の文字もくっきり描ける。Museアプリなどで使える。",
+"can": [],
+"notes": [],
+"keys": [
+"Muse Image 2"
+],
+"scores": {
+"arena": 1368
+},
+"scoreAt": {
+"arena": "2026-12-16"
+},
+"src": [
+{
+"title": "LMArena(画像生成部門)",
+"url": "https://arena.ai/leaderboard/image/text-to-image"
+}
+],
+"added": "2026-12-20T00:40:00.000Z"
+},
+{
+"id": "nano-banana-3",
+"name": "Nano Banana 3",
+"company": "Google",
+"country": "米国",
+"type": "image",
+"tier": "",
+"open": null,
+"released": "",
+"context": "",
+"price": "",
+"desc": "Google(米国)の画像生成・編集モデル。画像を背景・物体・文字のレイヤーに分けたり、背景を透過したりでき、何度直しても絵柄がぶれにくい。Geminiアプリで無料で使える(レイヤー分けは有料プラン)。",
+"can": [],
+"notes": [],
+"keys": [
+"Nano Banana 3"
+],
+"scores": {
+"arena": 1341
+},
+"scoreAt": {
+"arena": "2026-12-16"
+},
+"src": [
+{
+"title": "LMArena(画像生成部門)",
+"url": "https://arena.ai/leaderboard/image/text-to-image"
+}
+],
+"added": "2026-12-20T00:40:00.000Z"
+},
+{
+"id": "grok-imagine-image-2",
+"name": "Grok Imagine Image 2.0",
+"company": "SpaceXAI",
+"country": "米国",
+"type": "image",
+"tier": "",
+"open": null,
+"released": "",
+"context": "",
+"price": "",
+"desc": "SpaceXAI(旧xAI、米国)の画像生成モデル。",
+"can": [],
+"notes": [],
+"keys": [
+"Grok Imagine Image 2.0"
+],
+"scores": {
+"arena": 1318
+},
+"scoreAt": {
+"arena": "2026-12-16"
+},
+"src": [
+{
+"title": "LMArena(画像生成部門)",
+"url": "https://arena.ai/leaderboard/image/text-to-image"
+}
+],
+"added": "2026-12-20T00:40:00.000Z"
+},
+{
+"id": "reve-2-1",
+"name": "Reve 2.1",
+"company": "Reve",
+"country": "米国",
+"type": "image",
+"tier": "",
+"open": null,
+"released": "",
+"context": "",
+"price": "",
+"desc": "米国のReveの画像生成モデル。",
+"can": [],
+"notes": [],
+"keys": [
+"Reve 2.1"
+],
+"scores": {
+"arena": 1302
+},
+"scoreAt": {
+"arena": "2026-12-16"
+},
+"src": [
+{
+"title": "LMArena(画像生成部門)",
+"url": "https://arena.ai/leaderboard/image/text-to-image"
+}
+],
+"added": "2026-12-20T00:40:00.000Z"
+},
+{
+"id": "seedream-5-5",
+"name": "Seedream 5.5",
+"company": "ByteDance",
+"country": "中国",
+"type": "image",
+"tier": "",
+"open": null,
+"released": "",
+"context": "",
+"price": "",
+"desc": "TikTokを運営する中国ByteDanceの画像生成モデル。",
+"can": [],
+"notes": [],
+"keys": [
+"Seedream 5.5"
+],
+"scores": {
+"arena": 1294
+},
+"scoreAt": {
+"arena": "2026-12-16"
+},
+"src": [
+{
+"title": "LMArena(画像生成部門)",
+"url": "https://arena.ai/leaderboard/image/text-to-image"
+}
+],
+"added": "2026-12-20T00:40:00.000Z"
+},
+{
+"id": "muse-video-2",
+"name": "Muse Video 2",
+"company": "Meta",
+"country": "米国",
+"type": "video",
+"tier": "",
+"open": null,
+"released": "",
+"context": "",
+"price": "",
+"desc": "Meta(米国)が12月16日に出した動画生成モデル。4〜30秒・720pの動画を音付きで作れ、1つの指示から複数ショットの物語を作ったり、言葉で直したり、つなぎ目なく延長したりできる。Arenaの動画部門で2位に50点以上の差をつけて1位。",
+"can": [],
+"notes": [],
+"keys": [
+"Muse Video 2"
+],
+"scores": {
+"arena": 1595
+},
+"scoreAt": {
+"arena": "2026-12-16"
+},
+"src": [
+{
+"title": "LMArena(動画生成部門)",
+"url": "https://arena.ai/leaderboard/video/text-to-video"
+}
+],
+"added": "2026-12-20T00:40:00.000Z"
+},
+{
+"id": "gemini-omni-1-2-flash",
+"name": "Gemini Omni 1.2 Flash",
+"company": "Google",
+"country": "米国",
+"type": "video",
+"tier": "",
+"open": null,
+"released": "",
+"context": "",
+"price": "",
+"desc": "Google(米国)の動画生成モデル。Arenaの動画部門で2位。",
+"can": [],
+"notes": [],
+"keys": [
+"Gemini Omni 1.2 Flash"
+],
+"scores": {
+"arena": 1539
+},
+"scoreAt": {
+"arena": "2026-12-16"
+},
+"src": [
+{
+"title": "LMArena(動画生成部門)",
+"url": "https://arena.ai/leaderboard/video/text-to-video"
+}
+],
+"added": "2026-12-20T00:40:00.000Z"
+},
+{
+"id": "kling-4-0",
+"name": "Kling 4.0",
+"company": "Kuaishou",
+"country": "中国",
+"type": "video",
+"tier": "",
+"open": null,
+"released": "",
+"context": "",
+"price": "",
+"desc": "中国の動画アプリ大手、快手(Kuaishou)の動画生成モデル。",
+"can": [],
+"notes": [],
+"keys": [
+"Kling 4.0"
+],
+"scores": {
+"arena": 1507
+},
+"scoreAt": {
+"arena": "2026-12-16"
+},
+"src": [
+{
+"title": "LMArena(動画生成部門)",
+"url": "https://arena.ai/leaderboard/video/text-to-video"
+}
+],
+"added": "2026-12-20T00:40:00.000Z"
+},
+{
+"id": "grok-imagine-video-1-5",
+"name": "Grok Imagine Video 1.5",
+"company": "SpaceXAI",
+"country": "米国",
+"type": "video",
+"tier": "",
+"open": null,
+"released": "",
+"context": "",
+"price": "",
+"desc": "SpaceXAI(旧xAI、米国)の動画生成モデル。",
+"can": [],
+"notes": [],
+"keys": [
+"Grok Imagine Video 1.5"
+],
+"scores": {
+"arena": 1488
+},
+"scoreAt": {
+"arena": "2026-12-16"
+},
+"src": [
+{
+"title": "LMArena(動画生成部門)",
+"url": "https://arena.ai/leaderboard/video/text-to-video"
+}
+],
+"added": "2026-12-20T00:40:00.000Z"
+},
+{
+"id": "seedance-2-5",
+"name": "Seedance 2.5",
+"company": "ByteDance",
+"country": "中国",
+"type": "video",
+"tier": "",
+"open": null,
+"released": "",
+"context": "",
+"price": "",
+"desc": "中国ByteDanceの動画生成モデル(Dreamina)。30秒の動画生成に対応し、クリエイターの評価が高い。新版2.6が近く出るとの見方もある。",
+"can": [],
+"notes": [],
+"keys": [
+"Seedance 2.5"
+],
+"scores": {
+"arena": 1486
+},
+"scoreAt": {
+"arena": "2026-12-16"
+},
+"src": [
+{
+"title": "LMArena(動画生成部門)",
+"url": "https://arena.ai/leaderboard/video/text-to-video"
+}
+],
+"added": "2026-12-20T00:40:00.000Z"
+},
+{
+"id": "wan-3-0",
+"name": "Wan 3.0",
+"company": "Alibaba",
+"country": "中国",
+"type": "video",
+"tier": "",
+"open": null,
+"released": "",
+"context": "",
+"price": "",
+"desc": "中国アリババの動画生成モデル。",
+"can": [],
+"notes": [],
+"keys": [
+"Wan 3.0"
+],
+"scores": {
+"arena": 1476
+},
+"scoreAt": {
+"arena": "2026-12-16"
+},
+"src": [
+{
+"title": "LMArena(動画生成部門)",
+"url": "https://arena.ai/leaderboard/video/text-to-video"
+}
+],
+"added": "2026-12-20T00:40:00.000Z"
+},
+{
+"id": "skyreels-v4",
+"name": "SkyReels V4",
+"company": "Skywork AI",
+"country": "中国",
+"type": "video",
+"tier": "",
+"open": null,
+"released": "",
+"context": "",
+"price": "",
+"desc": "中国のSkywork AI(崑崙万維)の動画生成モデル。",
+"can": [],
+"notes": [],
+"keys": [
+"SkyReels V4"
+],
+"scores": {
+"arena": 1458
+},
+"scoreAt": {
+"arena": "2026-12-16"
+},
+"src": [
+{
+"title": "LMArena(動画生成部門)",
+"url": "https://arena.ai/leaderboard/video/text-to-video"
+}
+],
+"added": "2026-12-20T00:40:00.000Z"
+},
+{
+"id": "flux-3-video",
+"name": "FLUX 3 Video",
+"company": "Black Forest Labs",
+"country": "ドイツ",
+"type": "video",
+"tier": "",
+"open": null,
+"released": "",
+"context": "",
+"price": "",
+"desc": "ドイツのBlack Forest Labs(画像生成FLUXの開発元)の動画生成モデル。",
+"can": [],
+"notes": [],
+"keys": [
+"FLUX 3 Video"
+],
+"scores": {
+"arena": 1457
+},
+"scoreAt": {
+"arena": "2026-12-16"
+},
+"src": [
+{
+"title": "LMArena(動画生成部門)",
+"url": "https://arena.ai/leaderboard/video/text-to-video"
+}
+],
+"added": "2026-12-20T00:40:00.000Z"
+},
+{
+"id": "minimax-h3",
+"name": "MiniMax H3",
+"company": "MiniMax",
+"country": "中国",
+"type": "video",
+"tier": "",
+"open": null,
+"released": "",
+"context": "",
+"price": "",
+"desc": "中国MiniMaxの動画生成モデル。",
+"can": [],
+"notes": [],
+"keys": [
+"MiniMax H3"
+],
+"scores": {
+"arena": 1455
+},
+"scoreAt": {
+"arena": "2026-12-16"
+},
+"src": [
+{
+"title": "LMArena(動画生成部門)",
+"url": "https://arena.ai/leaderboard/video/text-to-video"
+}
+],
+"added": "2026-12-20T00:40:00.000Z"
+},
+{
+"id": "sora-2-pro",
+"name": "Sora 2 Pro",
+"company": "OpenAI",
+"country": "米国",
+"type": "video",
+"tier": "",
+"open": null,
+"released": "",
+"context": "",
+"price": "",
+"desc": "OpenAI(米国)の動画生成モデルSora 2の上位版。",
+"can": [],
+"notes": [],
+"keys": [
+"Sora 2 Pro"
+],
+"scores": {
+"arena": 1368
+},
+"scoreAt": {
+"arena": "2026-12-16"
+},
+"src": [
+{
+"title": "LMArena(動画生成部門)",
+"url": "https://arena.ai/leaderboard/video/text-to-video"
+}
+],
+"added": "2026-12-20T00:40:00.000Z"
+}
+]

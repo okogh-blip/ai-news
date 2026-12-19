@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>AIニュース</title>
-<meta name="description" content="国内外のAIニュースとXの注目ポスト、海外でバズったポストの日本語訳を、解説付きでまとめて読めるニュースアプリ。">
+<meta name="description" content="国内外のAIニュースとXの注目ポスト、海外でバズったポストの日本語訳を解説付きでまとめて読めるニュースアプリ。AIモデルのベンチマーク一覧つき。">
 <meta name="theme-color" content="#4fb3e8" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0f2338" media="(prefers-color-scheme: dark)">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -26,6 +26,46 @@ a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
 .wrap{max-width:1240px;margin:0 auto;padding:0 max(16px,env(safe-area-inset-right)) 0 max(16px,env(safe-area-inset-left))}.scroll{overflow-x:auto}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
+<style>
+body[data-view=models] .newsonly{display:none!important}
+body:not([data-view=models]) .modelsonly{display:none!important}
+.hr{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.views{display:flex;gap:2px;background:light-dark(rgba(255,255,255,.45),rgba(255,255,255,.08));border-radius:999px;padding:3px}
+.views button{border:0;background:none;border-radius:999px;min-height:42px;padding:0 18px;font-size:15px;font-weight:600;color:inherit}
+.views button[aria-pressed=true]{background:var(--bandink);color:var(--band)}
+.mstats{grid-template-columns:repeat(4,minmax(0,1fr))}
+#mSort{min-height:44px;font-size:16px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);padding:0 10px;max-width:100%}
+#mq{flex:1 1 160px;min-height:44px;font-size:16px;padding:0 14px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink)}
+.mlead{margin:20px 0 12px;font-size:17px}
+.mlead b{color:var(--acc)}
+#mList{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,460px),1fr));gap:10px}
+.mcard{display:grid;grid-template-columns:2.2em minmax(0,1fr);gap:8px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;cursor:pointer}
+.rk{font:700 22px/1.3 Outfit,"Noto Sans JP",sans-serif;color:var(--mut);text-align:center}
+.mcard:first-child .rk{color:var(--acc)}
+.mb h3{margin:0;font-size:17px;line-height:1.4;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.tag{font:600 12px/1 Inter,"Noto Sans JP",sans-serif;padding:5px 8px;border-radius:999px;background:var(--soft);color:var(--ink)}
+.tag.nw{background:var(--acc);color:#fff}
+.mrow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center;margin-top:8px}
+.mrow b{font:700 16px/1 Outfit,"Noto Sans JP",sans-serif;min-width:3.5em;text-align:end}
+.track{height:12px;background:var(--soft);border-radius:6px;overflow:hidden}
+.track span{display:block;height:100%;background:#4fb3e8;border-radius:6px}
+.mcard:first-child .track span{background:var(--acc)}
+.msub{margin:6px 0 0;font-size:13px;color:var(--mut)}
+.about{margin:36px 0 8px;padding-top:20px;border-top:1px solid var(--line);font-size:14px;color:var(--mut)}
+.about h2{font-size:18px;color:var(--ink);margin:0 0 8px}
+.about dt{font-weight:600;color:var(--ink);margin-top:10px}.about dd{margin:2px 0 0}
+.spec{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,190px),1fr));gap:8px;margin:18px 0 0}
+.spec div{background:var(--soft);border-radius:10px;padding:10px 12px}
+.spec dt{font-size:12px;color:var(--mut)}.spec dd{margin:2px 0 0;font-weight:600}
+.srow{margin:16px 0}
+.sh{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline;margin-bottom:6px}
+.sh span{font:700 22px/1 Outfit,"Noto Sans JP",sans-serif}
+.sh small{color:var(--mut);font-size:13px}
+.srow p{margin:6px 0 0;font-size:14px;color:var(--mut)}
+.rel{list-style:none;padding:0;margin:0}
+.rel li{padding:10px 0;border-bottom:1px solid var(--line)}
+.rel small{display:block;color:var(--mut);font-size:13px}
+</style>
 </head>
 <body>
 
@@ -46,14 +86,20 @@ h1{margin:0;font-size:clamp(34px,7vw,52px);line-height:1.05;font-weight:700}
 <div class="wrap">
 <div class="top">
 <div><h1>AIニュース</h1><p class="sub" id="upd">記事を読み込み中…</p></div>
-<button id="reload" type="button">再読み込み</button>
+<div class="hr"><nav class="views" aria-label="ページ"><button type="button" data-view="news" aria-pressed="true">ニュース</button><button type="button" data-view="models" aria-pressed="false">モデル</button></nav><button id="reload" type="button">再読み込み</button></div>
 </div>
-<div class="stats">
+<div class="stats newsonly">
 <div class="stat"><div class="num" id="sToday">–</div><div class="lbl">今日</div></div>
 <div class="stat"><div class="num" id="sWeek">–</div><div class="lbl">7日間</div></div>
 <div class="stat"><div class="num" id="sX">–</div><div class="lbl">うちX</div></div>
 <div class="stat"><div class="num" id="sUnread">–</div><div class="lbl">未読</div></div>
 <div class="stat"><div class="num" id="sSaved">–</div><div class="lbl">保存</div></div>
+</div>
+<div class="stats mstats modelsonly">
+<div class="stat"><div class="num" id="msCount">–</div><div class="lbl">掲載モデル</div></div>
+<div class="stat"><div class="num" id="msNew">–</div><div class="lbl">30日の新モデル</div></div>
+<div class="stat"><div class="num" id="msOpen">–</div><div class="lbl">オープンウェイト</div></div>
+<div class="stat"><div class="num" id="msCn">–</div><div class="lbl">中国のモデル</div></div>
 </div>
 <p id="status" role="status"></p>
 </div>
@@ -71,7 +117,7 @@ h1{margin:0;font-size:clamp(34px,7vw,52px);line-height:1.05;font-weight:700}
 .chips button[aria-pressed=true]{border-color:var(--ink);background:var(--ink);color:var(--bg);font-weight:600}
 .dot{width:9px;height:9px;border-radius:50%;flex:none;display:inline-block}
 </style>
-<div class="bar">
+<div class="bar newsonly">
 <div class="wrap">
 <div class="row">
 <div class="tabs" role="group" aria-label="表示">
@@ -120,12 +166,50 @@ main{padding:4px 0 40px}
 footer{border-top:1px solid var(--line);padding:20px 0 calc(36px + env(safe-area-inset-bottom));font-size:13px;color:var(--mut)}
 footer p{margin:0 0 6px;max-width:70ch}
 </style>
-<main class="wrap"><div id="list"><p class="empty">記事を読み込み中…</p></div><button type="button" id="more" hidden>もっと見る</button></main>
+<main class="wrap newsonly"><div id="list"><p class="empty">記事を読み込み中…</p></div><button type="button" id="more" hidden>もっと見る</button></main>
+
+<section id="models" class="modelsonly">
+<div class="bar">
+<div class="wrap">
+<div class="row">
+<div class="tabs" role="group" aria-label="モデルの種類">
+<button type="button" data-mtype="llm" aria-pressed="true">文章・推論</button>
+<button type="button" data-mtype="image" aria-pressed="false">画像生成</button>
+<button type="button" data-mtype="video" aria-pressed="false">動画生成</button>
+</div>
+<select id="mSort" aria-label="並べ替え"></select>
+<input id="mq" type="search" placeholder="モデル名・会社で検索" aria-label="モデルを検索">
+</div>
+<div class="chips scroll" role="group" aria-label="国で絞り込み">
+<button type="button" data-mreg="all" aria-pressed="true">すべての国</button>
+<button type="button" data-mreg="us" aria-pressed="false">米国</button>
+<button type="button" data-mreg="cn" aria-pressed="false">中国</button>
+<button type="button" data-mreg="eu" aria-pressed="false">欧州</button>
+<button type="button" data-mreg="other" aria-pressed="false">その他</button>
+<button type="button" id="mOpenOnly" aria-pressed="false">オープンウェイトのみ</button>
+</div>
+</div>
+</div>
+<div class="wrap">
+<p class="mlead" id="mLead">モデルを読み込み中…</p>
+<div id="mList"></div>
+<section class="about">
+<h2>ベンチマークの見方</h2>
+<dl>
+<dt>総合指標</dt><dd>独立した評価機関Artificial Analysisが、知識作業・コーディング・科学・エージェント作業など複数の評価をまとめた点数(Intelligence Index v5)。高いほど賢いことを示します。<a href="https://artificialanalysis.ai/leaderboards/models" target="_blank" rel="noopener">リーダーボード</a></dd>
+<dt>人の好み(Arena)</dt><dd>LMArenaで、人が2つのモデルの回答や作品を見比べて良い方に投票した結果のレーティング。文章・画像・動画の部門ごとに集計されます。<a href="https://arena.ai/leaderboard" target="_blank" rel="noopener">リーダーボード</a></dd>
+<dt>1タスクの費用・時間</dt><dd>Artificial Analysisが総合指標の評価を回したときの、1タスクあたりのAPI費用(米ドル)と所要時間。低いほど安く、速いことを示します。</dd>
+</dl>
+<p>スコアは各機関が公開した時点の値で、評価のしかたが違うため、指標どうしを直接比べることはできません。説明文はClaudeが公開情報をもとに書いたもので、確かめられない点は「未確認」としています。新しいモデルは、ニュースの自動更新のときに追加されます。</p>
+</section>
+</div>
+</section>
+
 
 <style>
 body.lock{overflow:hidden}
-#sheet{position:fixed;inset:0;z-index:30;background:var(--bg);overflow-y:auto;overscroll-behavior:contain}
-#sheet[hidden]{display:none}
+#sheet,#msheet{position:fixed;inset:0;z-index:30;background:var(--bg);overflow-y:auto;overscroll-behavior:contain}
+#sheet[hidden],#msheet[hidden]{display:none}
 .shbar{position:sticky;top:0;z-index:1;background:var(--bg);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top)}
 .shbar .in{max-width:760px;margin:0 auto;padding:8px 16px;display:flex;justify-content:space-between;align-items:center;gap:8px}
 .shbar button{min-height:44px;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:0 16px;font-size:15px}
@@ -151,6 +235,20 @@ body.lock{overflow:hidden}
 <p class="lead" id="shSum"></p>
 <section class="prose" id="shDetail"></section>
 <p class="orig">出典: <a id="shSrc" href="#" target="_blank" rel="noopener"></a></p>
+</div>
+</div>
+
+<div id="msheet" hidden role="dialog" aria-modal="true" aria-labelledby="mTitle">
+<div class="shbar"><div class="in"><button type="button" id="mBack">← モデル一覧へ</button></div></div>
+<div class="shbody">
+<div class="meta" id="mMeta"></div>
+<h2 id="mTitle"></h2>
+<p class="lead" id="mDesc"></p>
+<dl class="spec" id="mSpec"></dl>
+<section class="prose" id="mCan"></section>
+<section class="prose" id="mScores"></section>
+<section id="mNews"></section>
+<details class="srcd" id="mSrc"></details>
 </div>
 </div>
 
@@ -258,9 +356,22 @@ function hideSheet(){
   const el=document.querySelector(`.card[data-id="${CSS.escape(id)}"] .tl`);if(el)el.focus();
 }
 /* 記事ごとに #記事id のアドレスを付け、端末の「戻る」でも一覧に戻れるようにする */
+let view="news",routed=false;
+const baseHash=()=>view==="models"?"#models":location.pathname+location.search;
+function setView(v){view=v==="models"?"models":"news";document.body.dataset.view=view;for(const b of document.querySelectorAll("[data-view]"))b.setAttribute("aria-pressed",String(b.dataset.view===view));render();renderModels()}
 const openSheet=id=>{if(showSheet(id))history.pushState({sheet:id},"","#"+id)};
-const closeSheet=()=>{if(history.state&&history.state.sheet)history.back();else{hideSheet();history.replaceState(null,"",location.pathname+location.search)}};
-addEventListener("popstate",()=>{const id=location.hash.slice(1);if(id&&items.some(x=>x.id===id))showSheet(id);else hideSheet()});
+const closeSheet=()=>{if(history.state&&history.state.sheet)history.back();else{hideSheet();history.replaceState(null,"",baseHash())}};
+const openModel=id=>{if(showModel(id))history.pushState({msheet:id},"","#m-"+id)};
+const closeModel=()=>{if(history.state&&history.state.msheet)history.back();else{hideModel();history.replaceState(null,"",baseHash())}};
+function openNewsFromModel(id){hideModel();if(showSheet(id))history.replaceState({sheet:id},"","#"+id)}
+function route(){
+  const h=decodeURIComponent(location.hash.slice(1));
+  if(h.startsWith("m-")&&models.some(x=>x.id===h.slice(2))){hideSheet();if(view!=="models")setView("models");showModel(h.slice(2))}
+  else if(h&&h!=="models"&&items.some(x=>x.id===h)){hideModel();showSheet(h)}
+  else{hideSheet();hideModel();setView(h==="models"?"models":"news")}
+}
+addEventListener("popstate",route);
+document.querySelector(".views").addEventListener("click",e=>{const b=e.target.closest("[data-view]");if(!b)return;setView(b.dataset.view);scrollTo(0,0);history.replaceState(null,"",baseHash())});
 
 $("list").addEventListener("click",e=>{
   const card=e.target.closest(".card");if(!card)return;const id=card.dataset.id;
@@ -279,18 +390,119 @@ document.querySelector(".bar").addEventListener("click",e=>{
 $("q").addEventListener("input",e=>{state.q=e.target.value;shown=PAGE;render()});
 $("more").addEventListener("click",()=>{shown+=PAGE;render()});
 
+/* ---- モデル一覧(ベンチマーク) ---- */
+const MT={llm:"文章・推論",image:"画像生成",video:"動画生成"};
+const MSORT={llm:[["aa","総合指標が高い順"],["arena","人の好み(Arena)が高い順"],["cost","1タスクの費用が安い順"],["time","1タスクの時間が短い順"],["new","公開が新しい順"]],image:[["arena","人の好み(Arena)が高い順"],["new","公開が新しい順"]],video:[["arena","人の好み(Arena)が高い順"],["new","公開が新しい順"]]};
+const MET={
+  aa:{n:"総合指標",hi:true,at:"aa",d:"Artificial Analysisが、知識作業・コーディング・科学・エージェント作業などの評価をまとめた総合点(Intelligence Index v5)。高いほど賢い。"},
+  arena:{n:"人の好み(Arena)",hi:true,at:"arena",d:"LMArenaで、人が2つのモデルの回答や作品を見比べて良い方に投票した結果のレーティング。高いほど好まれている。"},
+  cost:{n:"1タスクの費用",hi:false,at:"aa",d:"Artificial Analysisが総合指標の評価を回したときの、1タスクあたりのAPI費用(米ドル)。低いほど安い。"},
+  time:{n:"1タスクの時間",hi:false,at:"aa",d:"同じ評価での、1タスクあたりの所要時間。短いほど速い。"}
+};
+const isHttps=u=>/^https:\/\//.test(String(u||""));
+const regOf=c=>c==="米国"?"us":c==="中国"?"cn":/フランス|ドイツ|英国|イギリス|スイス|オランダ|スウェーデン|フィンランド|欧州/.test(c)?"eu":"other";
+const fmtDay=s=>{const d=pd(s);return `${d.getFullYear()}/${d.getMonth()+1}/${d.getDate()}`};
+const fmtM=(k,v)=>v==null?"–":k==="cost"?"$"+(v<0.1?v.toFixed(3):v.toFixed(2)):k==="time"?v.toFixed(1)+"分":k==="arena"?v.toLocaleString("ja-JP"):String(v);
+let models=[],mLoaded=false,mOpenId=null;
+const ms={type:"llm",sort:"aa",reg:"all",open:false,q:""};
+
+const cleanM=x=>{
+  if(!x||typeof x!=="object"||!x.id||!x.name)return null;
+  const sc={};for(const k of Object.keys(MET)){const v=x.scores?.[k];if(v!=null&&v!==""&&isFinite(Number(v)))sc[k]=Number(v)}
+  const at={};if(x.scoreAt&&typeof x.scoreAt==="object")for(const k of["aa","arena"])if(/^\d{4}-\d{2}-\d{2}$/.test(x.scoreAt[k]||""))at[k]=x.scoreAt[k];
+  return{id:String(x.id),name:String(x.name),company:String(x.company||""),country:String(x.country||""),type:MT[x.type]?x.type:"llm",tier:String(x.tier||""),open:x.open===true?true:x.open===false?false:null,released:/^\d{4}-\d{2}-\d{2}$/.test(x.released||"")?x.released:"",context:String(x.context||""),price:String(x.price||""),desc:String(x.desc||""),can:Array.isArray(x.can)?x.can.map(String):[],notes:Array.isArray(x.notes)?x.notes.map(String):[],keys:(Array.isArray(x.keys)&&x.keys.length?x.keys:[x.name]).map(s=>String(s).toLowerCase()).filter(s=>s.length>2),scores:sc,scoreAt:at,src:Array.isArray(x.src)?x.src.filter(s=>isHttps(s?.url)).slice(0,10):[],added:String(x.added||"")};
+};
+const recent=()=>ymd(new Date(Date.now()-30*864e5));
+function mList(){
+  const q=ms.q.trim().toLowerCase(),k=ms.sort;
+  const list=models.filter(m=>m.type===ms.type&&(ms.reg==="all"||regOf(m.country)===ms.reg)&&(!ms.open||m.open===true)&&(!q||(m.name+" "+m.company+" "+m.country+" "+m.desc).toLowerCase().includes(q)));
+  if(k==="new")return list.sort((a,b)=>(b.released||"").localeCompare(a.released||"")||a.name.localeCompare(b.name));
+  const hi=MET[k].hi;
+  return list.sort((a,b)=>{const x=a.scores[k],y=b.scores[k];if(x==null&&y==null)return a.name.localeCompare(b.name);if(x==null)return 1;if(y==null)return -1;return hi?y-x:x-y});
+}
+function barW(k,v,vals){
+  if(v==null||!vals.length)return 0;
+  const mn=Math.min(...vals),mx=Math.max(...vals);
+  if(k==="aa")return Math.max(4,v/mx*100);
+  if(k==="arena"){const lo=mn-40;return Math.max(4,(v-lo)/(mx-lo)*100)}
+  const a=Math.log(mn),b=Math.log(mx);return b===a?100:Math.max(6,(b-Math.log(v))/(b-a)*94+6);
+}
+function renderModels(){
+  for(const b of document.querySelectorAll("[data-mtype]"))b.setAttribute("aria-pressed",String(b.dataset.mtype===ms.type));
+  for(const b of document.querySelectorAll("[data-mreg]"))b.setAttribute("aria-pressed",String(b.dataset.mreg===ms.reg));
+  const opts=MSORT[ms.type];if(!opts.some(o=>o[0]===ms.sort))ms.sort=opts[0][0];
+  const sel=$("mSort");sel.innerHTML=opts.map(([k,l])=>`<option value="${k}">${l}</option>`).join("");sel.value=ms.sort;
+  $("mOpenOnly").setAttribute("aria-pressed",String(ms.open));$("mOpenOnly").hidden=ms.type!=="llm";
+  if($("mq").value!==ms.q)$("mq").value=ms.q;
+  const r30=recent();
+  $("msCount").textContent=models.length;
+  $("msNew").textContent=models.filter(m=>m.released>=r30).length;
+  $("msOpen").textContent=models.filter(m=>m.open===true).length;
+  $("msCn").textContent=models.filter(m=>m.country==="中国").length;
+  if(!mLoaded)return;
+  const list=mList(),k=ms.sort,vals=k==="new"?[]:list.map(m=>m.scores[k]).filter(v=>v!=null);
+  const top=k==="new"?null:list.find(m=>m.scores[k]!=null);
+  const at=list.map(m=>m.scoreAt[k==="new"?"aa":MET[k].at]||"").sort().pop();
+  $("mLead").innerHTML=top?`${esc(MET[k].n)}の1位は<b>${esc(top.name)}</b>(${esc(top.company)})。${list.length}モデルを表示${at?` · スコアは${esc(fmtDay(at))}時点`:""}`:`${list.length}モデルを表示`;
+  if(!list.length){$("mList").innerHTML=`<p class="empty">条件に合うモデルはありません。</p>`;return}
+  let r=0;
+  $("mList").innerHTML=list.map(m=>{
+    const v=k==="new"?null:m.scores[k];if(v!=null)r++;
+    const sub=ms.type==="llm"?Object.keys(MET).filter(x=>x!==k&&m.scores[x]!=null).map(x=>`${MET[x].n} ${fmtM(x,m.scores[x])}`).join(" · "):"";
+    return `<article class="mcard" data-mid="${esc(m.id)}"><div class="rk">${v!=null?r:"–"}</div><div class="mb"><h3><button type="button" class="tl">${esc(m.name)}</button>${m.open===true?`<span class="tag">オープン</span>`:""}${m.released>=r30?`<span class="tag nw">新着</span>`:""}</h3><div class="meta"><span>${esc(m.company)}</span><span>${esc(m.country)}</span>${m.released?`<span>公開 ${esc(fmtDay(m.released))}</span>`:""}${m.tier?`<span>${esc(m.tier)}</span>`:""}</div>${k==="new"?"":`<div class="mrow"><div class="track"><span style="width:${barW(k,v,vals).toFixed(1)}%"></span></div><b>${fmtM(k,v)}</b></div>`}${sub?`<p class="msub">${esc(sub)}</p>`:""}</div></article>`;
+  }).join("");
+}
+function fillModel(m){
+  $("mMeta").innerHTML=`<span class="cat">${MT[m.type]}</span><span>${esc(m.company)}</span><span>${esc(m.country)}</span>${m.released?`<span>公開 ${esc(fmtDay(m.released))}</span>`:""}${m.open===true?`<span class="tag">オープンウェイト</span>`:""}`;
+  $("mTitle").textContent=m.name;
+  $("mDesc").textContent=m.desc;
+  const spec=[["会社",m.company],["国",m.country],["位置づけ",m.tier],["公開日",m.released?fmtDay(m.released):"未確認"]];
+  if(m.type==="llm")spec.push(["重み",m.open===true?"公開(オープンウェイト)":m.open===false?"非公開":"未確認"],["扱える長さ",m.context||"未確認"],["API料金(100万トークン 入力/出力)",m.price||"未確認"]);
+  $("mSpec").innerHTML=spec.filter(r=>r[1]).map(([a,b])=>`<div><dt>${esc(a)}</dt><dd>${esc(b)}</dd></div>`).join("");
+  $("mCan").innerHTML=m.can.length?`<h2 class="sec">できること</h2><ul>${m.can.map(c=>`<li>${esc(c)}</li>`).join("")}</ul>`:"";
+  const same=models.filter(x=>x.type===m.type);
+  const rows=Object.keys(MET).filter(k=>m.scores[k]!=null).map(k=>{
+    const vals=same.map(x=>x.scores[k]).filter(v=>v!=null),rank=vals.filter(v=>MET[k].hi?v>m.scores[k]:v<m.scores[k]).length+1,at=m.scoreAt[MET[k].at];
+    return `<div class="srow"><div class="sh"><b>${MET[k].n}</b><span>${fmtM(k,m.scores[k])}</span><small>${vals.length}モデル中${rank}位${at?` · ${esc(fmtDay(at))}時点`:""}</small></div><div class="track"><span style="width:${barW(k,m.scores[k],vals).toFixed(1)}%"></span></div><p>${MET[k].d}</p></div>`;
+  }).join("");
+  $("mScores").innerHTML=`<h2 class="sec">ベンチマーク</h2>`+(rows||`<p class="mut">独立した評価機関のスコアはまだありません。</p>`)+(m.notes.length?`<h3>各社の発表などによるスコア</h3><ul>${m.notes.map(n=>`<li>${esc(n)}</li>`).join("")}</ul>`:"");
+  const rel=items.filter(i=>{const t=(i.title+" "+i.summary+" "+i.ja+" "+i.detail).toLowerCase();return m.keys.some(k=>t.includes(k))}).slice(0,8);
+  $("mNews").innerHTML=`<h2 class="sec">関連ニュース</h2>`+(rel.length?`<ul class="rel">${rel.map(i=>{const d=pd(i.date);return `<li><button type="button" class="tl" data-nid="${esc(i.id)}">${esc(i.title)}</button><small>${esc(i.source)} · ${d.getMonth()+1}/${d.getDate()}</small></li>`}).join("")}</ul>`:`<p class="mut">このアプリのニュースには、まだ関連する記事がありません。</p>`);
+  $("mSrc").hidden=!m.src.length;
+  $("mSrc").innerHTML=m.src.length?`<summary>情報源(${m.src.length}件)</summary><ul class="srcs">${m.src.map(s=>`<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title||s.url)}</a></li>`).join("")}</ul>`:"";
+}
+function showModel(id){
+  const m=models.find(x=>x.id===id);if(!m)return false;
+  mOpenId=id;fillModel(m);$("msheet").hidden=false;document.body.classList.add("lock");$("msheet").scrollTop=0;$("mBack").focus();
+  return true;
+}
+function hideModel(){
+  if(!mOpenId)return;const id=mOpenId;mOpenId=null;$("msheet").hidden=true;
+  if($("sheet").hidden)document.body.classList.remove("lock");
+  const el=document.querySelector(`.mcard[data-mid="${CSS.escape(id)}"] .tl`);if(el)el.focus();
+}
+document.querySelector("#models .tabs").addEventListener("click",e=>{const b=e.target.closest("[data-mtype]");if(b){ms.type=b.dataset.mtype;ms.sort=MSORT[ms.type][0][0];renderModels()}});
+document.querySelector("#models .chips").addEventListener("click",e=>{const b=e.target.closest("[data-mreg]");if(b){ms.reg=b.dataset.mreg;renderModels()}else if(e.target.closest("#mOpenOnly")){ms.open=!ms.open;renderModels()}});
+$("mSort").addEventListener("change",e=>{ms.sort=e.target.value;renderModels()});
+$("mq").addEventListener("input",e=>{ms.q=e.target.value;renderModels()});
+$("mList").addEventListener("click",e=>{const c=e.target.closest(".mcard");if(c)openModel(c.dataset.mid)});
+$("mBack").addEventListener("click",()=>closeModel());
+$("mNews").addEventListener("click",e=>{const b=e.target.closest("[data-nid]");if(b)openNewsFromModel(b.dataset.nid)});
+addEventListener("keydown",e=>{if(e.key==="Escape"&&mOpenId&&$("sheet").hidden)closeModel()});
+
 async function load(manual){
   const btn=$("reload");btn.disabled=true;if(manual)status("読み込み中…");
-  try{
-    const res=await fetch("data/news.json?t="+Date.now(),{cache:"no-store"});
-    if(!res.ok)throw new Error(res.status);
-    const arr=await res.json();
-    const before=new Set(items.map(i=>i.id));
+  const get=p=>fetch(p+"?t="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()});
+  const[nr,mr]=await Promise.allSettled([get("data/news.json"),get("data/models.json")]);
+  if(nr.status==="fulfilled"){
+    const before=new Set(items.map(i=>i.id)),arr=nr.value;
     items=(Array.isArray(arr)?arr:[]).map(clean).filter(Boolean).sort((a,b)=>a.date<b.date?1:a.date>b.date?-1:a.added<b.added?1:a.added>b.added?-1:0);
     loaded=true;render();
     if(manual){const n=items.filter(i=>!before.has(i.id)).length;status(n?`新しい記事が${n}件あります。`:"新しい記事はありません。")}
-    const id=location.hash.slice(1);if(id&&!openId&&items.some(x=>x.id===id))showSheet(id);
-  }catch(e){loaded=true;render();$("upd").textContent="記事を読み込めませんでした。通信状態を確かめて「再読み込み」を押してください。"}
+  }else{loaded=true;render();$("upd").textContent="記事を読み込めませんでした。通信状態を確かめて「再読み込み」を押してください。"}
+  if(mr.status==="fulfilled"){models=(Array.isArray(mr.value)?mr.value:[]).map(cleanM).filter(Boolean);mLoaded=true;renderModels();if(mOpenId){const m=models.find(x=>x.id===mOpenId);if(m)fillModel(m)}}
+  else if(!mLoaded)$("mLead").textContent="モデルの一覧を読み込めませんでした。通信状態を確かめて「再読み込み」を押してください。";
+  if(!routed){routed=true;route()}
   btn.disabled=false;
 }
 $("reload").addEventListener("click",()=>load(true));
