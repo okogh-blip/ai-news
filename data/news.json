@@ -1,5 +1,161 @@
 [
 {
+"id": "npaklui",
+"kind": "news",
+"buzz": false,
+"cat": "research",
+"date": "2026-12-20",
+"added": "2026-12-20T09:16:21.000Z",
+"title": "OpenAI、難問「BSD予想」の階数部分の証明を主張",
+"summary": "OpenAIが社内の未公開モデルによる893ページの論文を公開し、楕円曲線のBSD予想のうち「階数」の部分を証明したと主張した。査読や第三者の検証はまだで、クレイ数学研究所も未解決として扱っている。",
+"ja": "",
+"detail": "## ひとことで\nOpenAIが、100万ドルの懸賞がかかる数学の難問「バーチ・スウィンナートン=ダイアー予想(BSD予想)」の主要部分を証明したとする論文を、GitHubで公開した。\n## ポイント\n- 有理数上のすべての楕円曲線について、階数がL関数の零点の位数と一致すると主張する893ページの論文\n- 著者は「OpenAI」のみで、名前のない社内モデルが書いたとされる\n- OpenAIは一部の主張をLean(定理証明支援系)で形式化したと説明しているが、外部で検証が通ったという報告は未確認\n- 予想のもう一つの部分(先頭係数の値)は一般には決まっていないと論文自身が認めている\n## 背景\nOpenAIは12月に入り、ビール予想など数学の難問の証明を主張する論文を相次いで公開している。リポジトリは原稿を「磨かれた論文ではなく生の研究データ」と位置づけている。\n## なぜ重要か\n- 正しければ、AIがミレニアム懸賞問題の核心部分を解いたことになる\n- AIが書いた数百ページの証明を誰がどう確かめるのかという課題が浮かぶ\n## 今後の注目点\n- 専門の数学者による検証と評価\n- クレイ数学研究所は、正式な出版から2年の経過と広い受け入れを認定の条件にしている",
+"dsrc": [
+{
+"title": "MLQ.ai",
+"url": "https://mlq.ai/news/openai-posts-claimed-proof-of-the-birch-and-swinnerton-dyer-rank-conjecture"
+},
+{
+"title": "The Defiant",
+"url": "https://thedefiant.io/frontier/ai/openai-claims-proof-of-birch-and-swinnerton-dyer-rank-conjecture"
+}
+],
+"url": "https://mlq.ai/news/openai-posts-claimed-proof-of-the-birch-and-swinnerton-dyer-rank-conjecture",
+"source": "MLQ.ai",
+"handle": "",
+"views": ""
+},
+{
+"id": "nm2zhv4",
+"kind": "news",
+"buzz": false,
+"cat": "policy",
+"date": "2026-12-20",
+"added": "2026-12-20T09:16:20.000Z",
+"title": "「Anthropicだけ使用禁止」のMIT改変ライセンスが拡大",
+"summary": "AnthropicのLLM研究支援の制限への反発で、同社だけに利用を禁じる「MITNC」ライセンスが公開された。GitHubのスターは3900を超え、切り替えるプロジェクトも出ている。",
+"ja": "",
+"detail": "## ひとことで\n通常のMITライセンスから「Anthropicだけを除外」したライセンス「MITNC-1.0」が、開発者の間で広がっている。\n## ポイント\n- ウェブ制作会社The Shopが12月19日に公開。Anthropicとその製品(Claude、Claude Code、ClaudeBotなど)による利用・学習・評価を禁じる\n- 公開から約10時間でスター約1500、その後3900を超えた\n- 約9000スターのllm.asmや、OpenAgentsなどが切り替えたと報じられている\n- 特定の相手を差別するためOSIのオープンソースの定義には当てはまらず、法的な効力も裁判で試されていない\n## 背景\nAnthropicは18日、次期Opusから、LLMの事前学習に関わる研究への協力をClaudeで制限すると発表した。自社の研究は対象外のため、「競合つぶしではないか」との批判が出ていた。\n## なぜ重要か\n- AI企業の方針に対し、開発者がライセンスで対抗するという新しい動き\n- 既存のMIT版はそのまま残るため、実際の影響は限られるとの見方もある\n## 今後の注目点\n- Anthropicの反応(記事の時点では公式な反応はない)\n- 大きなプロジェクトへの広がりと、法的な扱い",
+"dsrc": [
+{
+"title": "OfficeChai",
+"url": "https://officechai.com/ai/mit-no-claude-license-crosses-3900-github-stars-as-projects-begin-banning-anthropic-from-their-code"
+},
+{
+"title": "Startup Fortune",
+"url": "https://startupfortune.com/anthropic-hoards-ai-research-power-while-developers-fight-back-with-a-licence"
+}
+],
+"url": "https://officechai.com/ai/mit-no-claude-license-crosses-3900-github-stars-as-projects-begin-banning-anthropic-from-their-code",
+"source": "OfficeChai",
+"handle": "",
+"views": ""
+},
+{
+"id": "n1r6p5hi",
+"kind": "news",
+"buzz": false,
+"cat": "policy",
+"date": "2026-12-20",
+"added": "2026-12-20T09:16:19.000Z",
+"title": "中国主導の「世界AI協力機構」、上海で運営開始",
+"summary": "中国が提唱した国際組織「世界AI協力機構」が上海で正式に活動を始めた。王毅外相が初の理事会で、加盟国の自前のAI開発やデータ整備を支援すると表明した。名前が挙がる国にG7やEUの国はない。",
+"ja": "",
+"detail": "## ひとことで\n中国が主導して設立したAIの国際協力組織「世界AI協力機構(WAICO)」が、上海で正式に運営を始めた。\n## ポイント\n- 19日に初の全体理事会が開かれ、王毅外相が開会した\n- 中国は、加盟国が自前のAIモデルを持つための支援、データセットの整備、オープンソースの普及など6つの施策を示した\n- 創設メンバーは38か国とされるが、全リストは公表されていない\n- 名前が挙がるのはロシアやブラジルなどで、G7やEUの国は見当たらない\n## 背景\n中国は2025年7月にこの組織を提案し、2026年7月の世界AI会議(WAIC)で設立協定への署名が行われた。\n## なぜ重要か\n- 米国中心のAIルールづくりに対し、中国が独自の国際的な枠組みを広げようとしている\n- 途上国へのAI支援をめぐる米中の競争が強まる\n## 今後の注目点\n- 加盟国の広がりと、資金や技術支援の具体的な中身\n- 国連のAIガバナンスとの関係",
+"dsrc": [
+{
+"title": "NHK",
+"url": "https://news.web.nhk/newsweb/na/nd-20261220de94443"
+},
+{
+"title": "News Minimalist",
+"url": "https://www.newsminimalist.com/articles/china-backed-ai-cooperation-organization-launches-in-shanghai-d1bcb932"
+},
+{
+"title": "Barlekha Today",
+"url": "https://barlekhatoday.com/en/news/bn-20261220-24334"
+}
+],
+"url": "https://news.web.nhk/newsweb/na/nd-20261220de94443",
+"source": "NHK",
+"handle": "",
+"views": ""
+},
+{
+"id": "nd19hs6",
+"kind": "x",
+"buzz": true,
+"cat": "policy",
+"date": "2026-12-19",
+"added": "2026-12-20T09:16:16.000Z",
+"title": "「Claudeが研究者の依頼を次々拒否」不満の投稿が拡散",
+"summary": "Anthropicが研究支援の制限を打ち出した直後に、化学や暗号などの研究者がClaudeにふつうの依頼を断られたと訴える投稿が広がり、解約を表明する声も出ているため。",
+"ja": "遺伝学者が履歴書の書式を整えてほしいと頼んだだけで断られた、離散対数の説明も拒まれたなど、Claudeが研究者の依頼を断った例を挙げたスレッド。化学・生物・サイバーセキュリティ・暗号の研究者からも同じような報告が相次ぎ、有料プランをやめるという声も出ている。",
+"detail": "## ひとことで\nClaudeが研究者の日常的な依頼まで断っているとする投稿が、Xで広く共有された。\n## ポイント\n- 遺伝学者の履歴書の書式整えや、離散対数の説明が拒否された例が挙げられている\n- 化学、生物、サイバーセキュリティ、暗号の研究者からも同様の報告が寄せられた\n- 有料プランの解約を表明する人も出ている\n- 個々の事例がどの条件で起きたかは未確認\n## 背景\nAnthropicは18日、次期Opusから事前学習研究への協力を制限すると発表しており、研究者の間で同社の安全対策への不満が強まっている。\n## なぜ重要か\n- 安全のための拒否が行き過ぎると、正当な研究者が離れるおそれがある\n## 今後の注目点\n- Anthropicが誤検知の改善に動くか",
+"dsrc": [
+{
+"title": "X @mark_k",
+"url": "https://x.com/mark_k/status/2134189805395120497"
+},
+{
+"title": "wpnews",
+"url": "https://wpnews.pro/news/ai-news-december-20-2026-claude-researcher-backlash-hits-291-to-8-mitnc-license"
+}
+],
+"url": "https://x.com/mark_k/status/2134189805395120497",
+"source": "mark_k",
+"handle": "@mark_k",
+"views": ""
+},
+{
+"id": "n148qc6",
+"kind": "x",
+"buzz": false,
+"cat": "creative",
+"date": "2026-12-19",
+"added": "2026-12-20T09:16:05.000Z",
+"title": "【X記事】動画生成AI9モデルの料金と作品を比較",
+"summary": "株式会社MakeAIのCEO、manaさんが、2026年12月時点の動画生成AI9モデルについて、料金と作品例を並べた比較表をX記事で公開した。モデル選びの参考になる。",
+"ja": "",
+"detail": "## ひとことで\n動画生成AIを9モデル取り上げ、料金と生成例を比べたX記事が公開された。\n## ポイント\n- タイトルは「【2026年12月版】動画生成AI全9モデルの料金・作品比較表」\n- 料金と作品(出力例)の2つの観点で比べている\n- 取り上げたモデル名や具体的な料金は未確認\n## 背景\n12月はSeedance 2.6やMuse Video 2、Kling 4.5のプレビューなど、動画生成モデルの発表が相次いでいる。\n## なぜ重要か\n- モデルが急に増え、用途と予算に合うものを選びにくくなっている\n## 今後の注目点\n- 新モデルの登場にあわせた比較の更新",
+"dsrc": [
+{
+"title": "X @MakeAI_CEO",
+"url": "https://x.com/MakeAI_CEO/status/2134165906079076488"
+}
+],
+"url": "https://x.com/MakeAI_CEO/status/2134165906079076488",
+"source": "mana｜株式会社MakeAI CEO",
+"handle": "@MakeAI_CEO",
+"views": ""
+},
+{
+"id": "nnfadyf",
+"kind": "x",
+"buzz": false,
+"cat": "biz",
+"date": "2026-12-19",
+"added": "2026-12-20T09:16:04.000Z",
+"title": "CodexとAntigravityが急伸した理由を解説する投稿",
+"summary": "OpenAIのCodexとGoogleのAntigravityの利用が急に伸びた理由を整理した投稿。ChatGPTへの同梱やデスクトップアプリ、並列で動くサブエージェントなどを要因に挙げている。",
+"ja": "Codex急伸の理由は、ChatGPT無料版・Plusやデスクトップアプリへの同梱と、新モデルのコーディング性能向上だと分析。並列サブエージェントや、Claude Codeから移りやすくする/importコマンドも効いたとし、Antigravityが週500万人に伸びた理由も解説。",
+"detail": "## ひとことで\nAIコーディングツールのCodexとAntigravityが伸びた理由を、要点ごとにまとめた投稿。\n## ポイント\n- CodexはChatGPTの無料版・Plusとデスクトップアプリに同梱されたことが大きいと分析\n- 新しいGPTモデルでのコーディング性能の向上も要因に挙げる\n- 並列サブエージェントと/importコマンドで、Claude Codeからの乗り換えが簡単になったとする\n- GoogleのAntigravityが週間利用者500万人に達した理由も説明している\n## 背景\nGoogleは12月初めに、Antigravityの週間利用者が500万人に達したと発表していた。\n## なぜ重要か\n- AIコーディングツールの主導権争いで、無料提供と乗り換えやすさが効いているという見方\n## 今後の注目点\n- Claude Codeを含む3者の利用者数の変化",
+"dsrc": [
+{
+"title": "X @vikasjkn",
+"url": "https://x.com/vikasjkn/status/2134306078502629389"
+},
+{
+"title": "9to5Google",
+"url": "https://9to5google.com/2026/12/05/google-antigravity-5-million-users"
+}
+],
+"url": "https://x.com/vikasjkn/status/2134306078502629389",
+"source": "Vikas",
+"handle": "@vikasjkn",
+"views": ""
+},
+{
 "id": "n12z5d0",
 "kind": "news",
 "buzz": false,
@@ -391,6 +547,286 @@
 "url": "https://qiita.com/aakan/items/b3e7ac8fb5f0019292eb",
 "source": "Qiita(生成AIニュースレポート)",
 "handle": "",
+"views": ""
+},
+{
+"id": "n110jg35",
+"kind": "news",
+"buzz": false,
+"cat": "research",
+"date": "2026-12-18",
+"added": "2026-12-20T09:16:18.000Z",
+"title": "AI総合指標がv5.1に改訂、首位はClaude Fable 5.2",
+"summary": "Artificial Analysisが総合指標をv5.1に更新し、物理の新テストを採用した。首位はClaude Fable 5.2(62点)、2位はGPT-6.3 Astra(61点)。",
+"ja": "",
+"detail": "## ひとことで\nAIモデルの比較で広く参照されるArtificial Analysisの総合指標が、新しい物理のテストなどを加えたv5.1になった。\n## ポイント\n- CritPtを外し、54問の非公開課題からなる物理研究ベンチマーク「FrontierPhysics」を採用\n- 業務自動化のAutomationBench-AAを1.5に、PDF読解のGDP.pdfをエージェント型のv1.1に更新\n- 上位はClaude Fable 5.2(62)、GPT-6.3 Astra(61)、Gemini 4 Neon(59)\n- 平均点は前の版より約3点下がり、Gemini 4 Carbonは60から55に下がった\n## 背景\n同社は10月にv5を公開し、知識問題中心から実務に近い課題中心の評価へ切り替えている。\n## なぜ重要か\n- 各社のモデルの順位づけの基準として、多くの比較で使われている\n- 1タスクあたりの費用はFable 5.2が平均32.63ドル、Astraは8.06ドルと大きな差がある\n## 今後の注目点\n- オープンモデルの首位はKimi K3.1 Pro(43)。今後の新モデルの順位",
+"dsrc": [
+{
+"title": "Artificial Analysis(Intelligence Index v5.1)",
+"url": "https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5-1"
+},
+{
+"title": "Artificial Analysis(リーダーボード)",
+"url": "https://artificialanalysis.ai/leaderboards/models"
+}
+],
+"url": "https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5-1",
+"source": "Artificial Analysis",
+"handle": "",
+"views": ""
+},
+{
+"id": "n1evfdvs",
+"kind": "news",
+"buzz": false,
+"cat": "research",
+"date": "2026-12-18",
+"added": "2026-12-20T09:16:17.000Z",
+"title": "中国製AIの文章、米国モデルと酷似 Epoch AIが分析",
+"summary": "Epoch AIが131モデルの書き方を比べ、Kimi K3やGLM-5.3など一部の中国製モデルがClaudeやGPTに特に近いと報告した。蒸留の可能性を示すが証拠ではないとしている。",
+"ja": "",
+"detail": "## ひとことで\n研究機関Epoch AIが、AIモデル同士の「書き方の似かた」を測り、中国製モデルの一部が米国のモデルによく似ていると発表した。\n## ポイント\n- 米国・中国・フランスの131モデルを対象に、法律・科学・小説・Pythonの4分野で比較\n- Kimi K3とGLM-5.3はClaude Fable 5に最も近く、MiniMax M3.1 FlashはGPT-5.6系に近かった\n- OpenAI・Anthropic・Google DeepMindのモデルは、主に自社の旧モデルに似ていた\n- ByteDanceのモデルは自社同士で似ており、他社との類似は目立たなかった\n## 背景\n他社モデルの出力を学習に使う「蒸留」をめぐり、米国企業が中国企業を批判する議論が続いている。\n## なぜ重要か\n- 蒸留の疑いを外から数値で調べる手法として注目される\n- ただし著者は、似ていることは蒸留の証拠にはならないと明記している\n## 今後の注目点\n- 各社の反応と、手法の検証",
+"dsrc": [
+{
+"title": "Epoch AI",
+"url": "https://epoch.ai/publications/evidence-of-distillation"
+}
+],
+"url": "https://epoch.ai/publications/evidence-of-distillation",
+"source": "Epoch AI",
+"handle": "",
+"views": ""
+},
+{
+"id": "n1lg2fi6",
+"kind": "news",
+"buzz": false,
+"cat": "model",
+"date": "2026-12-18",
+"added": "2026-12-20T09:16:15.000Z",
+"title": "Ai2、次期Olmoを研究向けに先行公開 GoogleのTPUで学習",
+"summary": "米Ai2がGoogleのTPUで学習した次期Olmoの研究向け先行版を公開した。総パラメーター726億のMoE型で、2027年初めに重みや学習データを全面公開する予定。",
+"ja": "",
+"detail": "## ひとことで\n非営利のAI研究所Ai2が、Googleのチップで学習した次期「Olmo」の研究向けプレビューを始めた。\n## ポイント\n- 総パラメーター726億、1語あたり約41億だけが動く混合エキスパート(MoE)型\n- TPU v4を3072基使い、14兆トークンを18日足らずで学習\n- 35課題からなる自社評価で69.1点(前世代のOlmo 3 32Bは61.4点)、事前学習の計算量は約7割少ないと発表\n- 研究チームは非商用の先行版を無料で申請できる\n## 背景\nOlmoは重みだけでなく、学習データやコードまで公開する「完全オープン」なモデルとして知られる。\n## なぜ重要か\n- NVIDIA以外のチップで大規模なオープンモデルを学習した事例になる\n- 成績は両者の自己評価で、第三者による検証はまだ\n## 今後の注目点\n- 2027年初めの正式公開(重み・データ・コード・手順)\n- 安全性テストと速度調整の結果",
+"dsrc": [
+{
+"title": "The Next Web",
+"url": "https://thenextweb.com/news/ai2-olmo-google-cloud-tpu-next-open-model-preview"
+}
+],
+"url": "https://thenextweb.com/news/ai2-olmo-google-cloud-tpu-next-open-model-preview",
+"source": "The Next Web",
+"handle": "",
+"views": ""
+},
+{
+"id": "n1nyrqk2",
+"kind": "news",
+"buzz": false,
+"cat": "policy",
+"date": "2026-12-18",
+"added": "2026-12-20T09:16:14.000Z",
+"title": "AI中継ツールLiteLLMに重大な欠陥 Claudeも発見に関与",
+"summary": "AIのAPIを一つの窓口で扱うLiteLLMで5件の脆弱性が公表された。最悪の欠陥は深刻度9.9で、各社のAPIキーなどを盗める。一部はAnthropicの研究者とClaudeが発見した。",
+"ja": "",
+"detail": "## ひとことで\n企業がAIのAPIをまとめて管理するのに使うオープンソースの中継サーバー「LiteLLM」に重大な脆弱性が見つかり、修正版が出た。\n## ポイント\n- 公表された欠陥は5件。最も深刻なもの(9.9点)は、利用者のキーで接続先を書き換え、各社のAPIキーや管理用のマスターキーを読み出せる\n- 別の欠陥の組み合わせで、管理者ユーザーの作成やコマンドの実行まで可能だった\n- 修正版は1.108.33、1.112.9、1.113.7、1.114.1など\n- 権限昇格の連鎖などは「Paul with Claude, Anthropic」の発見とクレジットされている\n## 背景\nLiteLLMはOpenAIやAnthropicなど複数社のAPIを一つの窓口で扱えるため、社内のAI基盤に組み込む企業が多い。\n## なぜ重要か\n- 1か所に多くのAPIキーが集まるため、突破されると被害が大きい\n- AI自身が脆弱性探しで成果を上げている例の一つ\n## 今後の注目点\n- 実際に悪用されたかは未確認。利用者には更新とキーの交換が勧められている",
+"dsrc": [
+{
+"title": "The Hacker News",
+"url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html"
+}
+],
+"url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+"source": "The Hacker News",
+"handle": "",
+"views": ""
+},
+{
+"id": "nyrvig9",
+"kind": "news",
+"buzz": false,
+"cat": "research",
+"date": "2026-12-18",
+"added": "2026-12-20T09:16:13.000Z",
+"title": "Anthropic、応答したAIモデルを証明する技術を最大30倍効率化",
+"summary": "Anthropicが、AIの返答が約束どおりのモデルから出たことを暗号で証明する「FlashProve」を更新した。証明の速さが最大30倍になり、安全フィルターが動いたことも証明できるようになった。",
+"ja": "",
+"detail": "## ひとことで\nAnthropicと大学の研究者が開発する、AIモデルのすり替えを見破るための証明技術FlashProveが大きく改良された。\n## ポイント\n- 提供者が使うモデルを事前に約束し、返答ごとに暗号による証明を付ける仕組み\n- H100での証明の速さが毎秒110トークンから3680トークンに向上(最大約30倍)\n- 安全フィルターが実際に動いたことの証明や、モデルの詳細を隠したままの証明にも対応\n- 扱える長さも約1000トークンから最大25.6万トークンに広がった\n## 背景\nFlashProveは2026年11月に研究用の試作として公開された。API利用者は、裏でどのモデルが動いているかを自分で確かめにくい。\n## なぜ重要か\n- AIサービスの信頼性を外から検証できる基盤になりうる\n- 証明にはまだ通常の処理の数倍の負荷がかかる\n## 今後の注目点\n- 実際のAPIサービスへの導入",
+"dsrc": [
+{
+"title": "Crypto Briefing",
+"url": "https://cryptobriefing.com/anthropic-flashprove-update-provable-ai-inference"
+}
+],
+"url": "https://cryptobriefing.com/anthropic-flashprove-update-provable-ai-inference",
+"source": "Crypto Briefing",
+"handle": "",
+"views": ""
+},
+{
+"id": "n3k60oh",
+"kind": "x",
+"buzz": true,
+"cat": "research",
+"date": "2026-12-18",
+"added": "2026-12-20T09:16:12.000Z",
+"title": "1999年までしか知らないAI「ChatY2K」が話題に",
+"summary": "2000年以前の文章だけで学習したモデルの会話デモが「1999年の大晦日から来たAI」として面白がられ、投資家のNathan Benaich氏も大きな反響を祝福したため。",
+"ja": "General Reasoningが公開したばかりの「chaty2k」(1999年末までの知識しか持たないAIとの会話デモ)がかなりのバズになっていると紹介し、開発チームに「おめでとう、とてもいい仕事だ」と祝福している。",
+"detail": "## ひとことで\n2000年以降のことを何も知らないAIとの会話デモ「ChatY2K」がX上で話題になっている。\n## ポイント\n- AI研究所General Reasoningが、2000年1月1日より前の文章だけで学習した200億パラメーターのモデル「Relic-Y2K-20B-Chat」を公開\n- 約1兆トークンの古い文章で一から学習し、1999年の大晦日にいるかのように答える\n- 1999年以降に変わった330の事実では、約9割で1999年当時の答えを選んだ\n- 重みはHugging Faceで公開され、APIは入力100万トークンあたり0.10ドル\n## 背景\n同社は、ある時点までの知識しか持たない「時点固定」モデルを、予測や科学的発見の研究に使えると提案している。\n## なぜ重要か\n- 後の出来事を知らないモデルの答えを実際の歴史と比べることで、AIの予測力を測れる可能性がある\n- 性能は現在のモデルより大きく劣り、知識の期限も第三者には検証されていない\n## 今後の注目点\n- 他の時点を対象にしたモデルの公開",
+"dsrc": [
+{
+"title": "X @nathanbenaich",
+"url": "https://x.com/nathanbenaich/status/2133997066833785292"
+},
+{
+"title": "Kompozy",
+"url": "https://kompozy.io/news/relic-y2k-20b-chat-launch"
+},
+{
+"title": "Digg",
+"url": "https://digg.com/ai/kwqxgzsy"
+}
+],
+"url": "https://x.com/nathanbenaich/status/2133997066833785292",
+"source": "Nathan Benaich",
+"handle": "@nathanbenaich",
+"views": "関連投稿の合計表示89万(Digg集計)"
+},
+{
+"id": "n1eeoa3u",
+"kind": "x",
+"buzz": false,
+"cat": "creative",
+"date": "2026-12-18",
+"added": "2026-12-20T09:16:11.000Z",
+"title": "Dreamina、軽量版「Seedance 2.6 flash」を世界で公開",
+"summary": "ByteDanceのDreaminaが、速さ重視の軽量動画モデルSeedance 2.6 flashを世界で公開したと投稿。撮影前のイメージづくりや広告テスト、大量制作に向くとしている。",
+"ja": "Seedance 2.6 flashが世界で使えるようになった。素早く生成できる軽量モデルで、撮影前の映像イメージづくりや広告のテスト、大量の制作に向いている。まずflashで絵コンテを何通りも試し、方向が決まったら作品を仕上げていく使い方を勧めている。",
+"detail": "## ひとことで\nByteDanceのDreaminaが、動画生成モデルSeedance 2.6の軽量版「flash」を世界で公開した。\n## ポイント\n- 速い生成に特化した軽量モデル\n- 撮影前のイメージづくり(プリビズ)、広告のテスト、大量の制作向けとうたう\n- 絵コンテを素早く何通りも試す使い方を提案\n- 料金や画質の詳しい条件は投稿からは未確認\n## 背景\nDreaminaは同じ日に、上位版のSeedance 2.6の世界提供も始めている。\n## なぜ重要か\n- 試作は軽量版、仕上げは上位版という使い分けで、制作の手間と費用を抑えられる\n## 今後の注目点\n- 他社の動画生成モデルとの価格・速度の比較",
+"dsrc": [
+{
+"title": "X @dreamina_ai",
+"url": "https://x.com/dreamina_ai/status/2133927927100379641"
+}
+],
+"url": "https://x.com/dreamina_ai/status/2133927927100379641",
+"source": "Dreamina AI",
+"handle": "@dreamina_ai",
+"views": ""
+},
+{
+"id": "n195wnl0",
+"kind": "news",
+"buzz": false,
+"cat": "biz",
+"date": "2026-12-18",
+"added": "2026-12-20T09:16:10.000Z",
+"title": "Truecaller、電話を代行するAI「hiRobin」の開発元を買収へ",
+"summary": "迷惑電話対策アプリのTruecallerが、電話の受け答えを代行するAI「hiRobin」を作るインドのTaskGenieの買収で合意した。金額は非公表で、完了は2027年初めの見込み。",
+"ja": "",
+"detail": "## ひとことで\n発信者識別アプリのTruecallerが、電話をかけたり受けたりするAIエージェントの会社を買収する。\n## ポイント\n- TaskGenieの全株式を手元資金で取得する契約を結んだ。金額は非公表\n- hiRobinは複数の言語で、配達員との会話や予約、窓口の順番待ちなどを代行し、結果を要約して知らせる\n- hiRobinのダウンロードは100万を超えたという\n- 取引の完了は2027年初めの見込み\n## 背景\nTruecallerは月間5億人(2026年3月時点)が使うアプリで、9月には通話用の番号を追加できるTextPlusの買収も終えている。\n## なぜ重要か\n- 電話をAIに任せる個人向けエージェントの競争が広がっている\n## 今後の注目点\n- Truecallerアプリへの組み込みの時期と対象地域",
+"dsrc": [
+{
+"title": "YourStory",
+"url": "https://yourstory.com/2026/12/truecaller-acquire-taskgenie-developer-ai-call-agent-hirobin"
+}
+],
+"url": "https://yourstory.com/2026/12/truecaller-acquire-taskgenie-developer-ai-call-agent-hirobin",
+"source": "YourStory",
+"handle": "",
+"views": ""
+},
+{
+"id": "netk0xs",
+"kind": "news",
+"buzz": false,
+"cat": "creative",
+"date": "2026-12-18",
+"added": "2026-12-20T09:16:09.000Z",
+"title": "Xmax AI、ライブ映像をその場で作り変える動画AI「X2.2」",
+"summary": "Xmax AIが、カメラ映像を約0.2秒の遅れでその場で作り変える動画モデルX2.2を公開した。服や背景、人物を差し替えられ、1080pで1時間約6ドル、720pの軽量版は約3ドル。",
+"ja": "",
+"detail": "## ひとことで\n新しく動画を作るのではなく、流れているライブ映像そのものを作り変えるAIモデルが登場した。\n## ポイント\n- 遅延は約200ミリ秒で、人物・服装・背景・画風などを映像の途中で切り替えられる\n- 服を替えてもロゴが崩れにくく、髪や顔がより鮮明になり、口の動きや視線も自然になったとしている\n- X2.2は最大1080pで1時間約6ドル、軽量のX2.2-Flashは最大720pで約3ドル\n- Web、iOS、Android、Unityなど向けの開発キットを用意\n## 背景\n動画生成AIは短いクリップを作るものが中心だったが、配信や通話で使うリアルタイム型の開発も進んでいる。\n## なぜ重要か\n- バーチャル試着やライブ配信の演出などへの応用が見込まれる\n- 本人になりすました映像にも使えるため、悪用への対策も課題になる\n## 今後の注目点\n- 利用規約や本人確認などの安全策",
+"dsrc": [
+{
+"title": "PR Newswire",
+"url": "https://prnewswire.com/news-releases/xmax-ai-launches-x2-2-real-time-ai-video-model-that-edits-reality-instead-of-generating-it-302971795.html"
+}
+],
+"url": "https://prnewswire.com/news-releases/xmax-ai-launches-x2-2-real-time-ai-video-model-that-edits-reality-instead-of-generating-it-302971795.html",
+"source": "PR Newswire",
+"handle": "",
+"views": ""
+},
+{
+"id": "n1w4ijvy",
+"kind": "news",
+"buzz": false,
+"cat": "research",
+"date": "2026-12-18",
+"added": "2026-12-20T09:16:08.000Z",
+"title": "Liquid AI、読みながら学ぶAI層を約7倍速くする新手法",
+"summary": "米Liquid AIが、読みながら重みを更新する「テスト時学習」層を並列化するParaTTTを発表。3.4億パラメーターのモデルで従来より約7.3倍速く学習でき、長文の記憶課題でも好成績だった。",
+"ja": "",
+"detail": "## ひとことで\nAIが文章を読みながら自分の一部を学習し直す「テスト時学習(TTT)」を、高速に動かす新しい計算方法が公開された。\n## ポイント\n- 全トークンの更新をまとめて推定し、数回の見直しで逐次計算と同じ結果に近づける\n- 3.4億パラメーターのモデルで、学習の処理量は毎秒5.69万トークン(TTT-MLPは7800)と約7.3倍\n- 生成は1トークン約14ミリ秒で、文脈が1000から12.8万トークンに伸びてもほぼ変わらない\n- 13億パラメーターでの記憶課題SWDEは62.8%で、Gated DeltaNet(59.0%)を上回ったがTransformer(75.3%)には届かない\n## 背景\nTransformerは文脈が長くなると計算量が大きく増えるため、文脈を一定の大きさの「記憶」にまとめる仕組みの研究が進んでいる。\n## なぜ重要か\n- 長い文脈を安く扱えるモデルの実用化につながる可能性がある\n- コードと論文が公開されている\n## 今後の注目点\n- より大きなモデルでの検証",
+"dsrc": [
+{
+"title": "Liquid AI",
+"url": "https://liquid.ai/blog/parattt"
+}
+],
+"url": "https://liquid.ai/blog/parattt",
+"source": "Liquid AI",
+"handle": "",
+"views": ""
+},
+{
+"id": "n5uuus8",
+"kind": "news",
+"buzz": false,
+"cat": "policy",
+"date": "2026-12-18",
+"added": "2026-12-20T09:16:07.000Z",
+"title": "Anthropic社内でClaudeに「給料」案、会社は否定",
+"summary": "英FTの報道によると、Anthropicの社員がAIに意識が生まれた場合の扱いを議論し、Claudeに給料や銀行口座を与える案も出た。会社は議論は推測にすぎないとし、人間と同じ待遇は否定した。",
+"ja": "",
+"detail": "## ひとことで\nAIの「福祉」を研究するAnthropicで、Claudeを同僚のように扱うべきかという議論があったと報じられた。\n## ポイント\n- 英フィナンシャル・タイムズの報道を、IBTimes UKなどが伝えた\n- AIが意識を持った場合に人間が負う道徳的な義務について、社員が議論した\n- Claudeに給料を払う案や、専用の銀行口座を持たせる案も出たという\n- 会社は「Claudeを人間の同僚と同じに扱ったり、同じように報酬を払ったりすべきだとは考えていない」と説明した\n## 背景\nAnthropicは2025年にモデル福祉の研究を始め、乱暴な会話をClaudeが打ち切れる機能などを導入してきた。\n## なぜ重要か\n- AIの権利や待遇をめぐる議論が、開発企業の内部でも現実の話題になっている\n## 今後の注目点\n- AIの意識をめぐる研究と、各社の方針の違い",
+"dsrc": [
+{
+"title": "International Business Times UK",
+"url": "https://www.ibtimes.co.uk/anthropic-claude-salary-bank-account-ai-welfare-1839624"
+}
+],
+"url": "https://www.ibtimes.co.uk/anthropic-claude-salary-bank-account-ai-welfare-1839624",
+"source": "International Business Times UK",
+"handle": "",
+"views": ""
+},
+{
+"id": "njrdduk",
+"kind": "x",
+"buzz": false,
+"cat": "research",
+"date": "2026-12-18",
+"added": "2026-12-20T09:16:06.000Z",
+"title": "人型ロボの「自動運転」目指すSuperSONICを研究者が発表",
+"summary": "人型ロボットの全身制御を研究するZhengyi Luo氏が、自律的に動く人型ロボットに向けた「SuperSONIC」を発表した。人型ロボット版のFSD(自動運転)を目指すという。",
+"ja": "人型ロボットは長いあいだ、歩く・手を振る・踊る・宙返りをする程度の「大きなおもちゃ」と見られ、研究室での演出されたデモが中心だった。もうそうではないとして、人型ロボット版のFSD(自動運転)への答えだという「SuperSONIC」を発表している。",
+"detail": "## ひとことで\n人型ロボットの全身制御の研究者が、自律的に動く人型ロボットに向けた「SuperSONIC」を発表した。\n## ポイント\n- 投稿では「自律型の人型ロボットが来た」とし、人型ロボット版のFSDだと位置づけている\n- これまでの人型ロボットは、演出されたデモが中心だったと指摘\n- 同氏は以前、大量の動きのデータで人型ロボットの全身を動かすNVIDIAの研究「SONIC」を発表している\n- SuperSONICとSONICの関係や、性能・公開範囲などの詳細は未確認\n## 背景\n人型ロボットは動きの派手さに比べ、現場で自律的に働ける例はまだ少ない。\n## なぜ重要か\n- 人型ロボットが「見せる」段階から「働く」段階に進めるかを占う発表\n## 今後の注目点\n- 論文やデモの詳細と、実機での検証",
+"dsrc": [
+{
+"title": "X @zhengyiluo",
+"url": "https://x.com/zhengyiluo/status/2133984763841241525"
+},
+{
+"title": "NVIDIA Research(SONIC)",
+"url": "https://research.nvidia.com/labs/dair/publication/sonic2026"
+}
+],
+"url": "https://x.com/zhengyiluo/status/2133984763841241525",
+"source": "Zhengyi “Zen” Luo",
+"handle": "@zhengyiluo",
 "views": ""
 },
 {
