@@ -1,5 +1,123 @@
 [
 {
+"id": "n1dq6tuk",
+"kind": "news",
+"buzz": false,
+"cat": "policy",
+"date": "2026-12-20",
+"added": "2026-12-20T22:11:57.000Z",
+"title": "米上院、AI半導体の輸出規制法案を全会一致で可決",
+"summary": "米上院が20日未明、AI半導体の対中流出を防ぐ法案群をまとめた一括法案を全会一致で可決した。チップの所在確認や製造装置の販売制限を含み、21日に再開する下院で採決される可能性がある。",
+"ja": "",
+"detail": "## ひとことで\n米上院が、AI向け先端半導体と製造装置の輸出規制を強める一括法案を全会一致で通した。下院が可決すれば大統領の署名に進む。\n## ポイント\n- 「AI Overwatch法」「Chip Security法」「MATCH法」などを一つにまとめた法案で、トム・コットン議員が提出した\n- 中国・イラン・キューバ・北朝鮮への最先端AIチップの輸出を禁じ、海外で売るチップには所在の確認を求める\n- 敵対国の企業への半導体製造装置の販売を制限し、同盟国にも同じ水準の規制を求める\n- 米国のAIモデルの盗用対策や、輸出規制違反の罰金引き上げも盛り込まれた\n## 背景\nこれらの法案は国防権限法案に組み込まれていたが、同法案が今月、下院で3度否決されたため、切り離して審議された。エヌビディアの規制対象チップが中国に渡った経緯をめぐる公聴会が続いていた。\n## なぜ重要か\n- 成立すればAIチップの流通管理が法律で義務づけられ、エヌビディアなどの海外販売に影響する\n- 製造装置の規制は、オランダのASMLなど同盟国の企業にも及びうる\n## 今後の注目点\n- 下院で、3分の2の賛成が必要な迅速手続きによる採決が行われるか\n- オランダ政府など同盟国の反発の行方",
+"dsrc": [
+{
+"title": "The Next Web:US Senate passes AI chip export curbs, and the House may vote Monday",
+"url": "https://thenextweb.com/news/senate-passes-chip-export-controls-overwatch-match-chip-security-act"
+}
+],
+"url": "https://thenextweb.com/news/senate-passes-chip-export-controls-overwatch-match-chip-security-act",
+"source": "The Next Web",
+"handle": "",
+"views": ""
+},
+{
+"id": "n19q5e2s",
+"kind": "x",
+"buzz": true,
+"cat": "biz",
+"date": "2026-12-20",
+"added": "2026-12-20T22:11:55.000Z",
+"title": "マスク氏「Grok Botは採算か学習データか」投稿が拡散",
+"summary": "有料ユーザーから利用枠の急減に不満が相次ぐ中、マスク氏がGrok Botの利用上限の考え方を説明した。採算が合わないなら会話を学習に使わせてほしいという趣旨で、議論を呼んでいる。",
+"ja": "Grok Botの利用上限は、利用者からの収入が少なくとも赤字にならないこと、または利用者が会話をGrokの学習に使うのを認めることのどちらかが前提だと説明。赤字のうえに学習にも使えない状態は続けられないと述べた。",
+"detail": "## ひとことで\nイーロン・マスク氏が、Grok Botの利用上限について「採算が取れるか、学習への利用を認めてもらうか」の二択だという考えを投稿した。\n## ポイント\n- 投稿は、利用上限についてのユーザーの質問への返信\n- 赤字で、しかも学習にも使えない状態は持続できないとの考えを示した\n- 直前には、有料ユーザーから利用枠が異常な速さで減るとの報告が相次ぎ、マスク氏は「直す」と応じていた\n- データ共有を有効にすると利用枠がリセットされる仕組みが試されているとの報告もある(未確認)\n## 背景\nGrok BotはSpaceXAIのサービスで、利用量に上限がある。AIサービスは計算の費用が重く、各社が料金と利用枠の設計に苦心している。\n## なぜ重要か\n- 利用者のデータを利用枠の「対価」とする考え方を、経営トップが明言した\n- プライバシーと使いやすさの兼ね合いが改めて問われる\n## 今後の注目点\n- データ共有と利用枠を結びつける仕組みが正式に導入されるか",
+"dsrc": [
+{
+"title": "X @elonmusk",
+"url": "https://x.com/elonmusk/status/2134430783687499789"
+},
+{
+"title": "AGI Hunt:Grok Bot Usage Bug",
+"url": "https://agihunt.info/en/story/1a28e9577cb8729e56c1f2c5725"
+}
+],
+"url": "https://x.com/elonmusk/status/2134430783687499789",
+"source": "Elon Musk",
+"handle": "@elonmusk",
+"views": ""
+},
+{
+"id": "n1d7hjvu",
+"kind": "x",
+"buzz": true,
+"cat": "policy",
+"date": "2026-12-20",
+"added": "2026-12-20T22:11:53.000Z",
+"title": "シャラメ、SNLで「AIに安全策を」と即興で訴え拡散",
+"summary": "映画「デューン」最終章の宣伝でSNLの司会を務めたティモシー・シャラメが、番組の最後に即興でAIの安全策を訴えた。人気俳優の率直な言葉として注目を集めている。",
+"ja": "SNLの締めのあいさつで、シャラメが放送禁止用語まじりに、AIの安全策をつくるよう即興で訴えたと紹介。発言の内容を書き起こし、そばにいた出演者たちの反応にも注目してほしいとしている。",
+"detail": "## ひとことで\n俳優ティモシー・シャラメが米人気番組SNLの最後に、AIに歯止めをかけるよう呼びかけ、その場面を伝える投稿が広く共有された。\n## ポイント\n- シャラメは4度目のSNL司会で、「デューン PART3」の宣伝を兼ねて出演した\n- 自分は専門家ではないと断ったうえで、専門家が安全策を求めていると述べ、技術を握る人々に対応を求めた\n- 台本にない発言とみられ、会場の反応はまばらだった\n## 背景\nSNLは今シーズン、エヌビディアのフアンCEOやAnthropicのアモデイCEOを題材にしたコントを放送してきた。「デューン」の世界には、考える機械と戦った「バトラーの聖戦」という設定がある。\n## なぜ重要か\n- AIの安全をめぐる議論が、テック業界の外の大衆文化にまで広がっていることを示す\n## 今後の注目点\n- ハリウッドの俳優や監督からAIへの発言が続くか",
+"dsrc": [
+{
+"title": "X @SpencerAlthouse",
+"url": "https://x.com/SpencerAlthouse/status/2134530907285463515"
+},
+{
+"title": "TechCrunch:Timothée Chalamet closes SNL with a plea for AI guardrails",
+"url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails"
+}
+],
+"url": "https://x.com/SpencerAlthouse/status/2134530907285463515",
+"source": "Spencer Althouse",
+"handle": "@SpencerAlthouse",
+"views": ""
+},
+{
+"id": "n1u72kwa",
+"kind": "news",
+"buzz": false,
+"cat": "biz",
+"date": "2026-12-20",
+"added": "2026-12-20T22:11:52.000Z",
+"title": "米企業へのAIの代理電話、7月以降で260万件超",
+"summary": "音声セキュリティ企業Pindropによると、利用者に代わってAIが企業に電話をかけるケースが7月以降、同社の監視先だけで260万件を超えた。銀行などは規約の改定やAIの遮断で対応を始めている。",
+"ja": "",
+"detail": "## ひとことで\n利用者の代わりにAIエージェントが企業の窓口に電話する動きが急増し、企業側が対応を迫られている。\n## ポイント\n- Pindropの集計では、同社が監視する米企業へのAIによる電話は7月以降で260万件超\n- 多くは悪意のない用件だが、1つのボットが60の金融機関に計350回以上電話した例もあった\n- 米ウェルズ・ファーゴは、利用者のAIエージェントの行動は利用者の責任とする規約に改めた\n- 英HSBCは外部のAIエージェントを遮断し、ログイン情報を渡さないよう呼びかけた\n## 背景\nChatGPTの追加機能やMetaのAIエージェント「Muse」などが電話をかけられるようになった。Museが電話に対応した後、Pindropの顧客先ではボットからの電話が月1000件超に増えたという。数字はBBCが報じたもの。\n## なぜ重要か\n- 人がAIの電話を受ける時代から、AIがAIに電話する時代への移行が始まっている\n- 本人確認や責任の所在など、顧客対応のルールの見直しが必要になる\n## 今後の注目点\n- AIからの電話を専用の窓口や社内AIに回す仕組みが広がるか\n- 金融機関の規約や規制当局の動き",
+"dsrc": [
+{
+"title": "JFeed:AI Bots Made 2.6 Million Calls to US Businesses Since July",
+"url": "https://www.jfeed.com/tech/ai-bot-calls-flood-customer-service"
+}
+],
+"url": "https://www.jfeed.com/tech/ai-bot-calls-flood-customer-service",
+"source": "JFeed",
+"handle": "",
+"views": ""
+},
+{
+"id": "n1iotkb5",
+"kind": "news",
+"buzz": false,
+"cat": "creative",
+"date": "2026-12-20",
+"added": "2026-12-20T22:11:48.000Z",
+"title": "ヴィルヌーヴ監督「デューン最終章にAIは使っていない」",
+"summary": "「デューン PART3」のドゥニ・ヴィルヌーヴ監督が、作品にAIは使っていないと明言した。CGは多用したがAIは使っておらず、AIが人の創造性に取って代わるなら問題だとの考えを示した。",
+"ja": "",
+"detail": "## ひとことで\n大作映画の監督が、生成AIを使わずに作品を仕上げたと明言し、AIとの付き合い方について自分の考えを語った。\n## ポイント\n- ロサンゼルス・タイムズの取材に、コンピューターで作った映像は多いがAIは使っていないと答えた\n- AIを使う映画人を批判するつもりはなく、人の創造性を広げる道具であれば善しあしはないとの立場\n- 一方で、プロンプトから文章を作ることには学びも経験も伴わず、既存作品の焼き直しになると指摘した\n## 背景\n「デューン PART3」はシリーズ最終章で、記録的な興行となった週末に公開された。主演のティモシー・シャラメも同じ週末、米番組SNLでAIの安全策を訴えている。\n## なぜ重要か\n- 映画制作での生成AIの使い方について、「道具」と「人の代わり」の線引きを大物監督が示した\n## 今後の注目点\n- 「AI不使用」を打ち出す作品が増えるか\n- 制作現場での生成AIの利用ルールづくりの行方",
+"dsrc": [
+{
+"title": "TechCrunch:'Dune' director says 'there's no AI in the film'",
+"url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film"
+}
+],
+"url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film",
+"source": "TechCrunch",
+"handle": "",
+"views": ""
+},
+{
 "id": "npaklui",
 "kind": "news",
 "buzz": false,
@@ -79,6 +197,76 @@
 "url": "https://news.web.nhk/newsweb/na/nd-20261220de94443",
 "source": "NHK",
 "handle": "",
+"views": ""
+},
+{
+"id": "n1yehz2d",
+"kind": "news",
+"buzz": false,
+"cat": "policy",
+"date": "2026-12-19",
+"added": "2026-12-20T22:11:51.000Z",
+"title": "FAAのAI管制支援ツールに内部告発「導入が性急」",
+"summary": "米連邦航空局(FAA)の航空管制官が議会への内部告発で、管制官に推奨を出すAIツール「SMART」の導入が性急で、現場の混乱と負担を招き、乗客の安全を脅かしていると訴えた。",
+"ja": "",
+"detail": "## ひとことで\nFAAの管制官が、AIツール「SMART」の導入のしかたが空の安全を損なっていると議会に告発した。\n## ポイント\n- 告発したのは航空管制官のマイケル・レジェント氏で、弁護士を通じて議会に開示された\n- SMARTは管制官に推奨を出すAIツールで、この秋、推奨が現場の専門家の判断と食い違った事例が複数あったとする\n- ツールが役立つ可能性は否定しないが、導入が急すぎて混乱と余計な作業を生んでいると主張している\n## 背景\nFAAのトップは、高高度を飛ぶ航空機の監視などをAIに任せる構想を推している。11月には全米で離陸停止が起き数千便に影響したが、当局はAIとの関係を否定している。\n## なぜ重要か\n- 人命に直結する分野でのAI導入の進め方に、現場から疑問の声が上がった\n- 管制へのAI活用を広げる議論に影響する可能性がある\n## 今後の注目点\n- FAAの正式な回答と議会の対応\n- SMARTの運用が見直されるか",
+"dsrc": [
+{
+"title": "TechCrunch:FAA whistleblower says AI rollout is leaving air traffic controllers 'confused and frustrated'",
+"url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated"
+}
+],
+"url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated",
+"source": "TechCrunch",
+"handle": "",
+"views": ""
+},
+{
+"id": "n10drumx",
+"kind": "news",
+"buzz": false,
+"cat": "model",
+"date": "2026-12-19",
+"added": "2026-12-20T22:11:50.000Z",
+"title": "Google、AIコーディングの消費を抑える「SpannerCG」",
+"summary": "Google Cloudが、コードの関係をグラフにしてAIエージェントに調べさせる道具「SpannerCG」を公開。社内試験でトークンを最大50%、ツール呼び出しを最大65%減らせた。",
+"ja": "",
+"detail": "## ひとことで\nAIコーディングエージェントがコードを探し回る手間を減らすため、Googleがコードの構造をグラフにして問い合わせられる道具を公開した。\n## ポイント\n- 関数の定義や呼び出し関係、リポジトリ間の依存関係をデータベースのSpanner上にグラフとして記録する\n- エージェントはMCPやコマンドラインで接続し、grepやファイル全体の読み込みの代わりにグラフを問い合わせる\n- Claude Code、OpenAI Codex、Google Antigravityなどに対応する\n- 社内のA/B試験では、トークン消費が最大50%、ツール呼び出しが最大65%減った(コードの構成などで差がある)\n## 背景\nコーディングエージェントは作業の多くをコード探しに費やすとされ、費用と時間の無駄が課題になっていた。ソースコード自体は利用者の環境に残り、構造の情報だけを利用者のSpannerに保存する。\n## なぜ重要か\n- 大規模なコードでエージェントを使うときの費用を抑えられる可能性がある\n- 変更の影響範囲を決まった手順で調べられ、安全確認にも役立つ\n## 今後の注目点\n- 社外の利用者による効果の検証\n- ほかの開発ツールとの連携の広がり",
+"dsrc": [
+{
+"title": "Google Cloud Blog:Cut AI coding agent token costs with code graphs on Spanner",
+"url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner"
+}
+],
+"url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+"source": "Google Cloud Blog",
+"handle": "",
+"views": ""
+},
+{
+"id": "nsmmywn",
+"kind": "x",
+"buzz": false,
+"cat": "research",
+"date": "2026-12-19",
+"added": "2026-12-20T22:11:49.000Z",
+"title": "Google Research、AIが専門家向けにモデルを調整",
+"summary": "Google Researchが、専門家向けに基盤モデルの調整をAIエージェントが代行する実験的な仕組み「Model Specializer」を紹介した。模擬評価では76%の実行で性能が向上した。",
+"ja": "専門家が基盤モデルを自分の用途に合わせて調整するのを手伝う、実験的な自律エージェントの仕組み「Model Specializer」を発表。主要なベンチマークでの試験では、76%の実行で性能が向上したと説明し、詳しくはブログで紹介している。",
+"detail": "## ひとことで\nGoogle Researchが、データの確認から微調整までをAIエージェントが進める実験的なシステムを公開した。\n## ポイント\n- データ処理・調査・コード作成・監査を受け持つ複数のエージェントが連携し、隔離された環境で作業する\n- 監査役のエージェントが、報告された評価値を実行記録と照らし合わせて確かめる\n- 13のデータセットを使った模擬評価で、76%の実行で性能が向上し、作業は平均1.5時間未満(短いもので約45分)だった\n- GemmaやMedGemmaなどを土台にでき、早期利用の申し込みを受け付けている\n## 背景\nモデルを自分の分野に合わせるには機械学習の専門知識が必要で、医療などの専門家には壁が高かった。今回の評価は模擬環境で行われ、実際の使いやすさは今後の検証が必要としている。\n## なぜ重要か\n- 機械学習の専門家がいなくても、分野に特化したモデルを試作できるようになる可能性がある\n## 今後の注目点\n- 早期利用での実際の成果\n- 医療など規制のある分野での扱い(現時点では医療機器ではないと明記)",
+"dsrc": [
+{
+"title": "X @GoogleResearch",
+"url": "https://x.com/GoogleResearch/status/2133971515557458158"
+},
+{
+"title": "Google Research Blog:Model Specializer",
+"url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer"
+}
+],
+"url": "https://x.com/GoogleResearch/status/2133971515557458158",
+"source": "Google Research",
+"handle": "@GoogleResearch",
 "views": ""
 },
 {
@@ -546,6 +734,50 @@
 ],
 "url": "https://qiita.com/aakan/items/b3e7ac8fb5f0019292eb",
 "source": "Qiita(生成AIニュースレポート)",
+"handle": "",
+"views": ""
+},
+{
+"id": "n1evxcxc",
+"kind": "news",
+"buzz": false,
+"cat": "policy",
+"date": "2026-12-18",
+"added": "2026-12-20T22:11:56.000Z",
+"title": "マイクロソフト、耐量子暗号への移行を2027年末に前倒し",
+"summary": "マイクロソフトが、重要な製品とサービスを耐量子暗号で守る目標を2029年から2027年末へ2年前倒しした。AIが今の暗号の弱点を先に見つける恐れがあるためで、今年2度目の前倒しとなる。",
+"ja": "",
+"detail": "## ひとことで\nマイクロソフトは、量子コンピューターより先にAIが今の暗号を破る弱点を見つける恐れがあるとして、耐量子暗号への移行目標を2027年末に早めた。\n## ポイント\n- 対象は「重要な製品とサービス」で、これまでの目標は2029年だった\n- 6月にも2033年から2029年に前倒ししており、今年2度目の変更\n- 今の暗号と耐量子アルゴリズムを組み合わせる方式で移行する\n- Linux Foundationの耐量子暗号の業界団体にも参加する\n## 背景\n12月初めにOpenAIとAnthropicが、未公開のモデルが一部の暗号の数学的な弱点を見つけたと公表していた。AzureのCTOマーク・ルシノビッチ氏は、現時点で暗号が破られたわけではないとしている。\n## なぜ重要か\n- AIの能力向上が、セキュリティ対策の時間軸を直接動かし始めている\n- 大手の前倒しは、ほかの企業や政府機関の移行計画にも影響する\n## 今後の注目点\n- Amazonなど他社の移行スケジュール(Amazonは3月末を目標と報じられている)\n- 業界の共同声明を受けた各組織の対応",
+"dsrc": [
+{
+"title": "The Next Web:Microsoft moves its post-quantum encryption deadline forward to 2027",
+"url": "https://thenextweb.com/news/microsoft-post-quantum-encryption-2027-ai-hacking"
+}
+],
+"url": "https://thenextweb.com/news/microsoft-post-quantum-encryption-2027-ai-hacking",
+"source": "The Next Web",
+"handle": "",
+"views": ""
+},
+{
+"id": "nym8951",
+"kind": "news",
+"buzz": false,
+"cat": "policy",
+"date": "2026-12-18",
+"added": "2026-12-20T22:11:54.000Z",
+"title": "ServiceNowのAI基盤に重大な欠陥、修正前に悪用も",
+"summary": "ServiceNowが、AIプラットフォームの重大な脆弱性を修正した。認証なしでサンドボックスを抜けて任意のコードを実行できるもので、修正前に限定的な悪用を確認したという。深刻度は9.3。",
+"ja": "",
+"detail": "## ひとことで\n企業向けの「ServiceNow AI Platform」に、外部から任意のコードを実行される恐れがある脆弱性が見つかり、修正された。\n## ポイント\n- 脆弱性はCVE-2026-138442で、深刻度を示すCVSSは10点満点で9.3(重大)\n- 認証なしでスクリプトのサンドボックス制限を回避し、コードを実行できる\n- ServiceNowは修正前に限定的な悪用を検知し、影響を受けた顧客に直接連絡した\n- ほかにアクセス制御の不備(6.9)とクロスサイトスクリプティング(8.7)の2件も修正した\n## 背景\nServiceNowは多くの大企業が業務管理に使うクラウドサービスで、AIエージェント機能の統合を進めている。クラウド版には修正が適用済みで、自社で運用する顧客は早めの更新が求められている。\n## なぜ重要か\n- 業務データが集まるAI基盤は攻撃者にとって価値が高く、被害が広がりやすい\n- 攻撃がいつ始まり何社が影響を受けたかは公表されておらず、未確認\n## 今後の注目点\n- 自社運用している企業での修正の進み具合\n- 被害の規模についての追加の公表",
+"dsrc": [
+{
+"title": "The Hacker News:Critical ServiceNow AI Platform Bug",
+"url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html"
+}
+],
+"url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+"source": "The Hacker News",
 "handle": "",
 "views": ""
 },
