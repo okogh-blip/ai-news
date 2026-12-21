@@ -275,13 +275,13 @@
 ],
 "scores": {
 "aa": 62,
-"arena": 1507,
+"arena": 1506,
 "cost": 32.63,
-"time": 51.3
+"time": 50.5
 },
 "scoreAt": {
-"aa": "2026-12-20",
-"arena": "2026-12-17"
+"aa": "2026-12-22",
+"arena": "2026-12-21"
 },
 "src": [
 {
@@ -327,13 +327,13 @@
 ],
 "scores": {
 "aa": 61,
-"arena": 1550,
+"arena": 1552,
 "cost": 8.06,
-"time": 16.2
+"time": 15.8
 },
 "scoreAt": {
-"aa": "2026-12-20",
-"arena": "2026-12-17"
+"aa": "2026-12-22",
+"arena": "2026-12-21"
 },
 "src": [
 {
@@ -380,11 +380,11 @@
 "aa": 59,
 "arena": 1514,
 "cost": 7.52,
-"time": 20.9
+"time": 19.9
 },
 "scoreAt": {
-"aa": "2026-12-20",
-"arena": "2026-12-17"
+"aa": "2026-12-22",
+"arena": "2026-12-21"
 },
 "src": [
 {
@@ -429,13 +429,13 @@
 ],
 "scores": {
 "aa": 55,
-"arena": 1527,
+"arena": 1528,
 "cost": 8.8,
-"time": 25.7
+"time": 23.8
 },
 "scoreAt": {
-"aa": "2026-12-20",
-"arena": "2026-12-17"
+"aa": "2026-12-22",
+"arena": "2026-12-21"
 },
 "src": [
 {
@@ -479,13 +479,13 @@
 ],
 "scores": {
 "aa": 55,
-"arena": 1504,
+"arena": 1503,
 "cost": 12.22,
-"time": 28.9
+"time": 28.3
 },
 "scoreAt": {
-"aa": "2026-12-20",
-"arena": "2026-12-17"
+"aa": "2026-12-22",
+"arena": "2026-12-21"
 },
 "src": [
 {
@@ -525,13 +525,13 @@
 ],
 "scores": {
 "aa": 55,
-"arena": 1496,
+"arena": 1497,
 "cost": 3.8,
 "time": 11.2
 },
 "scoreAt": {
-"aa": "2026-12-20",
-"arena": "2026-12-17"
+"aa": "2026-12-22",
+"arena": "2026-12-21"
 },
 "src": [
 {
@@ -573,10 +573,10 @@
 "scores": {
 "aa": 54,
 "cost": 1.14,
-"time": 11.7
+"time": 10.9
 },
 "scoreAt": {
-"aa": "2026-12-20"
+"aa": "2026-12-22"
 },
 "src": [
 {
@@ -617,10 +617,10 @@
 "scores": {
 "aa": 52,
 "cost": 12.25,
-"time": 39
+"time": 37.7
 },
 "scoreAt": {
-"aa": "2026-12-20"
+"aa": "2026-12-22"
 },
 "src": [
 {
@@ -661,10 +661,10 @@
 "scores": {
 "aa": 50,
 "cost": 3.61,
-"time": 14.2
+"time": 13.3
 },
 "scoreAt": {
-"aa": "2026-12-20"
+"aa": "2026-12-22"
 },
 "src": [
 {
@@ -700,10 +700,10 @@
 "scores": {
 "aa": 47,
 "cost": 1.08,
-"time": 21.1
+"time": 18.7
 },
 "scoreAt": {
-"aa": "2026-12-20"
+"aa": "2026-12-22"
 },
 "src": [
 {
@@ -863,13 +863,13 @@
 ],
 "scores": {
 "aa": 40,
-"arena": 1513,
+"arena": 1514,
 "cost": 7.83,
 "time": 15.4
 },
 "scoreAt": {
 "aa": "2026-12-20",
-"arena": "2026-12-17"
+"arena": "2026-12-21"
 },
 "src": [
 {
@@ -1476,7 +1476,7 @@
 "arena": 1523
 },
 "scoreAt": {
-"arena": "2026-12-17"
+"arena": "2026-12-21"
 },
 "src": [
 {
@@ -1511,10 +1511,10 @@
 "Muse Spark"
 ],
 "scores": {
-"arena": 1497
+"arena": 1498
 },
 "scoreAt": {
-"arena": "2026-12-17"
+"arena": "2026-12-21"
 },
 "src": [
 {
@@ -1527,6 +1527,128 @@
 }
 ],
 "added": "2026-12-20T00:40:00.000Z"
+},
+{
+"id": "claude-opus-5-6",
+"name": "Claude Opus 5.6",
+"company": "Anthropic",
+"country": "米国",
+"type": "llm",
+"tier": "上位",
+"open": false,
+"released": "2026-12-21",
+"context": "100万トークン",
+"price": "$4 / $20",
+"desc": "Anthropic(米国)が2026年12月21日に公開したOpusの新版。Opus 5.5と同じ料金のまま、画像の読み取りや空間の理解、複雑なコーディング、3Dモデリングが向上した。生物や暗号などの危険な研究分野の依頼は、古いモデルに回す安全策を持つ。",
+"can": [
+"長時間の自律的なコーディング",
+"画像や図表の多い資料の読み取り",
+"パソコン操作",
+"3Dモデルやシミュレーションの作成"
+],
+"notes": [
+"FrontierCode 2.0 Main:57.6%(Anthropic発表)",
+"Terminal-Bench 4.1:73.0%(Anthropic発表)",
+"Artificial Analysis Intelligence Index v5.1:65(Anthropic発表)"
+],
+"keys": [
+"Opus 5.6"
+],
+"scores": {},
+"scoreAt": {},
+"src": [
+{
+"title": "Anthropic:Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+"url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+},
+{
+"title": "Claude Platform Docs:Claude Opus 5.6",
+"url": "https://platform.claude.com/docs/en/models/opus-5-6/overview"
+},
+{
+"title": "The Decoder:Anthropic launches Claude Opus 5.6 and Sonnet 5.6",
+"url": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/"
+}
+],
+"added": "2026-12-21T22:30:00.000Z"
+},
+{
+"id": "claude-sonnet-5-6",
+"name": "Claude Sonnet 5.6",
+"company": "Anthropic",
+"country": "米国",
+"type": "llm",
+"tier": "中位",
+"open": false,
+"released": "2026-12-21",
+"context": "100万トークン",
+"price": "$2 / $10",
+"desc": "Anthropic(米国)の中位モデルの新版で、Opus 5.6と同時に公開された。Sonnet 5.5と同じ料金で、報告書づくりやレビュー、バグ修正など量の多い日常業務を速く安くこなす。Claudeの無料プランの標準モデルになった。",
+"can": [
+"日常業務とバグ修正",
+"長い文書の誤り探し(540ページで仕込んだ誤りの94%を発見)",
+"デザインの修正"
+],
+"notes": [
+"FrontierCode 2.0 Main:52.1%(Anthropic発表)",
+"Terminal-Bench 4.1:67.9%(Anthropic発表)",
+"Artificial Analysis Intelligence Index v5.1:59(Anthropic発表)"
+],
+"keys": [
+"Sonnet 5.6"
+],
+"scores": {},
+"scoreAt": {},
+"src": [
+{
+"title": "Anthropic:Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+"url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+},
+{
+"title": "The Decoder:Anthropic launches Claude Opus 5.6 and Sonnet 5.6",
+"url": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/"
+}
+],
+"added": "2026-12-21T22:30:00.000Z"
+},
+{
+"id": "gpt-ada",
+"name": "GPT-Ada",
+"company": "OpenAI",
+"country": "米国",
+"type": "llm",
+"tier": "最上位",
+"open": false,
+"released": "2026-12-21",
+"context": "",
+"price": "",
+"desc": "OpenAI(米国)が社内のチップ開発やソフトウェア開発に使ってきた高性能モデルで、2026年12月21日に始めた「Voyager」を通じて、選ばれた企業や研究機関にだけ提供する。チップ設計や計算処理の最適化、ロボット制御、ゲーム開発に強い。同社の安全評価ではサイバー分野で最も高い危険度とされた。",
+"can": [
+"チップの設計",
+"AI向け計算処理の最適化",
+"ソフトウェア開発",
+"将来の出来事の予測"
+],
+"notes": [
+"GDPx(チップ設計):37.1。Claude Fable 5.2は15.6(OpenAI発表)",
+"ForecastBench:予測の誤差が予測市場などの合意より14.5%小さい(OpenAI発表)"
+],
+"keys": [
+"GPT-Ada"
+],
+"scores": {},
+"scoreAt": {},
+"src": [
+{
+"title": "OpenAI:Introducing OpenAI Voyager",
+"url": "https://openai.com/index/voyager/"
+},
+{
+"title": "BNN Bloomberg:OpenAI offers select firms access to powerful internal AI models",
+"url": "https://bnnbloomberg.ca/business/artificial-intelligence/2026/12/21/openai-offers-select-firms-access-to-powerful-internal-ai-models-days-after-agents-go-off-script"
+}
+],
+"added": "2026-12-21T22:30:00.000Z"
 },
 {
 "id": "intellect-4",
@@ -1558,6 +1680,43 @@
 }
 ],
 "added": "2026-12-20T00:40:00.000Z"
+},
+{
+"id": "edama-petit-0-1",
+"name": "edama-petit-0.1",
+"company": "Third Intelligence",
+"country": "日本",
+"type": "llm",
+"tier": "小型(オープン)",
+"open": true,
+"released": "2026-12-21",
+"context": "",
+"price": "",
+"desc": "Third Intelligence(日本)が海外のモデルを土台にせず、一から学習した日本語・英語の言語モデル。全体約312億パラメーターのうち1トークンの処理に約32億を使うMoE方式で、Apache 2.0で公開された。同社は国内のフルスクラッチモデルで最高水準の総合性能だとしている。",
+"can": [
+"日本語と英語の文章生成",
+"商用利用(Apache 2.0)",
+"Hugging Faceからの利用"
+],
+"notes": [
+"同社の総合評価で、Sarashina3.2 mini thinking、PLaMo 3.1 Prime、LLM-jp-4.1 33B thinkingを上回る(Third Intelligence発表)"
+],
+"keys": [
+"edama-petit"
+],
+"scores": {},
+"scoreAt": {},
+"src": [
+{
+"title": "ITmedia AI+:「国内フルスクラッチで最高水準の性能」うたうAIモデル公開",
+"url": "https://www.itmedia.co.jp/aiplus/article/2612/21/2000004261/"
+},
+{
+"title": "Third Intelligence(X)",
+"url": "https://x.com/third_i_inc/status/2134933861729804786"
+}
+],
+"added": "2026-12-21T22:30:00.000Z"
 },
 {
 "id": "muse-video-2",
