@@ -248,6 +248,56 @@
 "added": "2026-12-20T00:40:00.000Z"
 },
 {
+"id": "claude-opus-5-6",
+"name": "Claude Opus 5.6",
+"company": "Anthropic",
+"country": "米国",
+"type": "llm",
+"tier": "上位",
+"open": false,
+"released": "2026-12-21",
+"context": "100万トークン",
+"price": "$4 / $20",
+"desc": "Anthropic(米国)が2026年12月21日に公開したOpusの新版。Opus 5.5と同じ料金のまま、画像の読み取りや空間の理解、複雑なコーディング、3Dモデリングが向上した。生物や暗号などの危険な研究分野の依頼は、古いモデルに回す安全策を持つ。",
+"can": [
+"長時間の自律的なコーディング",
+"画像や図表の多い資料の読み取り",
+"パソコン操作",
+"3Dモデルやシミュレーションの作成"
+],
+"notes": [
+"FrontierCode 2.0 Main:57.6%(Anthropic発表)",
+"Terminal-Bench 4.1:73.0%(Anthropic発表)",
+"Artificial Analysis Intelligence Index v5.1:65(Anthropic発表)"
+],
+"keys": [
+"Opus 5.6"
+],
+"scores": {
+"aa": 65,
+"cost": 11.56,
+"time": 26.2
+},
+"scoreAt": {
+"aa": "2026-12-23"
+},
+"src": [
+{
+"title": "Anthropic:Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+"url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+},
+{
+"title": "Claude Platform Docs:Claude Opus 5.6",
+"url": "https://platform.claude.com/docs/en/models/opus-5-6/overview"
+},
+{
+"title": "The Decoder:Anthropic launches Claude Opus 5.6 and Sonnet 5.6",
+"url": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/"
+}
+],
+"added": "2026-12-21T22:30:00.000Z"
+},
+{
 "id": "claude-fable-5-2",
 "name": "Claude Fable 5.2",
 "company": "Anthropic",
@@ -277,10 +327,10 @@
 "aa": 62,
 "arena": 1506,
 "cost": 32.63,
-"time": 50.5
+"time": 51.4
 },
 "scoreAt": {
-"aa": "2026-12-22",
+"aa": "2026-12-23",
 "arena": "2026-12-21"
 },
 "src": [
@@ -329,10 +379,10 @@
 "aa": 61,
 "arena": 1552,
 "cost": 8.06,
-"time": 15.8
+"time": 16.3
 },
 "scoreAt": {
-"aa": "2026-12-22",
+"aa": "2026-12-23",
 "arena": "2026-12-21"
 },
 "src": [
@@ -380,10 +430,10 @@
 "aa": 59,
 "arena": 1514,
 "cost": 7.52,
-"time": 19.9
+"time": 20.3
 },
 "scoreAt": {
-"aa": "2026-12-22",
+"aa": "2026-12-23",
 "arena": "2026-12-21"
 },
 "src": [
@@ -405,6 +455,51 @@
 }
 ],
 "added": "2026-12-20T00:40:00.000Z"
+},
+{
+"id": "claude-sonnet-5-6",
+"name": "Claude Sonnet 5.6",
+"company": "Anthropic",
+"country": "米国",
+"type": "llm",
+"tier": "中位",
+"open": false,
+"released": "2026-12-21",
+"context": "100万トークン",
+"price": "$2 / $10",
+"desc": "Anthropic(米国)の中位モデルの新版で、Opus 5.6と同時に公開された。Sonnet 5.5と同じ料金で、報告書づくりやレビュー、バグ修正など量の多い日常業務を速く安くこなす。Claudeの無料プランの標準モデルになった。",
+"can": [
+"日常業務とバグ修正",
+"長い文書の誤り探し(540ページで仕込んだ誤りの94%を発見)",
+"デザインの修正"
+],
+"notes": [
+"FrontierCode 2.0 Main:52.1%(Anthropic発表)",
+"Terminal-Bench 4.1:67.9%(Anthropic発表)",
+"Artificial Analysis Intelligence Index v5.1:59(Anthropic発表)"
+],
+"keys": [
+"Sonnet 5.6"
+],
+"scores": {
+"aa": 59,
+"cost": 7.89,
+"time": 22
+},
+"scoreAt": {
+"aa": "2026-12-23"
+},
+"src": [
+{
+"title": "Anthropic:Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+"url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+},
+{
+"title": "The Decoder:Anthropic launches Claude Opus 5.6 and Sonnet 5.6",
+"url": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/"
+}
+],
+"added": "2026-12-21T22:30:00.000Z"
 },
 {
 "id": "gemini-4-carbon",
@@ -434,7 +529,7 @@
 "time": 23.8
 },
 "scoreAt": {
-"aa": "2026-12-22",
+"aa": "2026-12-23",
 "arena": "2026-12-21"
 },
 "src": [
@@ -527,10 +622,10 @@
 "aa": 55,
 "arena": 1497,
 "cost": 3.8,
-"time": 11.2
+"time": 11.5
 },
 "scoreAt": {
-"aa": "2026-12-22",
+"aa": "2026-12-23",
 "arena": "2026-12-21"
 },
 "src": [
@@ -573,10 +668,10 @@
 "scores": {
 "aa": 54,
 "cost": 1.14,
-"time": 10.9
+"time": 11.3
 },
 "scoreAt": {
-"aa": "2026-12-22"
+"aa": "2026-12-23"
 },
 "src": [
 {
@@ -661,10 +756,10 @@
 "scores": {
 "aa": 50,
 "cost": 3.61,
-"time": 13.3
+"time": 12.8
 },
 "scoreAt": {
-"aa": "2026-12-22"
+"aa": "2026-12-23"
 },
 "src": [
 {
@@ -700,10 +795,10 @@
 "scores": {
 "aa": 47,
 "cost": 1.08,
-"time": 18.7
+"time": 18.1
 },
 "scoreAt": {
-"aa": "2026-12-22"
+"aa": "2026-12-23"
 },
 "src": [
 {
@@ -741,7 +836,7 @@
 "aa": 46
 },
 "scoreAt": {
-"aa": "2026-12-20"
+"aa": "2026-12-23"
 },
 "src": [
 {
@@ -782,10 +877,10 @@
 "scores": {
 "aa": 43,
 "cost": 4.59,
-"time": 38.3
+"time": 38.5
 },
 "scoreAt": {
-"aa": "2026-12-20"
+"aa": "2026-12-23"
 },
 "src": [
 {
@@ -825,7 +920,7 @@
 "aa": 43
 },
 "scoreAt": {
-"aa": "2026-12-22"
+"aa": "2026-12-23"
 },
 "src": [
 {
@@ -867,10 +962,10 @@
 "scores": {
 "aa": 43,
 "cost": 1.91,
-"time": 36.6
+"time": 34.4
 },
 "scoreAt": {
-"aa": "2026-12-20"
+"aa": "2026-12-23"
 },
 "src": [
 {
@@ -909,10 +1004,10 @@
 "aa": 40,
 "arena": 1514,
 "cost": 7.83,
-"time": 15.4
+"time": 18.1
 },
 "scoreAt": {
-"aa": "2026-12-20",
+"aa": "2026-12-23",
 "arena": "2026-12-21"
 },
 "src": [
@@ -954,10 +1049,10 @@
 "scores": {
 "aa": 39,
 "cost": 3.72,
-"time": 23.6
+"time": 23.1
 },
 "scoreAt": {
-"aa": "2026-12-20"
+"aa": "2026-12-23"
 },
 "src": [
 {
@@ -995,10 +1090,10 @@
 "scores": {
 "aa": 38,
 "cost": 0.97,
-"time": 16.8
+"time": 16.4
 },
 "scoreAt": {
-"aa": "2026-12-20"
+"aa": "2026-12-23"
 },
 "src": [
 {
@@ -1034,10 +1129,10 @@
 "scores": {
 "aa": 37,
 "cost": 6.62,
-"time": 15
+"time": 14.1
 },
 "scoreAt": {
-"aa": "2026-12-20"
+"aa": "2026-12-23"
 },
 "src": [
 {
@@ -1075,10 +1170,10 @@
 "scores": {
 "aa": 37,
 "cost": 0.99,
-"time": 11.4
+"time": 14.5
 },
 "scoreAt": {
-"aa": "2026-12-20"
+"aa": "2026-12-23"
 },
 "src": [
 {
@@ -1117,10 +1212,10 @@
 "scores": {
 "aa": 37,
 "cost": 0.0882,
-"time": 7.3
+"time": 6.4
 },
 "scoreAt": {
-"aa": "2026-12-20"
+"aa": "2026-12-23"
 },
 "src": [
 {
@@ -1157,10 +1252,10 @@
 "scores": {
 "aa": 36,
 "cost": 1.93,
-"time": 7.3
+"time": 6.5
 },
 "scoreAt": {
-"aa": "2026-12-20"
+"aa": "2026-12-23"
 },
 "src": [
 {
@@ -1201,7 +1296,7 @@
 "time": 9.1
 },
 "scoreAt": {
-"aa": "2026-12-20"
+"aa": "2026-12-23"
 },
 "src": [
 {
@@ -1238,10 +1333,10 @@
 "scores": {
 "aa": 34,
 "cost": 2.28,
-"time": 18.2
+"time": 18.3
 },
 "scoreAt": {
-"aa": "2026-12-20"
+"aa": "2026-12-23"
 },
 "src": [
 {
@@ -1278,10 +1373,10 @@
 "scores": {
 "aa": 34,
 "cost": 14.89,
-"time": 21.4
+"time": 28.3
 },
 "scoreAt": {
-"aa": "2026-12-20"
+"aa": "2026-12-23"
 },
 "src": [
 {
@@ -1317,11 +1412,11 @@
 ],
 "scores": {
 "aa": 33,
-"cost": 0.56,
-"time": 6.5
+"cost": 0.58,
+"time": 7.4
 },
 "scoreAt": {
-"aa": "2026-12-20"
+"aa": "2026-12-23"
 },
 "src": [
 {
@@ -1359,7 +1454,7 @@
 "aa": 31
 },
 "scoreAt": {
-"aa": "2026-12-20"
+"aa": "2026-12-23"
 },
 "src": [
 {
@@ -1395,13 +1490,13 @@
 ],
 "scores": {
 "aa": 27,
-"arena": 1480,
+"arena": 1481,
 "cost": 0.32,
-"time": 52.3
+"time": 48.9
 },
 "scoreAt": {
-"aa": "2026-12-20",
-"arena": "2026-12-17"
+"aa": "2026-12-23",
+"arena": "2026-12-21"
 },
 "src": [
 {
@@ -1438,10 +1533,10 @@
 "scores": {
 "aa": 24,
 "cost": 0.27,
-"time": 10.7
+"time": 10.6
 },
 "scoreAt": {
-"aa": "2026-12-20"
+"aa": "2026-12-23"
 },
 "src": [
 {
@@ -1478,10 +1573,10 @@
 "scores": {
 "aa": 19,
 "cost": 0.71,
-"time": 43.9
+"time": 35.5
 },
 "scoreAt": {
-"aa": "2026-12-20"
+"aa": "2026-12-23"
 },
 "src": [
 {
@@ -1571,89 +1666,6 @@
 }
 ],
 "added": "2026-12-20T00:40:00.000Z"
-},
-{
-"id": "claude-opus-5-6",
-"name": "Claude Opus 5.6",
-"company": "Anthropic",
-"country": "米国",
-"type": "llm",
-"tier": "上位",
-"open": false,
-"released": "2026-12-21",
-"context": "100万トークン",
-"price": "$4 / $20",
-"desc": "Anthropic(米国)が2026年12月21日に公開したOpusの新版。Opus 5.5と同じ料金のまま、画像の読み取りや空間の理解、複雑なコーディング、3Dモデリングが向上した。生物や暗号などの危険な研究分野の依頼は、古いモデルに回す安全策を持つ。",
-"can": [
-"長時間の自律的なコーディング",
-"画像や図表の多い資料の読み取り",
-"パソコン操作",
-"3Dモデルやシミュレーションの作成"
-],
-"notes": [
-"FrontierCode 2.0 Main:57.6%(Anthropic発表)",
-"Terminal-Bench 4.1:73.0%(Anthropic発表)",
-"Artificial Analysis Intelligence Index v5.1:65(Anthropic発表)"
-],
-"keys": [
-"Opus 5.6"
-],
-"scores": {},
-"scoreAt": {},
-"src": [
-{
-"title": "Anthropic:Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
-"url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
-},
-{
-"title": "Claude Platform Docs:Claude Opus 5.6",
-"url": "https://platform.claude.com/docs/en/models/opus-5-6/overview"
-},
-{
-"title": "The Decoder:Anthropic launches Claude Opus 5.6 and Sonnet 5.6",
-"url": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/"
-}
-],
-"added": "2026-12-21T22:30:00.000Z"
-},
-{
-"id": "claude-sonnet-5-6",
-"name": "Claude Sonnet 5.6",
-"company": "Anthropic",
-"country": "米国",
-"type": "llm",
-"tier": "中位",
-"open": false,
-"released": "2026-12-21",
-"context": "100万トークン",
-"price": "$2 / $10",
-"desc": "Anthropic(米国)の中位モデルの新版で、Opus 5.6と同時に公開された。Sonnet 5.5と同じ料金で、報告書づくりやレビュー、バグ修正など量の多い日常業務を速く安くこなす。Claudeの無料プランの標準モデルになった。",
-"can": [
-"日常業務とバグ修正",
-"長い文書の誤り探し(540ページで仕込んだ誤りの94%を発見)",
-"デザインの修正"
-],
-"notes": [
-"FrontierCode 2.0 Main:52.1%(Anthropic発表)",
-"Terminal-Bench 4.1:67.9%(Anthropic発表)",
-"Artificial Analysis Intelligence Index v5.1:59(Anthropic発表)"
-],
-"keys": [
-"Sonnet 5.6"
-],
-"scores": {},
-"scoreAt": {},
-"src": [
-{
-"title": "Anthropic:Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
-"url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
-},
-{
-"title": "The Decoder:Anthropic launches Claude Opus 5.6 and Sonnet 5.6",
-"url": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/"
-}
-],
-"added": "2026-12-21T22:30:00.000Z"
 },
 {
 "id": "gpt-ada",
