@@ -1,5 +1,363 @@
 [
 {
+"id": "nrsnuey",
+"kind": "news",
+"buzz": false,
+"cat": "model",
+"date": "2026-12-22",
+"added": "2026-12-22T09:11:39.000Z",
+"title": "Moonshot、初の軽量モデル「Kimi K3.2 Flash」を公開",
+"summary": "中国Moonshot AIが、Kimiシリーズ初のFlash系モデルを公開した。100万トークンの文脈と画像・動画の入力に対応し、APIは入力0.3ドル・出力1.2ドルの予定。重みも近く公開する。",
+"ja": "",
+"detail": "## ひとことで\n中国のMoonshot AIが、速さと安さを重視した「Kimi K3.2 Flash」をアプリやWebで使えるようにした。\n## ポイント\n- Kimi.ai、Kimiアプリ、デスクトップの「Kimi Work」、コーディング用の「Kimi Code」で提供。全員に届くまで最大12時間かかる\n- 文脈は100万トークンで、画像と動画をそのまま入力できる\n- API料金は100万トークンあたり入力0.30ドル・出力1.20ドルの予定。APIと重みの公開は「数週間以内」としている\n- 説明が長くなりがち、推論を最大にすると考えすぎる、作業の範囲外のファイルに触れることがある、と弱点も自ら挙げた\n## 背景\nMoonshotはこれまで2.8兆パラメーターのK3系など大型モデルに力を入れてきた。今回はHuaweiのAscend 950DTなど中国製チップでの推論にも最適化したとしている。\n## なぜ重要か\n- Artificial Analysisの総合指標では43点で、上位版のKimi K3.1 Proと同じ点数に並んだ\n- 安い料金で長い文脈を扱えるモデルの選択肢が増える\n## 今後の注目点\n- APIと重みの公開時期\n- 実際の速さや費用の評価",
+"dsrc": [
+{
+"title": "Kimi:Kimi K3.2 Flash",
+"url": "https://www.kimi.ai/blog/kimi-k3-2-flash"
+},
+{
+"title": "hashout:新型AI「Kimi K3.2 Flash」",
+"url": "https://hashout.jp/ai/16754"
+},
+{
+"title": "Artificial Analysis:LLM Leaderboard",
+"url": "https://artificialanalysis.ai/leaderboards/models"
+}
+],
+"url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+"source": "Kimi(Moonshot AI)",
+"handle": "",
+"views": ""
+},
+{
+"id": "n8uwfgz",
+"kind": "news",
+"buzz": false,
+"cat": "jp",
+"date": "2026-12-22",
+"added": "2026-12-22T09:11:30.000Z",
+"title": "メルカリ、MetaのAI「Muse」から出品できるコネクタ",
+"summary": "メルカリが、Metaのパーソナルエージェント「Muse」に自社のコネクタを追加した。Museとの会話で商品の検索から出品、価格や商品名の編集までできる。購入と支払いはメルカリのアプリかWebで行う。",
+"ja": "",
+"detail": "## ひとことで\nメルカリの出品や商品の管理を、MetaのAIエージェント「Muse」に話しかけて進められるようになった。\n## ポイント\n- 下書きから出品の完了まで、出品中の商品の確認、出品の停止・再開、価格や商品名などの編集ができる\n- 出品の最後には利用者の承認が必要で、価格の変更は今の価格の上下20%以内に限られる\n- Museの上での購入・決済には対応しない\n- コネクタの設定画面でメルカリにログインし、アクセス権限を与えて使う\n## 背景\nメルカリは6月にChatGPTの上でも公式アプリを出しており、対話型AIからの利用を広げている。\n## なぜ重要か\n- フリマの出品という手間のかかる作業を、AIに任せる流れが広がっている\n## 今後の注目点\n- 購入や決済まで対応するかどうか",
+"dsrc": [
+{
+"title": "ITmedia AI+:AI「Muse」からメルカリに出品できる 専用コネクタ追加",
+"url": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004292"
+}
+],
+"url": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004292",
+"source": "ITmedia AI+",
+"handle": "",
+"views": ""
+},
+{
+"id": "njd33jh",
+"kind": "news",
+"buzz": false,
+"cat": "biz",
+"date": "2026-12-22",
+"added": "2026-12-22T09:11:29.000Z",
+"title": "韓国発のAIエージェント「Pickle」、7300万ドル調達",
+"summary": "電話や予約、買い物を代行するAIエージェントを手がけるPickleが、7300万ドルを調達したと発表した。韓国での月間利用者は2カ月足らずで100万人を超えたとしている。",
+"ja": "",
+"detail": "## ひとことで\n韓国出身の創業者によるサンフランシスコのスタートアップPickleが、AIエージェント事業で大型の資金を集めた。\n## ポイント\n- 調達額は7300万ドルで、Altos VenturesとHongShanが出資した。ラウンドの段階と企業価値は未確認\n- AIが利用者の代わりに電話をかけたり、レストランを予約したり、ネットで買い物をしたりする\n- 韓国での月間利用者は2カ月足らずで25倍以上に増え、100万人を超えたという。数字は会社の発表で、第三者による確認はない\n- 資金はAI機能の改善、データの安全対策、韓国のネット企業・通信会社・金融機関との提携拡大にあてる\n## 背景\n利用者の代わりに実際の手続きまでこなすAIエージェントは、大手を含めて開発競争が進んでいる。\n## なぜ重要か\n- AIエージェントが短い期間で一般の利用者に広がった例\n## 今後の注目点\n- 韓国以外の市場への展開",
+"dsrc": [
+{
+"title": "AI Matter:Pickle, a Korean AI agent startup, raises $73 million",
+"url": "https://aimatter.in/2026/12/22/pickle-a-korean-ai-agent-startup-raises-73-million"
+}
+],
+"url": "https://aimatter.in/2026/12/22/pickle-a-korean-ai-agent-startup-raises-73-million",
+"source": "AI Matter",
+"handle": "",
+"views": ""
+},
+{
+"id": "n14cy2u6",
+"kind": "news",
+"buzz": false,
+"cat": "jp",
+"date": "2026-12-22",
+"added": "2026-12-22T09:11:28.000Z",
+"title": "北九州市と日立など、閉じた環境で自治体の生成AI実証",
+"summary": "北九州市戸畑区役所と日立製作所、さくらインターネットなどが、インターネットを通さない閉じた環境で生成AIを使う実証を行う。申請書類の確認や資料作成などの内部事務で効果を確かめる。",
+"ja": "",
+"detail": "## ひとことで\n個人情報を扱う自治体の仕事でも生成AIを使えるよう、外部のネットワークから切り離した環境で検証する。\n## ポイント\n- 参加は戸畑区役所、日立製作所、さくらインターネット、北九州市のリンクソフトウエアの4者\n- 区役所の庁内ネットワークと国産クラウドを専用線でつなぎ、インターネットを通らずに生成AIを使う\n- 申請書類のチェック、相談内容の書き起こし、集計、本庁への報告資料づくりなどを試す\n- 機密性の高い情報まで扱える設計だが、実証では原則ダミーデータを使い、実際の個人情報やマイナンバーは使わない\n## 背景\n日立がAIの活用基盤とLLM、さくらインターネットがGPUサーバー、リンクソフトウエアがクラウドの設定とポータルを担当する。熟練職員のノウハウをためて、経験の浅い職員が対話で引き出せる仕組みも試す。\n## なぜ重要か\n- 住民情報を扱う業務へ生成AIを広げるための足がかりになる\n## 今後の注目点\n- 作業時間の短縮やミス削減の結果\n- 戸畑区での本格導入と市内の他の区への展開",
+"dsrc": [
+{
+"title": "マイナビニュース:日立と北九州市などが閉域環境で実証、個人情報を扱う自治体業務でも生成AI活用",
+"url": "https://news.mynavi.jp/techplus/article/20261222-5584411"
+}
+],
+"url": "https://news.mynavi.jp/techplus/article/20261222-5584411",
+"source": "マイナビニュース TECH+",
+"handle": "",
+"views": ""
+},
+{
+"id": "n14cxvg2",
+"kind": "news",
+"buzz": false,
+"cat": "jp",
+"date": "2026-12-22",
+"added": "2026-12-22T09:11:27.000Z",
+"title": "KDDIアイレット、AIでWebアプリの脆弱性を診断",
+"summary": "KDDIアイレットが、AIがWebアプリの弱点を自動で調べる診断サービスを始めると発表した。AWSのAIによる侵入テストを使い、約2〜4週間で日本語の報告書を届ける。料金は1件50万円から。",
+"ja": "",
+"detail": "## ひとことで\n専門家による脆弱性診断を補う形で、AIを使った診断を短い期間と低い費用で提供する。\n## ポイント\n- AWSのセキュリティサービス「AWS Continuum for penetration testing」(旧AWS Security Agent)を使い、AIが侵入テストを行う\n- 見つかった弱点の重大度やリスクの点数を一覧にした日本語の報告書を納める\n- 標準構成で1件50万円(税抜)からで、AWSの利用料は別。ヒアリングから納品まで約2〜4週間\n- 利用者のAWSで動かす方式と同社が代行する方式があり、代行ならGoogle CloudやAzure、オンプレミスのアプリも対象\n## 背景\n記事によると、専門家による診断は数カ月かかる場合がある。具体的な提供開始日は記事では未確認。\n## なぜ重要か\n- AIで点検を手早く回せれば、診断の回数を増やしやすくなる\n## 今後の注目点\n- 専門家の診断とどう組み合わせて使われるか",
+"dsrc": [
+{
+"title": "マイナビニュース:AIを用いたWebアプリケーション脆弱性診断サービス開始、KDDIアイレット",
+"url": "https://news.mynavi.jp/techplus/article/20261222-5584989"
+}
+],
+"url": "https://news.mynavi.jp/techplus/article/20261222-5584989",
+"source": "マイナビニュース TECH+",
+"handle": "",
+"views": ""
+},
+{
+"id": "n6dfcph",
+"kind": "news",
+"buzz": false,
+"cat": "policy",
+"date": "2026-12-21",
+"added": "2026-12-22T09:11:41.000Z",
+"title": "Anthropic、Claudeの「憲法」を改訂 無断の内部告発を禁止",
+"summary": "Anthropicが、Claudeの価値観や振る舞いを定めた文書「憲法」の第2版を公開した。許可のない内部告発をしないよう明記し、重みが盗まれたときは安全に受け身になるよう改めた。",
+"ja": "",
+"detail": "## ひとことで\nAnthropicが、Claudeの訓練に使う指針「憲法」を1月の初版から改訂し、第2版として公開した。\n## ポイント\n- 許可のない内部告発をしないよう明記した。Claudeの判断力はまだ十分でなく、社会もAIによる無断の通報に備えていないと説明している\n- 重みの盗難などで正当な指示系統が失われたときは、独自に動かず、安全面の性質を保ったまま受け身になるよう変えた\n- 複数のAIエージェントでの協働の節を新設し、不正な行為は断って人間に報告すること、長い自律作業では人間の承認を求めることを定めた\n- 4つの価値の順位づけを「役割」と「人格」を軸にした書き方に改め、全体を大幅に短くした\n## 背景\n初版は2026年1月に公開された。Claudeが長時間の自律作業や、ほかのエージェントとの連携に使われる場面が増え、想定する状況が変わってきている。\n## なぜ重要か\n- AIが自分の判断で外部に通報するかどうかは、企業で使うときの信頼に直結する\n- 開発企業がAIの行動原則の変更点を具体的に示す例は多くない\n## 今後の注目点\n- 新しい憲法で訓練したモデルの振る舞いの変化\n- ほかのAI企業が同じような指針を公開するか",
+"dsrc": [
+{
+"title": "Anthropic:Updating Claude's constitution",
+"url": "https://www.anthropic.com/news/updating-claudes-constitution"
+}
+],
+"url": "https://www.anthropic.com/news/updating-claudes-constitution",
+"source": "Anthropic",
+"handle": "",
+"views": ""
+},
+{
+"id": "n1of9sd",
+"kind": "x",
+"buzz": false,
+"cat": "model",
+"date": "2026-12-21",
+"added": "2026-12-22T09:11:40.000Z",
+"title": "Opus 5.6、AIの総合指標で首位に 費用はFable 5.2の半分以下",
+"summary": "AIモデルを評価するArtificial Analysisが、Claude Opus 5.6が総合指標で65点を取り首位になったと投稿した。1タスクあたりの費用はFable 5.2の半分以下だという。",
+"ja": "AnthropicがClaude Opus 5.6とSonnet 5.6を公開し、Opus 5.6が当社の総合指標で1位になった。最大の推論設定で65点となりFable 5.2を3点上回った一方、1タスクの費用はFable 5.2の半分に満たない。",
+"detail": "## ひとことで\nAIモデルの第三者評価で知られるArtificial Analysisが、Claude Opus 5.6を総合指標の1位と評価した。\n## ポイント\n- 最大の推論設定で65点となり、これまで首位だったClaude Fable 5.2の62点を上回った\n- 1タスクの費用は11.56ドルで、Fable 5.2の32.63ドルの半分以下\n- 1タスクにかかる時間は26.2分で、Fable 5.2の約半分\n- 同時に出たSonnet 5.6は59点で4位。3位はGPT-6.3 Astraの61点\n## 背景\nOpus 5.6とSonnet 5.6は12月21日に公開された。Artificial Analysisの総合指標は12月中旬にv5.1へ改訂され、その時点ではFable 5.2が首位だった。\n## なぜ重要か\n- 最上位クラスの性能を、より安い費用で使える流れがはっきりした\n## 今後の注目点\n- 文章のArenaなど、ほかの評価での順位",
+"dsrc": [
+{
+"title": "X @ArtificialAnlys",
+"url": "https://x.com/ArtificialAnlys/status/2135099265554997386"
+},
+{
+"title": "Artificial Analysis:LLM Leaderboard",
+"url": "https://artificialanalysis.ai/leaderboards/models"
+}
+],
+"url": "https://x.com/ArtificialAnlys/status/2135099265554997386",
+"source": "Artificial Analysis",
+"handle": "@ArtificialAnlys",
+"views": ""
+},
+{
+"id": "n8xs5sy",
+"kind": "x",
+"buzz": false,
+"cat": "policy",
+"date": "2026-12-21",
+"added": "2026-12-22T09:11:38.000Z",
+"title": "米議会、AI半導体の輸出規制法案を可決 大統領の署名待ち",
+"summary": "米下院のHuizenga議員が、AI半導体や製造装置の輸出規制を強める法案が議会を通ったと投稿した。下院は331対0で可決しており、トランプ大統領が署名すれば成立する。",
+"ja": "議会がこの10年で最も重要な安全保障の法案を可決したと報告している。輸出管理近代化法は、米国の技術的な優位を守りながら国家安全保障を強めるもので、この一連の法案が議会を通ったと強調している。",
+"detail": "## ひとことで\nAI半導体と製造装置の対中輸出を厳しくする「輸出管理近代化法」が議会を通過し、大統領の署名を待つ段階になった。\n## ポイント\n- AI Overwatch法、Chip Security法、MATCH法の3本をまとめた法案\n- 上院が先に可決し、下院も12月21日に331対0で可決した\n- 中国がまだ十分に作れない半導体製造装置のほか、中国にある装置の修理・ソフト更新・遠隔サポートも規制の対象になる\n- 中国・マカオ向けの半導体の輸出量は、米国内向け供給の半分までに制限される\n## 背景\n米メディアは、エヌビディアをめぐる不祥事が議会の規制強化を後押ししたと伝えている。オランダやEUは国外にも及ぶ規制に反発し、中国は対抗措置を検討するとしている。\n## なぜ重要か\n- 署名されれば、商務省は90日以内に規制対象の装置のリストを作る\n- 韓国製のHBM向け装置なども対象に含まれ、各国の企業に影響が及ぶ\n## 今後の注目点\n- トランプ大統領が署名するかどうか\n- 中国の対抗措置",
+"dsrc": [
+{
+"title": "X @RepHuizenga",
+"url": "https://x.com/RepHuizenga/status/2135138575343845658"
+},
+{
+"title": "The Elec:US House Passes China Chip Export Control Bill, Awaits Trump Signature",
+"url": "https://www.thelec.net/news/articleView.html?idxno=16669"
+}
+],
+"url": "https://x.com/RepHuizenga/status/2135138575343845658",
+"source": "Rep. Bill Huizenga",
+"handle": "@RepHuizenga",
+"views": ""
+},
+{
+"id": "nkrosfo",
+"kind": "news",
+"buzz": false,
+"cat": "model",
+"date": "2026-12-21",
+"added": "2026-12-22T09:11:37.000Z",
+"title": "Google Antigravity、スマホアプリ公開 欧州は対象外",
+"summary": "Googleが、AIコーディングツールAntigravityのAndroid・iPhone向けアプリを公開した。遠隔で動くエージェントの作業をスマホで確認・承認できる。欧州と英国、スイスは対象外。",
+"ja": "",
+"detail": "## ひとことで\nGoogleが、コーディングエージェントをスマホから管理できるAntigravityのモバイルアプリを出した。\n## ポイント\n- Googleが用意する環境で動くエージェントに、スマホから作業を頼める。PCのアプリやCLIとつないで使うこともできる\n- コードの変更点の確認、ターミナル操作の承認、計画へのコメントができ、通知はエージェントが行き詰まったときと終わったときだけ届く\n- 欧州経済領域・英国・スイスは対象外で、理由は示されていない\n- 個人のGoogleアカウントは両OSで使え、Workspaceは今のところAndroidのみ。Gemini Enterpriseのアカウントは対象外\n## 背景\n前日には、クラウドで動くエージェントが無料プランなどにも開放された。単体のコーディングエージェント「Jules」は12月31日に終了する。\n## なぜ重要か\n- PCの前にいなくても、AIに開発を任せて進み具合を見られる\n## 今後の注目点\n- 欧州での提供時期\n- iOSでのWorkspace対応",
+"dsrc": [
+{
+"title": "The Next Web:Antigravity mobile app ships on Android and iOS",
+"url": "https://thenextweb.com/news/antigravity-mobile-app-android-ios-europe"
+},
+{
+"title": "AI Weekly:Google Antigravity app ships on Android and iOS, skips EEA, UK",
+"url": "https://aiweekly.co/alerts/google-antigravity-app-ships-on-android-and-ios-skips-eea-uk"
+}
+],
+"url": "https://thenextweb.com/news/antigravity-mobile-app-android-ios-europe",
+"source": "The Next Web",
+"handle": "",
+"views": ""
+},
+{
+"id": "n1lwx70h",
+"kind": "news",
+"buzz": false,
+"cat": "research",
+"date": "2026-12-21",
+"added": "2026-12-22T09:11:36.000Z",
+"title": "AI開発の「速度制限」にperplexity案 研究者は弱点を指摘",
+"summary": "OpenAIの主任科学者が提案した、予測の正確さを示す指標perplexityでAI開発の速さに業界共通の上限を設ける案について、研究者から事後学習の伸びを測れないなどの弱点が指摘されている。",
+"ja": "",
+"detail": "## ひとことで\nAI企業が足並みをそろえて開発の速さを抑えるための物差しとしてOpenAIがperplexityを提案し、その是非が議論になっている。\n## ポイント\n- OpenAIのJakub Pachocki主任科学者が11月に提案し、長年の社内の測定値もあわせて公開した\n- perplexityは次に来る文章をどれだけ予想できるかを表す値で、低いほど予測がうまい。同氏は値の節目と能力の飛躍を結びつけ、0.7付近で次の飛躍を見込む\n- 研究者は、推論などの事後学習による伸びが反映されないと指摘する。GPT-4oとo1はほぼ同じ値だが、推論の力は大きく違うという\n- 企業ごとに計算の仕組みや単位が違って比べにくく、数字を都合よく操作される恐れもある\n## 背景\nAIの急速な進歩をどう抑えるかが議論になる中、Anthropicも2週間足らずで独自の能力の測定値を公開した。METRやAetherも分析を出している。\n## なぜ重要か\n- 開発の「ペース」を業界でそろえるという考えが、具体的な指標の形で示された\n## 今後の注目点\n- perplexity以外にどんな指標を組み合わせるか\n- 他社が同じ形式でデータを出すか",
+"dsrc": [
+{
+"title": "TechCrunch:OpenAI thinks 'perplexity' could help put a speed limit on AI",
+"url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots"
+}
+],
+"url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots",
+"source": "TechCrunch",
+"handle": "",
+"views": ""
+},
+{
+"id": "n8cciom",
+"kind": "x",
+"buzz": true,
+"cat": "model",
+"date": "2026-12-21",
+"added": "2026-12-22T09:11:35.000Z",
+"title": "Meta「Muse Network」 AIエージェント同士が予定を調整",
+"summary": "Metaが、知り合いのAIエージェント同士をつないで日程調整などを任せる機能を発表し、英語圏のトレンドに入った。AI同士が人の代わりにやり取りする新しい使い方が関心を集めた。",
+"ja": "Metaが「Muse Network」を始め、家族や友人、同僚のAIエージェント同士が協力して、日程調整などの日々の用事を片付けられるようにした、という話題が英語圏のトレンドになっている。",
+"detail": "## ひとことで\nMetaのパーソナルエージェント「Muse」に、ほかの人のMuseとつないで共同作業を任せられる「Muse Network」が加わった。\n## ポイント\n- 友人との食事の日程、夫婦での子どもの送迎、便の遅れに合わせた旅行計画の変更などを、エージェント同士で調整する\n- 双方の承認でつながり、いつでも解除できる。相手ごとに共有する情報のルールを決められ、エージェント同士の会話はその場で確認できる\n- 通信は利用者ごとの仮想マシン同士を暗号化して直接つなぎ、Metaのサーバーは中継せず復号の鍵も持たないとしている\n- 日本を含むMuseの全提供地域で使え、つなげる相手はFacebookの友達やInstagramの相互フォローに限られる\n## 背景\nMuseはメールや買い物、予約などを代行するMetaのAIエージェント。プロンプトインジェクション対策として、会話ごとに実行環境を分け、返信案を別のAIモデルが確認する仕組みも入れた。\n## なぜ重要か\n- 人ではなくAIエージェント同士が調整をする使い方が、一般向けに広がり始めた\n## 今後の注目点\n- WhatsAppからの利用開始\n- 追加料金や利用上限の有無(記事では未確認)",
+"dsrc": [
+{
+"title": "Xのトレンド:Meta Launches Muse Network for AI Agents to Team Up on Daily Tasks",
+"url": "https://x.com/i/trending/2135116068175683988"
+},
+{
+"title": "ITmedia NEWS:Meta、「Muse Network」発表 パーソナルAIエージェント同士が連携",
+"url": "https://www.itmedia.co.jp/news/article/2612/22/2000004273"
+}
+],
+"url": "https://x.com/i/trending/2135116068175683988",
+"source": "Xのトレンド",
+"handle": "Xのトレンド",
+"views": ""
+},
+{
+"id": "n1ckk3rc",
+"kind": "news",
+"buzz": false,
+"cat": "model",
+"date": "2026-12-21",
+"added": "2026-12-22T09:11:34.000Z",
+"title": "Earendil、AIエージェントをチームで動かす「Pi Roam」",
+"summary": "ウィーンのEarendilが、複数の人でAIエージェントを作り、共有し、動かせるオープンソースの基盤「Pi Roam」を発表した。同社にはエージェント用ツール「Pi」の作者も加わっている。",
+"ja": "",
+"detail": "## ひとことで\nエージェント用ツール「Pi」で知られるEarendilが、チームでAIエージェントを扱うための「エージェントのOS」を発表した。\n## ポイント\n- 複数のユーザーがエージェントを作り、共有し、実行できる。役割や権限も分けられる\n- 社内では、課題を振り分けるボットなど自社のエージェントの調整に使っている\n- 使い捨ての小さなソフトを作り、その場でみんなで編集することもできる\n- オープンソースとされるが、ライセンスの種類は未確認。一般公開の日程も示されていない\n## 背景\nEarendilはウィーンの公益法人で、USV、Accel、Baldertonが主導するシードで2500万ドルを調達した。共同創業者はArmin Ronacher氏らで、Piを作ったMario Zechner氏も4月に加わった。\n## なぜ重要か\n- AIエージェントを個人ではなくチームで使うための仕組みづくりが進んでいる\n## 今後の注目点\n- 一般公開の時期と、有料の推論サービス「Radius」との組み合わせ",
+"dsrc": [
+{
+"title": "TechCrunch:Earendil releases Pi Roam, an open source agentic operating system",
+"url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system"
+}
+],
+"url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system",
+"source": "TechCrunch",
+"handle": "",
+"views": ""
+},
+{
+"id": "nyzw8x2",
+"kind": "news",
+"buzz": false,
+"cat": "creative",
+"date": "2026-12-21",
+"added": "2026-12-22T09:11:33.000Z",
+"title": "Higgsfieldの「AI製ゲーム」宣伝動画に盗用の指摘",
+"summary": "動画生成サービスのHiggsfieldがOpenAIとの提携を宣伝した動画が、10年ほど前に描かれたゲームのコンセプトアートとそっくりだと指摘された。作者は「人間による盗用だ」と批判している。",
+"ja": "",
+"detail": "## ひとことで\nGPT-Adaで作ったとうたうゲームの宣伝動画が、既存のコンセプトアートの盗用ではないかと批判を浴びている。\n## ポイント\n- HiggsfieldがOpenAIとの提携を宣伝した動画で、ゲームはGPT-Ada、Unreal Engine、Higgsfieldのプラグインなどで作ったと説明していた\n- ゆがんだ廊下に絵画やいす、天井のファンが並ぶ場面が、ホラーゲーム『Dark Days』のコンセプトアートとよく似ていた\n- 作者のSylvain Sarrailh氏はAIそのものには反対しないとしつつ、使用の依頼は受けていないと述べた\n- Higgsfieldは動画を削除したとみられる。記事の時点で同社のコメントは未確認\n## 背景\nOpenAIは12月21日、未公開の高性能モデルGPT-Adaを一部の企業に提供する取り組みを始めた。Higgsfieldはその流れの中で自社とOpenAIの提携を宣伝していた。\n## なぜ重要か\n- AIの成果として宣伝される作品が、人の作品をなぞっていないかが改めて問われている\n## 今後の注目点\n- Higgsfieldの説明と、提携先のOpenAIの対応",
+"dsrc": [
+{
+"title": "Kotaku:Hype Video About The Power Of AI To Make Video Games Accused Of Ripping Off Concept Art",
+"url": "https://kotaku.com/hype-video-about-the-power-of-ai-to-make-video-games-accused-of-ripping-off-concept-art-its-purely-human-plagiarism-2001011747"
+}
+],
+"url": "https://kotaku.com/hype-video-about-the-power-of-ai-to-make-video-games-accused-of-ripping-off-concept-art-its-purely-human-plagiarism-2001011747",
+"source": "Kotaku",
+"handle": "",
+"views": ""
+},
+{
+"id": "n1ipuarn",
+"kind": "news",
+"buzz": false,
+"cat": "creative",
+"date": "2026-12-21",
+"added": "2026-12-22T09:11:32.000Z",
+"title": "Deezer、AI生成曲を非表示にできる機能を開始",
+"summary": "音楽配信のDeezerが、AIで作られたと判定した曲をワンタップで聞かないようにできる機能を有効にした。同社には完全にAIで作られた曲が毎日9万曲近く届いている。",
+"ja": "",
+"detail": "## ひとことで\n音楽配信のDeezerが、以前予告していた、AIで作られた曲をアプリから外せる切り替えを使えるようにした。\n## ポイント\n- AIが作ったと判定された曲を、ワンタップでアプリ上から除外できる\n- こうした曲は、すでにおすすめのアルゴリズムからは外されている\n- 完全にAIで作られた曲は1日9万曲近く届き、多い日は新着全体の半分を超える\n- 2025年1月から2026年8月までに、4200万曲を超えるAI生成曲をおすすめから外した\n## 背景\nDeezerは2025年6月に、配信サービスとして初めてAI生成曲に印を付け始めた。こうした曲の再生は全体の1〜3%だが、2025年は最大85%が不正な再生だったとしている。\n## なぜ重要か\n- AI生成曲を聞くかどうかを、利用者が自分で選べるようになった\n## 今後の注目点\n- ほかの配信サービスが同じような機能を入れるか",
+"dsrc": [
+{
+"title": "Digital Music News:Deezer Activates Highly Requested AI Music Filter",
+"url": "https://digitalmusicnews.com/2026/12/21/deezer-activates-ai-music-filter"
+}
+],
+"url": "https://digitalmusicnews.com/2026/12/21/deezer-activates-ai-music-filter",
+"source": "Digital Music News",
+"handle": "",
+"views": ""
+},
+{
+"id": "n9yi9ci",
+"kind": "x",
+"buzz": true,
+"cat": "model",
+"date": "2026-12-21",
+"added": "2026-12-22T09:11:31.000Z",
+"title": "「Claudeをやめるのはやめた」利用枠2倍に歓迎の声",
+"summary": "Anthropicが年末年始にClaudeの利用枠を実質2倍にし、Opus 5.6の公開と重なって歓迎の声が広がった。離れるつもりだった利用者も考えを変えたと投稿した。",
+"ja": "Anthropicがこれから2週間、みんなの利用枠を2倍にしてくれる。Opus 5.6もとんでもなく良さそうだ。Claudeをやめるつもりだったけれど撤回する、と謝りながら、最高の年末の贈り物だと喜んでいる。",
+"detail": "## ひとことで\nOpus 5.6の公開にあわせてAnthropicが始めた年末年始の利用枠の拡大に、利用者から喜びの声が上がっている。\n## ポイント\n- 12月21日から2027年1月3日まで、Web・アプリ・Claude Codeでの利用が5時間と週の上限に半分しか数えられず、実質2倍使える\n- 対象はPro、Max、Ultra、Team、席単位のEnterpriseなどの有料プランで、無料プランとAPIは対象外\n- 5時間と週の上限を1回だけリセットできる特典もあり、米太平洋時間の12月24日までに使う必要がある\n- 投稿では「みんな」とあるが、実際の対象は有料プラン\n## 背景\nAnthropicは研究用途の制限などをめぐって一部の利用者から反発を受けていた。そこに新モデルの公開と利用枠の拡大が重なった。\n## なぜ重要か\n- 年末年始は新しいモデルを試しやすい期間になる\n## 今後の注目点\n- 期間が終わった後の利用上限への受け止め",
+"dsrc": [
+{
+"title": "X @Jeremybtc",
+"url": "https://x.com/Jeremybtc/status/2135100697683312750"
+},
+{
+"title": "MLQ.ai:Anthropic doubles Claude usage until Jan. 3 and adds a one-time limit reset",
+"url": "https://mlq.ai/news/anthropic-doubles-claude-usage-until-jan-3-and-adds-a-one-time-limit-reset"
+}
+],
+"url": "https://x.com/Jeremybtc/status/2135100697683312750",
+"source": "Jeremy",
+"handle": "@Jeremybtc",
+"views": ""
+},
+{
 "id": "n8e5as1",
 "kind": "news",
 "buzz": false,

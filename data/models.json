@@ -800,6 +800,50 @@
 "added": "2026-12-20T00:40:00.000Z"
 },
 {
+"id": "kimi-k3-2-flash",
+"name": "Kimi K3.2 Flash",
+"company": "Moonshot AI",
+"country": "中国",
+"type": "llm",
+"tier": "軽量・高速",
+"open": false,
+"released": "2026-12-22",
+"context": "100万トークン",
+"price": "$0.30 / $1.20",
+"desc": "中国のMoonshot AIが2026年12月22日に出した、Kimiシリーズ初の軽量・高速モデル。速さと安さを重視し、100万トークンの文脈と画像・動画の入力に対応する。まずKimiのアプリやWebで提供し、APIと重みは数週間以内に公開する予定としている。",
+"can": [
+"長い資料や会話の処理(100万トークン)",
+"画像・動画を入力した作業",
+"低コストのコーディングやサブエージェント"
+],
+"notes": [],
+"keys": [
+"Kimi K3.2",
+"K3.2 Flash"
+],
+"scores": {
+"aa": 43
+},
+"scoreAt": {
+"aa": "2026-12-22"
+},
+"src": [
+{
+"title": "Kimi:Kimi K3.2 Flash",
+"url": "https://www.kimi.ai/blog/kimi-k3-2-flash"
+},
+{
+"title": "hashout:新型AI「Kimi K3.2 Flash」",
+"url": "https://hashout.jp/ai/16754"
+},
+{
+"title": "Artificial Analysis(リーダーボード)",
+"url": "https://artificialanalysis.ai/leaderboards/models"
+}
+],
+"added": "2026-12-22T09:11:57.000Z"
+},
+{
 "id": "minimax-m4",
 "name": "MiniMax-M4",
 "company": "MiniMax",
