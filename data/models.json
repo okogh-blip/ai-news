@@ -1230,6 +1230,57 @@
 "added": "2026-12-20T00:40:00.000Z"
 },
 {
+"id": "subq-savant-1-5",
+"name": "SubQ Savant 1.5",
+"company": "Subquadratic",
+"country": "米国",
+"type": "llm",
+"tier": "中位",
+"open": false,
+"released": "2026-12-21",
+"context": "400万トークン",
+"price": "$0.10 / $0.50",
+"desc": "米国のSubquadraticが2026年12月21日に出した推論モデルで、1回のリクエストで最大400万トークンを読み込めるのが最大の特徴。12月2日公開のSavantの改良版で、コーディングや長時間のエージェント作業、ツール呼び出しを強化した。100万トークンあたり入力0.10ドルと安く、長い文脈でも割増料金がない。",
+"can": [
+"大規模なコードベースの読解と質問応答",
+"大量の文書をまとめて読み込んだ分析",
+"エージェント型のコーディング",
+"複数エージェント構成での調整役"
+],
+"notes": [
+"SWE-Atlas-QnA:73.7%(Subquadratic発表)",
+"Terminal-Bench 4.1:49.0%(Subquadratic発表)",
+"AutomationBench-AA:76.1%(Subquadratic発表)"
+],
+"keys": [
+"SubQ Savant",
+"Subquadratic"
+],
+"scores": {
+"aa": 37,
+"cost": 0.89,
+"time": 26.8
+},
+"scoreAt": {
+"aa": "2026-12-23"
+},
+"src": [
+{
+"title": "Subquadratic:SubQ Savant 1.5",
+"url": "https://subq.ai/subq-savant-1-5"
+},
+{
+"title": "LLM Stats:SubQ Savant 1.5",
+"url": "https://llm-stats.com/models/subq-savant-1.5"
+},
+{
+"title": "Artificial Analysis(リーダーボード)",
+"url": "https://artificialanalysis.ai/leaderboards/models"
+}
+],
+"added": "2026-12-23T09:50:00.000Z"
+},
+{
 "id": "step-5",
 "name": "Step 5",
 "company": "StepFun",
