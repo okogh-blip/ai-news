@@ -275,11 +275,11 @@
 ],
 "scores": {
 "aa": 65,
-"cost": 11.56,
-"time": 26
+"cost": 11.54,
+"time": 26.3
 },
 "scoreAt": {
-"aa": "2026-12-24"
+"aa": "2026-12-25"
 },
 "src": [
 {
@@ -326,11 +326,11 @@
 "scores": {
 "aa": 62,
 "arena": 1505,
-"cost": 32.63,
-"time": 51
+"cost": 32.67,
+"time": 51.3
 },
 "scoreAt": {
-"aa": "2026-12-24",
+"aa": "2026-12-25",
 "arena": "2026-12-23"
 },
 "src": [
@@ -378,11 +378,11 @@
 "scores": {
 "aa": 61,
 "arena": 1552,
-"cost": 8.06,
-"time": 16.7
+"cost": 8.71,
+"time": 17.4
 },
 "scoreAt": {
-"aa": "2026-12-24",
+"aa": "2026-12-25",
 "arena": "2026-12-23"
 },
 "src": [
@@ -429,11 +429,11 @@
 "scores": {
 "aa": 59,
 "arena": 1517,
-"cost": 7.52,
-"time": 19.9
+"cost": 7.54,
+"time": 20.1
 },
 "scoreAt": {
-"aa": "2026-12-24",
+"aa": "2026-12-25",
 "arena": "2026-12-23"
 },
 "src": [
@@ -483,11 +483,11 @@
 ],
 "scores": {
 "aa": 59,
-"cost": 7.89,
-"time": 21.7
+"cost": 7.96,
+"time": 21.9
 },
 "scoreAt": {
-"aa": "2026-12-24"
+"aa": "2026-12-25"
 },
 "src": [
 {
@@ -525,11 +525,11 @@
 "scores": {
 "aa": 55,
 "arena": 1528,
-"cost": 8.8,
-"time": 25.1
+"cost": 8.75,
+"time": 26.2
 },
 "scoreAt": {
-"aa": "2026-12-24",
+"aa": "2026-12-25",
 "arena": "2026-12-23"
 },
 "src": [
@@ -622,10 +622,10 @@
 "aa": 55,
 "arena": 1497,
 "cost": 3.8,
-"time": 11.8
+"time": 11.6
 },
 "scoreAt": {
-"aa": "2026-12-24",
+"aa": "2026-12-25",
 "arena": "2026-12-23"
 },
 "src": [
@@ -668,10 +668,10 @@
 "scores": {
 "aa": 54,
 "cost": 1.14,
-"time": 11.6
+"time": 11.9
 },
 "scoreAt": {
-"aa": "2026-12-24"
+"aa": "2026-12-25"
 },
 "src": [
 {
@@ -754,12 +754,12 @@
 "Hydrogen"
 ],
 "scores": {
-"aa": 50,
-"cost": 3.61,
-"time": 12.8
+"aa": 51,
+"cost": 3.74,
+"time": 13.7
 },
 "scoreAt": {
-"aa": "2026-12-24"
+"aa": "2026-12-25"
 },
 "src": [
 {
@@ -798,7 +798,7 @@
 "time": 17.5
 },
 "scoreAt": {
-"aa": "2026-12-24"
+"aa": "2026-12-25"
 },
 "src": [
 {
@@ -836,7 +836,7 @@
 "aa": 46
 },
 "scoreAt": {
-"aa": "2026-12-24"
+"aa": "2026-12-25"
 },
 "src": [
 {
@@ -846,50 +846,6 @@
 {
 "title": "Towards AI:Museの5モデル",
 "url": "https://pub.towardsai.net/meta-now-sells-five-muse-models-most-developers-should-use-one-of-them-844f6c86fb90"
-}
-],
-"added": "2026-12-20T00:40:00.000Z"
-},
-{
-"id": "kimi-k3-1-pro",
-"name": "Kimi K3.1 Pro",
-"company": "Moonshot AI",
-"country": "中国",
-"type": "llm",
-"tier": "最上位(オープン)",
-"open": true,
-"released": "2026-10-23",
-"context": "100万トークン",
-"price": "",
-"desc": "中国のMoonshot AIが出した、3兆パラメーター級のオープンウェイトモデル。重みが公開されていて自前の環境でも動かせ、オープンなモデルでは最上位クラス。コーディング、エージェント作業、3D、金融調査を得意とする。2〜3倍速い高速版もある。",
-"can": [
-"自前のサーバーでの運用(重みを公開)",
-"コーディングとエージェント作業",
-"3D・金融調査などの専門作業"
-],
-"notes": [
-"Terminal-Bench 4.0:65.7%(Moonshot発表)"
-],
-"keys": [
-"Kimi K3.1",
-"Kimi"
-],
-"scores": {
-"aa": 43,
-"cost": 4.59,
-"time": 41
-},
-"scoreAt": {
-"aa": "2026-12-24"
-},
-"src": [
-{
-"title": "Artificial Analysis(リーダーボード)",
-"url": "https://artificialanalysis.ai/leaderboards/models"
-},
-{
-"title": "Unite.AI:Kimi K3.1 Pro",
-"url": "https://unite.ai/moonshot-ai-releases-kimi-k3-1-pro-first-model-in-new-k3-1-series"
 }
 ],
 "added": "2026-12-20T00:40:00.000Z"
@@ -917,11 +873,11 @@
 "K3.2 Flash"
 ],
 "scores": {
-"aa": 43,
-"cost": 1.54
+"aa": 44,
+"cost": 1.64
 },
 "scoreAt": {
-"aa": "2026-12-24"
+"aa": "2026-12-25"
 },
 "src": [
 {
@@ -938,6 +894,50 @@
 }
 ],
 "added": "2026-12-22T09:11:57.000Z"
+},
+{
+"id": "kimi-k3-1-pro",
+"name": "Kimi K3.1 Pro",
+"company": "Moonshot AI",
+"country": "中国",
+"type": "llm",
+"tier": "最上位(オープン)",
+"open": true,
+"released": "2026-10-23",
+"context": "100万トークン",
+"price": "",
+"desc": "中国のMoonshot AIが出した、3兆パラメーター級のオープンウェイトモデル。重みが公開されていて自前の環境でも動かせ、オープンなモデルでは最上位クラス。コーディング、エージェント作業、3D、金融調査を得意とする。2〜3倍速い高速版もある。",
+"can": [
+"自前のサーバーでの運用(重みを公開)",
+"コーディングとエージェント作業",
+"3D・金融調査などの専門作業"
+],
+"notes": [
+"Terminal-Bench 4.0:65.7%(Moonshot発表)"
+],
+"keys": [
+"Kimi K3.1",
+"Kimi"
+],
+"scores": {
+"aa": 43,
+"cost": 4.55,
+"time": 41.1
+},
+"scoreAt": {
+"aa": "2026-12-25"
+},
+"src": [
+{
+"title": "Artificial Analysis(リーダーボード)",
+"url": "https://artificialanalysis.ai/leaderboards/models"
+},
+{
+"title": "Unite.AI:Kimi K3.1 Pro",
+"url": "https://unite.ai/moonshot-ai-releases-kimi-k3-1-pro-first-model-in-new-k3-1-series"
+}
+],
+"added": "2026-12-20T00:40:00.000Z"
 },
 {
 "id": "minimax-m4",
@@ -962,11 +962,11 @@
 ],
 "scores": {
 "aa": 43,
-"cost": 1.91,
-"time": 32.1
+"cost": 1.8,
+"time": 31.9
 },
 "scoreAt": {
-"aa": "2026-12-24"
+"aa": "2026-12-25"
 },
 "src": [
 {
@@ -1004,11 +1004,11 @@
 "scores": {
 "aa": 40,
 "arena": 1513,
-"cost": 7.83,
-"time": 16.4
+"cost": 8.32,
+"time": 15
 },
 "scoreAt": {
-"aa": "2026-12-24",
+"aa": "2026-12-25",
 "arena": "2026-12-23"
 },
 "src": [
@@ -1023,46 +1023,6 @@
 {
 "title": "Hakky:Museモデルの比較",
 "url": "https://book.st-hakky.com/data-science/muse-models-comparison"
-}
-],
-"added": "2026-12-20T00:40:00.000Z"
-},
-{
-"id": "qwen4-max",
-"name": "Qwen4 Max",
-"company": "Alibaba",
-"country": "中国",
-"type": "llm",
-"tier": "上位",
-"open": false,
-"released": "2026-11-16",
-"context": "98.4万トークン",
-"price": "$1.50 / $4.50",
-"desc": "中国のアリババ(Qwen)のフラッグシップ。前の世代のQwen3.8-Maxは重みを公開したが、Qwen4 MaxはAPIのみの提供に戻った。小型のQwen4-35B-A3Bは重みが公開されている。",
-"can": [
-"Alibaba CloudのAPIで利用",
-"中国語・多言語の処理"
-],
-"notes": [],
-"keys": [
-"Qwen4"
-],
-"scores": {
-"aa": 39,
-"cost": 3.72,
-"time": 23.6
-},
-"scoreAt": {
-"aa": "2026-12-24"
-},
-"src": [
-{
-"title": "Artificial Analysis(リーダーボード)",
-"url": "https://artificialanalysis.ai/leaderboards/models"
-},
-{
-"title": "The New Stack:Qwen4-Max",
-"url": "https://thenewstack.io/qwen4-max-alibaba-open-weights/"
 }
 ],
 "added": "2026-12-20T00:40:00.000Z"
@@ -1089,12 +1049,12 @@
 "DeepSeek-V4.1"
 ],
 "scores": {
-"aa": 38,
-"cost": 0.97,
-"time": 18.1
+"aa": 40,
+"cost": 1.17,
+"time": 23.2
 },
 "scoreAt": {
-"aa": "2026-12-24"
+"aa": "2026-12-25"
 },
 "src": [
 {
@@ -1107,6 +1067,97 @@
 }
 ],
 "added": "2026-12-20T00:40:00.000Z"
+},
+{
+"id": "qwen4-max",
+"name": "Qwen4 Max",
+"company": "Alibaba",
+"country": "中国",
+"type": "llm",
+"tier": "上位",
+"open": false,
+"released": "2026-11-16",
+"context": "98.4万トークン",
+"price": "$1.50 / $4.50",
+"desc": "中国のアリババ(Qwen)のフラッグシップ。前の世代のQwen3.8-Maxは重みを公開したが、Qwen4 MaxはAPIのみの提供に戻った。小型のQwen4-35B-A3Bは重みが公開されている。",
+"can": [
+"Alibaba CloudのAPIで利用",
+"中国語・多言語の処理"
+],
+"notes": [],
+"keys": [
+"Qwen4"
+],
+"scores": {
+"aa": 39,
+"cost": 3.65,
+"time": 23.3
+},
+"scoreAt": {
+"aa": "2026-12-25"
+},
+"src": [
+{
+"title": "Artificial Analysis(リーダーボード)",
+"url": "https://artificialanalysis.ai/leaderboards/models"
+},
+{
+"title": "The New Stack:Qwen4-Max",
+"url": "https://thenewstack.io/qwen4-max-alibaba-open-weights/"
+}
+],
+"added": "2026-12-20T00:40:00.000Z"
+},
+{
+"id": "subq-savant-1-5",
+"name": "SubQ Savant 1.5",
+"company": "Subquadratic",
+"country": "米国",
+"type": "llm",
+"tier": "中位",
+"open": false,
+"released": "2026-12-21",
+"context": "400万トークン",
+"price": "$0.10 / $0.50",
+"desc": "米国のSubquadraticが2026年12月21日に出した推論モデルで、1回のリクエストで最大400万トークンを読み込めるのが最大の特徴。12月2日公開のSavantの改良版で、コーディングや長時間のエージェント作業、ツール呼び出しを強化した。100万トークンあたり入力0.10ドルと安く、長い文脈でも割増料金がない。",
+"can": [
+"大規模なコードベースの読解と質問応答",
+"大量の文書をまとめて読み込んだ分析",
+"エージェント型のコーディング",
+"複数エージェント構成での調整役"
+],
+"notes": [
+"SWE-Atlas-QnA:73.7%(Subquadratic発表)",
+"Terminal-Bench 4.1:49.0%(Subquadratic発表)",
+"AutomationBench-AA:76.1%(Subquadratic発表)"
+],
+"keys": [
+"SubQ Savant",
+"Subquadratic"
+],
+"scores": {
+"aa": 38,
+"cost": 0.92,
+"time": 29.1
+},
+"scoreAt": {
+"aa": "2026-12-25"
+},
+"src": [
+{
+"title": "Subquadratic:SubQ Savant 1.5",
+"url": "https://subq.ai/subq-savant-1-5"
+},
+{
+"title": "LLM Stats:SubQ Savant 1.5",
+"url": "https://llm-stats.com/models/subq-savant-1.5"
+},
+{
+"title": "Artificial Analysis(リーダーボード)",
+"url": "https://artificialanalysis.ai/leaderboards/models"
+}
+],
+"added": "2026-12-23T09:50:00.000Z"
 },
 {
 "id": "glm-5-4",
@@ -1129,11 +1180,11 @@
 ],
 "scores": {
 "aa": 37,
-"cost": 6.62,
-"time": 14.5
+"cost": 6.57,
+"time": 14.8
 },
 "scoreAt": {
-"aa": "2026-12-24"
+"aa": "2026-12-25"
 },
 "src": [
 {
@@ -1170,11 +1221,11 @@
 ],
 "scores": {
 "aa": 37,
-"cost": 0.99,
-"time": 15.6
+"cost": 0.97,
+"time": 15.4
 },
 "scoreAt": {
-"aa": "2026-12-24"
+"aa": "2026-12-25"
 },
 "src": [
 {
@@ -1212,11 +1263,11 @@
 ],
 "scores": {
 "aa": 37,
-"cost": 0.0882,
-"time": 6.4
+"cost": 0.0932,
+"time": 6.7
 },
 "scoreAt": {
-"aa": "2026-12-24"
+"aa": "2026-12-25"
 },
 "src": [
 {
@@ -1229,57 +1280,6 @@
 }
 ],
 "added": "2026-12-20T00:40:00.000Z"
-},
-{
-"id": "subq-savant-1-5",
-"name": "SubQ Savant 1.5",
-"company": "Subquadratic",
-"country": "米国",
-"type": "llm",
-"tier": "中位",
-"open": false,
-"released": "2026-12-21",
-"context": "400万トークン",
-"price": "$0.10 / $0.50",
-"desc": "米国のSubquadraticが2026年12月21日に出した推論モデルで、1回のリクエストで最大400万トークンを読み込めるのが最大の特徴。12月2日公開のSavantの改良版で、コーディングや長時間のエージェント作業、ツール呼び出しを強化した。100万トークンあたり入力0.10ドルと安く、長い文脈でも割増料金がない。",
-"can": [
-"大規模なコードベースの読解と質問応答",
-"大量の文書をまとめて読み込んだ分析",
-"エージェント型のコーディング",
-"複数エージェント構成での調整役"
-],
-"notes": [
-"SWE-Atlas-QnA:73.7%(Subquadratic発表)",
-"Terminal-Bench 4.1:49.0%(Subquadratic発表)",
-"AutomationBench-AA:76.1%(Subquadratic発表)"
-],
-"keys": [
-"SubQ Savant",
-"Subquadratic"
-],
-"scores": {
-"aa": 37,
-"cost": 0.92,
-"time": 29.1
-},
-"scoreAt": {
-"aa": "2026-12-24"
-},
-"src": [
-{
-"title": "Subquadratic:SubQ Savant 1.5",
-"url": "https://subq.ai/subq-savant-1-5"
-},
-{
-"title": "LLM Stats:SubQ Savant 1.5",
-"url": "https://llm-stats.com/models/subq-savant-1.5"
-},
-{
-"title": "Artificial Analysis(リーダーボード)",
-"url": "https://artificialanalysis.ai/leaderboards/models"
-}
-],
-"added": "2026-12-23T09:50:00.000Z"
 },
 {
 "id": "step-5",
@@ -1302,12 +1302,12 @@
 "StepFun"
 ],
 "scores": {
-"aa": 36,
-"cost": 1.93,
-"time": 6.3
+"aa": 37,
+"cost": 1.9,
+"time": 6.4
 },
 "scoreAt": {
-"aa": "2026-12-24"
+"aa": "2026-12-25"
 },
 "src": [
 {
@@ -1344,11 +1344,11 @@
 ],
 "scores": {
 "aa": 35,
-"cost": 2.12,
-"time": 8.9
+"cost": 2.15,
+"time": 9.6
 },
 "scoreAt": {
-"aa": "2026-12-24"
+"aa": "2026-12-25"
 },
 "src": [
 {
@@ -1385,10 +1385,10 @@
 "scores": {
 "aa": 34,
 "cost": 2.28,
-"time": 18.3
+"time": 18.4
 },
 "scoreAt": {
-"aa": "2026-12-24"
+"aa": "2026-12-25"
 },
 "src": [
 {
@@ -1424,11 +1424,11 @@
 ],
 "scores": {
 "aa": 34,
-"cost": 14.89,
-"time": 29.9
+"cost": 16.07,
+"time": 32.3
 },
 "scoreAt": {
-"aa": "2026-12-24"
+"aa": "2026-12-25"
 },
 "src": [
 {
@@ -1463,12 +1463,12 @@
 "Mistral 5 Nano"
 ],
 "scores": {
-"aa": 33,
-"cost": 0.58,
-"time": 7.9
+"aa": 34,
+"cost": 0.57,
+"time": 7.8
 },
 "scoreAt": {
-"aa": "2026-12-24"
+"aa": "2026-12-25"
 },
 "src": [
 {
@@ -1505,10 +1505,10 @@
 "scores": {
 "aa": 31,
 "cost": 2.77,
-"time": 25.1
+"time": 18.8
 },
 "scoreAt": {
-"aa": "2026-12-24"
+"aa": "2026-12-25"
 },
 "src": [
 {
@@ -1546,10 +1546,10 @@
 "aa": 27,
 "arena": 1481,
 "cost": 0.32,
-"time": 49.3
+"time": 47.3
 },
 "scoreAt": {
-"aa": "2026-12-24",
+"aa": "2026-12-25",
 "arena": "2026-12-21"
 },
 "src": [
@@ -1587,10 +1587,10 @@
 "scores": {
 "aa": 24,
 "cost": 0.27,
-"time": 10.5
+"time": 10.4
 },
 "scoreAt": {
-"aa": "2026-12-24"
+"aa": "2026-12-25"
 },
 "src": [
 {
@@ -1626,11 +1626,11 @@
 ],
 "scores": {
 "aa": 19,
-"cost": 0.71,
-"time": 40.1
+"cost": 0.72,
+"time": 42.4
 },
 "scoreAt": {
-"aa": "2026-12-24"
+"aa": "2026-12-25"
 },
 "src": [
 {
@@ -1920,10 +1920,10 @@
 "Muse Video 2"
 ],
 "scores": {
-"arena": 1595
+"arena": 1612
 },
 "scoreAt": {
-"arena": "2026-12-16"
+"arena": "2026-12-21"
 },
 "src": [
 {
@@ -1932,6 +1932,52 @@
 }
 ],
 "added": "2026-12-20T00:40:00.000Z"
+},
+{
+"id": "seedance-2-6",
+"name": "Seedance 2.6",
+"company": "ByteDance",
+"country": "中国",
+"type": "video",
+"tier": "最上位",
+"open": null,
+"released": "2026-12-16",
+"context": "",
+"price": "",
+"desc": "中国ByteDanceの動画生成モデルの最新版で、Seedance 2.5の後継。最大4Kの映像を音声付きで生成でき、画像・動画・音声を参照した生成や動画の編集・延長に対応する。試作向けの軽量版「2.6 flash」も同時に用意された。",
+"can": [
+"最大4Kの動画を音声付きで生成",
+"画像・動画・音声を参照した生成",
+"動画の編集・延長",
+"激しいアクションの表現"
+],
+"notes": [
+"社内のElo比較で6分野すべてでSeedance 2.5を上回る(Volcano Engine発表)"
+],
+"keys": [
+"Seedance 2.6"
+],
+"scores": {
+"arena": 1583
+},
+"scoreAt": {
+"arena": "2026-12-21"
+},
+"src": [
+{
+"title": "TechNode:ByteDance launches Seedance 2.6",
+"url": "https://technode.com/2026/12/16/bytedance-launches-seedance-2-6-with-improved-video-editing-and-extension"
+},
+{
+"title": "Yotta Labs:Seedance 2.6 release date and specs",
+"url": "https://www.yottalabs.ai/post/seedance-2-6-release-date-specs-flagship-vs-flash"
+},
+{
+"title": "Dreamina AI(X)",
+"url": "https://x.com/dreamina_ai/status/2133910285727756380"
+}
+],
+"added": "2026-12-19T22:10:00.000Z"
 },
 {
 "id": "gemini-omni-1-2-flash",
@@ -1954,7 +2000,7 @@
 "arena": 1539
 },
 "scoreAt": {
-"arena": "2026-12-16"
+"arena": "2026-12-21"
 },
 "src": [
 {
@@ -1985,7 +2031,7 @@
 "arena": 1507
 },
 "scoreAt": {
-"arena": "2026-12-16"
+"arena": "2026-12-21"
 },
 "src": [
 {
@@ -2013,10 +2059,10 @@
 "Grok Imagine Video 1.5"
 ],
 "scores": {
-"arena": 1488
+"arena": 1487
 },
 "scoreAt": {
-"arena": "2026-12-16"
+"arena": "2026-12-21"
 },
 "src": [
 {
@@ -2044,10 +2090,10 @@
 "Seedance 2.5"
 ],
 "scores": {
-"arena": 1486
+"arena": 1487
 },
 "scoreAt": {
-"arena": "2026-12-16"
+"arena": "2026-12-21"
 },
 "src": [
 {
@@ -2078,38 +2124,7 @@
 "arena": 1476
 },
 "scoreAt": {
-"arena": "2026-12-16"
-},
-"src": [
-{
-"title": "LMArena(動画生成部門)",
-"url": "https://arena.ai/leaderboard/video/text-to-video"
-}
-],
-"added": "2026-12-20T00:40:00.000Z"
-},
-{
-"id": "skyreels-v4",
-"name": "SkyReels V4",
-"company": "Skywork AI",
-"country": "中国",
-"type": "video",
-"tier": "",
-"open": null,
-"released": "",
-"context": "",
-"price": "",
-"desc": "中国のSkywork AI(崑崙万維)の動画生成モデル。",
-"can": [],
-"notes": [],
-"keys": [
-"SkyReels V4"
-],
-"scores": {
-"arena": 1458
-},
-"scoreAt": {
-"arena": "2026-12-16"
+"arena": "2026-12-21"
 },
 "src": [
 {
@@ -2137,10 +2152,41 @@
 "FLUX 3 Video"
 ],
 "scores": {
+"arena": 1458
+},
+"scoreAt": {
+"arena": "2026-12-21"
+},
+"src": [
+{
+"title": "LMArena(動画生成部門)",
+"url": "https://arena.ai/leaderboard/video/text-to-video"
+}
+],
+"added": "2026-12-20T00:40:00.000Z"
+},
+{
+"id": "skyreels-v4",
+"name": "SkyReels V4",
+"company": "Skywork AI",
+"country": "中国",
+"type": "video",
+"tier": "",
+"open": null,
+"released": "",
+"context": "",
+"price": "",
+"desc": "中国のSkywork AI(崑崙万維)の動画生成モデル。",
+"can": [],
+"notes": [],
+"keys": [
+"SkyReels V4"
+],
+"scores": {
 "arena": 1457
 },
 "scoreAt": {
-"arena": "2026-12-16"
+"arena": "2026-12-21"
 },
 "src": [
 {
@@ -2168,10 +2214,10 @@
 "MiniMax H3"
 ],
 "scores": {
-"arena": 1455
+"arena": 1453
 },
 "scoreAt": {
-"arena": "2026-12-16"
+"arena": "2026-12-21"
 },
 "src": [
 {
@@ -2211,47 +2257,5 @@
 }
 ],
 "added": "2026-12-20T00:40:00.000Z"
-},
-{
-"id": "seedance-2-6",
-"name": "Seedance 2.6",
-"company": "ByteDance",
-"country": "中国",
-"type": "video",
-"tier": "最上位",
-"open": null,
-"released": "2026-12-16",
-"context": "",
-"price": "",
-"desc": "中国ByteDanceの動画生成モデルの最新版で、Seedance 2.5の後継。最大4Kの映像を音声付きで生成でき、画像・動画・音声を参照した生成や動画の編集・延長に対応する。試作向けの軽量版「2.6 flash」も同時に用意された。",
-"can": [
-"最大4Kの動画を音声付きで生成",
-"画像・動画・音声を参照した生成",
-"動画の編集・延長",
-"激しいアクションの表現"
-],
-"notes": [
-"社内のElo比較で6分野すべてでSeedance 2.5を上回る(Volcano Engine発表)"
-],
-"keys": [
-"Seedance 2.6"
-],
-"scores": {},
-"scoreAt": {},
-"src": [
-{
-"title": "TechNode:ByteDance launches Seedance 2.6",
-"url": "https://technode.com/2026/12/16/bytedance-launches-seedance-2-6-with-improved-video-editing-and-extension"
-},
-{
-"title": "Yotta Labs:Seedance 2.6 release date and specs",
-"url": "https://www.yottalabs.ai/post/seedance-2-6-release-date-specs-flagship-vs-flash"
-},
-{
-"title": "Dreamina AI(X)",
-"url": "https://x.com/dreamina_ai/status/2133910285727756380"
-}
-],
-"added": "2026-12-19T22:10:00.000Z"
 }
 ]

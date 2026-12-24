@@ -1,5 +1,141 @@
 [
 {
+"id": "npl9teg",
+"kind": "news",
+"buzz": false,
+"cat": "creative",
+"date": "2026-12-24",
+"added": "2026-12-24T22:17:12.000Z",
+"title": "OpenAIの「Ada」、コードで3D映像を作る作例が続々",
+"summary": "OpenAIが限られた組織に提供するモデル「GPT-Ada」で、布や動物、風の動きを計算して描いた3DCG映像の作例が公開された。BlenderやThree.jsをコードで操って映像を作れるという。",
+"ja": "",
+"detail": "## ひとことで\nGPT-Adaのコーディング力を生かし、プログラムで3D映像を組み立てる作例が出ている。\n## ポイント\n- 布、動物、風、日光などの物理現象をシミュレーションし、3DCGとして描いた映像が紹介された\n- 人とAdaが共同で作ったもので、場面やカメラの角度の調整、物の差し替え、動きに合わせた効果音の追加もできるとされる\n- 「Blender」のPython APIや「Three.js」など、コードで映像を作る道具を使いこなせるようになったことが背景にある\n- コードから動画を作る評価「Higgsfield Arena 1.0」で、GPT-6.3 AstraやClaude Opus 5.6を上回る過去最高の成績だったと伝えられている(数値は未確認)\n## 背景\nOpenAIは12月21日、最先端モデルを限られた組織に提供する「OpenAI Voyager」を発表し、その最初のモデルがGPT-Adaだった。一般向けには提供されていない。\n## なぜ重要か\n- 動画生成モデルとは別に、コードを書くAIが映像制作を担う道が広がっている\n## 今後の注目点\n- 一般向けモデルへの同様の力の展開\n- 制作現場での実際の使われ方",
+"dsrc": [
+{
+"title": "OpenAIの限定公開モデル「Ada」、コーディング性能向上で高度な動画制作まで 作例が続々(ITmedia AI+)",
+"url": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004370"
+}
+],
+"url": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004370",
+"source": "ITmedia AI+",
+"handle": "",
+"views": ""
+},
+{
+"id": "n18lws26",
+"kind": "news",
+"buzz": false,
+"cat": "biz",
+"date": "2026-12-24",
+"added": "2026-12-24T22:17:11.000Z",
+"title": "パロアルト、AIで侵入テストするTerraを買収へ",
+"summary": "米パロアルトネットワークスが、AIエージェントで企業の防御を試すイスラエルのTerra Securityを買収すると発表した。金額は公表せず、継続的な侵入テストを運用基盤Cortexに組み込む。",
+"ja": "",
+"detail": "## ひとことで\nパロアルトネットワークスが、AIエージェントによる侵入テストを手がけるTerra Securityの買収を決めた。\n## ポイント\n- Terraは、Webアプリ、API、AIシステム、クラウド、ID、ネットワークを対象に、許可を得た攻撃の検証を自動で行う\n- 弱点が見つかれば仮のパッチを当て、再テストすることもできる\n- 買収後は、セキュリティ運用基盤「Cortex」に継続的な侵入テストを組み込む予定\n- 手続きの完了は同社の2027会計年度第3四半期を見込む\n## 背景\nTerraは2024年創業で、これまでに計3800万ドルを調達した。11月には交渉中と報じられ、買収額は5億ドルを超える可能性があるとされていた。AIを使った攻撃が急増し、防御側も自動化を急いでいる。\n## なぜ重要か\n- 攻撃側のAIに対抗するため、防御側もAIエージェントで自社を常に試す流れが強まっている\n## 今後の注目点\n- 正式な買収額の開示\n- Cortexへの統合時期",
+"dsrc": [
+{
+"title": "Palo Alto Networks to Acquire Terra Security to Counter AI-Powered Cyberattacks(Cyber Security News)",
+"url": "https://cybersecuritynews.com/palo-alto-networks-to-acquire-terra-security"
+},
+{
+"title": "Palo Alto Networks in talks to acquire Terra Security(Calcalist)",
+"url": "https://www.calcalistech.com/ctechnews/article/4nq9tjogn"
+}
+],
+"url": "https://cybersecuritynews.com/palo-alto-networks-to-acquire-terra-security",
+"source": "Cyber Security News",
+"handle": "",
+"views": ""
+},
+{
+"id": "nug9pf6",
+"kind": "news",
+"buzz": false,
+"cat": "jp",
+"date": "2026-12-24",
+"added": "2026-12-24T22:17:09.000Z",
+"title": "ルネサスとアトム、人型ロボ向け半導体で基本合意",
+"summary": "ルネサス エレクトロニクスと人型ロボット新興のアトムが、ロボット向け半導体の開発と、ルネサスの工場でのロボット活用に向けた基本合意を結んだ。アトムは2030年度に年1万台の生産を目指す。",
+"ja": "",
+"detail": "## ひとことで\n半導体大手のルネサスが、人型ロボットを開発する国内新興のアトムと組み、ロボット向けの半導体づくりを進める。\n## ポイント\n- 全体を制御するコンピューターに加え、関節のモーター制御、触覚などのセンシング、電源管理まで対象を広げて検討している\n- 画像AI向けMPU「RZ/V2H」を評価中で、要望を次世代以降のRZシリーズに反映する。アトム専用品ではなく他社にも売る製品にする\n- ルネサスの半導体工場で、部材の運搬や設備点検などに人型ロボットを段階的に入れることも検討する\n- 合意は排他的ではなく、アトムはほかの半導体メーカーからの調達も続ける\n## 背景\nアトムは2025年11月創業で、ロボットの機体とAIモデルを一体で開発している。2027年度に年200台、2030年度に年1万台の生産・販売を目標に掲げ、導入予定先は現在3社という。\n## なぜ重要か\n- 人型ロボットの量産に向け、国内で半導体メーカーとロボット企業の連携が具体化してきた\n## 今後の注目点\n- アトムのロボットにルネサスの半導体が実際に載るか\n- ルネサスの工場で導入する工程と時期",
+"dsrc": [
+{
+"title": "ルネサスとアトムがヒューマノイドロボット向け半導体で協業(マイナビニュース TECH+)",
+"url": "https://news.mynavi.jp/techplus/article/20261224-5595619"
+}
+],
+"url": "https://news.mynavi.jp/techplus/article/20261224-5595619",
+"source": "マイナビニュース TECH+",
+"handle": "",
+"views": ""
+},
+{
+"id": "nug9oms",
+"kind": "news",
+"buzz": false,
+"cat": "creative",
+"date": "2026-12-24",
+"added": "2026-12-24T22:17:05.000Z",
+"title": "LegalOn、対話で動画を作るAIエージェント「うつしよ」",
+"summary": "LegalOn Technologiesが、AIエージェントと話しながら資料や文章から動画を作る「Utsushiyo(うつしよ)」を始めた。SeedanceやKlingなど複数の動画モデルを選べる。",
+"ja": "",
+"detail": "## ひとことで\nLegalOn Technologiesが、専門知識がなくても対話で動画を作れるAIエージェントを公開した。\n## ポイント\n- 資料やテキストをもとに、映像とナレーションを組み合わせた動画を作る\n- 生成された内容を確かめながら修正を頼み、仕上げていく\n- Seedance、Kling、HappyWanなど複数の動画生成モデルから目的に合うものを選べる\n- 生成物が既存の作品と似ていないかを確かめる機能を今後載せる予定\n## 背景\n企業のマーケティングや採用広報、個人の記事やブログの動画化などを想定する。同社は法務分野の知見を生かし、権利に配慮した制作環境づくりにも取り組むとしている。\n## なぜ重要か\n- 動画生成AIの普及で課題になる権利の扱いに、法務の知見を持つ企業が踏み込む\n## 今後の注目点\n- 料金と、類似性チェック機能の提供時期",
+"dsrc": [
+{
+"title": "LegalOn Technologies、動画生成AIエージェント「Utsushiyo(うつしよ)」提供開始(マイナビニュース TECH+)",
+"url": "https://news.mynavi.jp/techplus/article/20261224-5595778"
+}
+],
+"url": "https://news.mynavi.jp/techplus/article/20261224-5595778",
+"source": "マイナビニュース TECH+",
+"handle": "",
+"views": ""
+},
+{
+"id": "n1afmxet",
+"kind": "news",
+"buzz": false,
+"cat": "jp",
+"date": "2026-12-24",
+"added": "2026-12-24T22:17:01.000Z",
+"title": "任天堂、画像認識AIのPUXを子会社化へ 70%保有に",
+"summary": "任天堂が、AIによる画像認識や組み込み技術を手がけるPUXの株式を取得し、70%を持つ子会社にすると発表した。取得額は2億1000万円で、2027年4月1日に完了する予定。",
+"ja": "",
+"detail": "## ひとことで\n任天堂が、AIによる画像認識などを手がけるPUXの株式を取得し、子会社にする。\n## ポイント\n- 任天堂の保有比率は70%になり、残る30%はパナソニック ホールディングスが持ち続ける\n- 取得額は2億1000万円で、手続きは2027年4月1日に完了する予定\n- PUXはこれまで、システムやソフトウェアのテストで任天堂のゲーム開発を支えてきた\n## 背景\n任天堂は2013年にPUXへ27%を出資し、2023年に49.22%まで比率を高めていた。今回で過半を握ることになる。\n## なぜ重要か\n- 画像認識などのAI技術を持つ会社を、任天堂が開発体制の中により深く取り込むことになる\n## 今後の注目点\n- PUXの技術が任天堂の開発や製品にどう生かされるか",
+"dsrc": [
+{
+"title": "Nintendo announces acquisition of software company PUX Corporation(Instant Gaming News)",
+"url": "https://news.instant-gaming.com/en/articles/23754-nintendo-announces-acquisition-of-software-company-pux-corporation"
+}
+],
+"url": "https://news.instant-gaming.com/en/articles/23754-nintendo-announces-acquisition-of-software-company-pux-corporation",
+"source": "Instant Gaming News",
+"handle": "",
+"views": ""
+},
+{
+"id": "nugc21d",
+"kind": "news",
+"buzz": false,
+"cat": "jp",
+"date": "2026-12-24",
+"added": "2026-12-24T22:17:00.000Z",
+"title": "Hmcomm、AIとシニア人材で漏水点検 守山市で実証",
+"summary": "音声AIのHmcommが滋賀県守山市と組み、水道管の音をAIで解析して漏水を判定し、地域のシニア人材が現地で確かめる点検の実証を始める。2027年1月から現地で検証する。",
+"ja": "",
+"detail": "## ひとことで\nHmcommが守山市と組み、AIの判定と地域のシニア人材を組み合わせた水道管の漏水点検を試す。\n## ポイント\n- 水道管から取った音をAIが解析して漏水かどうかを判定し、シニア人材などが現地で結果を確かめる\n- シルバー人材センターが協力し、専門知識がなくても一次点検に関われる仕組みを目指す\n- 2026年12月に仕組みを作り、2027年1月以降に現地で検証、3月に成果をまとめる予定\n- 広域の漏水リスク分析で点検する場所を絞り込む方法も検討する\n## 背景\n水道設備の老朽化が進む一方で、漏水調査員は足りず、熟練した技術者に頼る状態が続いている。両者の先行事業では、リスク分析とAIによる漏水音の判定で複数の漏水を見つけたとされる。\n## なぜ重要か\n- インフラ点検の担い手を、専門職以外の地域の人材に広げる試みになる\n## 今後の注目点\n- 3月にまとめる成果と、実用化に向けた運用方法",
+"dsrc": [
+{
+"title": "Hmcomm、滋賀県守山市でAIとシニア人材を活用した漏水点検の実証に着手(マイナビニュース TECH+)",
+"url": "https://news.mynavi.jp/techplus/article/20261224-5594279"
+}
+],
+"url": "https://news.mynavi.jp/techplus/article/20261224-5594279",
+"source": "マイナビニュース TECH+",
+"handle": "",
+"views": ""
+},
+{
 "id": "npl9tgw",
 "kind": "news",
 "buzz": false,
@@ -704,6 +840,154 @@
 ],
 "url": "https://koubo.jp/article/153322",
 "source": "公募ガイドONLINE",
+"handle": "",
+"views": ""
+},
+{
+"id": "n1epzxoy",
+"kind": "news",
+"buzz": false,
+"cat": "model",
+"date": "2026-12-22",
+"added": "2026-12-24T22:17:10.000Z",
+"title": "Microsoft Copilot、Claude 5.6の2モデルに対応",
+"summary": "マイクロソフトが、Claude Opus 5.6とSonnet 5.6をCopilot ChatやWord、Excelなどで提供し始めた。Opus 5.6は組織によりデータ保持への同意が要る。",
+"ja": "",
+"detail": "## ひとことで\nマイクロソフトの業務向けAI「Copilot」で、Anthropicの最新モデル2種が選べるようになった。\n## ポイント\n- 対象はCopilot Cowork、Copilot Studio、Copilot Chat、Word、Excel、PowerPoint\n- 12月22日から対象の利用者に順次提供し、地域や組織によって使える時期が異なる\n- 管理者がMicrosoft 365の管理センターでAnthropicモデルの利用を管理する\n- Sonnet 5.6はAnthropic側でデータを保持しない。Opus 5.6は対象外の組織だとデータ保持を明示的に有効にする必要がある(既定はオフ)\n## 背景\nAnthropicは12月21日にClaude Opus 5.6とSonnet 5.6を公開した。マイクロソフトはCopilotでOpenAIとAnthropicの両方のモデルを選べるようにしている。\n## なぜ重要か\n- 新モデルが公開の翌日に大手の業務ソフトへ入り、企業で使われるまでの時間が縮んでいる\n## 今後の注目点\n- 日本を含む各地域での提供時期",
+"dsrc": [
+{
+"title": "Available today: Anthropic's Claude Opus 5.6 and Claude Sonnet 5.6 in Microsoft Copilot(Microsoft Tech Community)",
+"url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-anthropics-claude-opus-5-6-and-claude-sonnet-5-6-in-microsoft-co/4584239"
+}
+],
+"url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-anthropics-claude-opus-5-6-and-claude-sonnet-5-6-in-microsoft-co/4584239",
+"source": "Microsoft Tech Community",
+"handle": "",
+"views": ""
+},
+{
+"id": "nuk3g7l",
+"kind": "x",
+"buzz": true,
+"cat": "model",
+"date": "2026-12-22",
+"added": "2026-12-24T22:17:08.000Z",
+"title": "Grok Bot、iMessageのグループ会話に参加可能に",
+"summary": "xAIのGrok BotがiPhoneのメッセージアプリで使えるようになり、発表は約730万回表示された。グループ会話で店探しから投票まで進める実演が注目を集めた。",
+"ja": "Grok Botがメッセージアプリ(iMessage)で使えるようになった、という発表。直接メッセージを送れるほか、グループ会話に加えて店探しを頼むと、候補を投票にかけ、決まった予定を全員に送るといった使い方ができる。",
+"detail": "## ひとことで\nxAIのエージェント「Grok Bot」が、Appleのメッセージアプリの中で使えるようになった。\n## ポイント\n- Grok Botに直接メッセージを送るか、グループ会話に招いて使う\n- 実演では、8人の誕生日会の店探しを頼むと3つの候補を投票にかけ、決まった店の情報を全員に送った\n- 犬連れの旅行の相談から、2泊の行程づくりや宿の予約、持ち物の注意まで進める例も示された\n- 使うにはiPhone版Grok Botの最新版が必要で、通常のGrokアプリとは別のアプリ\n## 背景\nGrok Botは、ユーザーに代わって作業を進めるxAIのエージェント。AI各社は、普段使うメッセージアプリの中にエージェントを入れる競争を進めている。\n## なぜ重要か\n- 1人で使うチャットから、複数人の会話に加わって段取りを進める使い方へ広がっている\n## 今後の注目点\n- 会話の内容がどう扱われるかなど、プライバシー面の説明",
+"dsrc": [
+{
+"title": "Grok Bot(@bot)のポスト",
+"url": "https://x.com/bot/status/2135437161763844393"
+},
+{
+"title": "Grok Bot can now join iMessage group chats(9to5Mac)",
+"url": "https://9to5mac.com/2026/12/22/grok-bot-imessage-group-chats"
+},
+{
+"title": "Best Tweets of the Week: AI Launch Posts on X(doomers.ai)",
+"url": "https://doomers.ai/guides/best-ai-launch-posts-this-week"
+}
+],
+"url": "https://x.com/bot/status/2135437161763844393",
+"source": "Grok Bot",
+"handle": "@bot",
+"views": "表示730万"
+},
+{
+"id": "n18u7jdc",
+"kind": "x",
+"buzz": true,
+"cat": "creative",
+"date": "2026-12-22",
+"added": "2026-12-24T22:17:06.000Z",
+"title": "HeyGen、AIエージェントに動画制作を任せる新機能",
+"summary": "チャットAIに頼むだけで、アバターや声を使った動画の制作から編集まで進む仕組みで、発表ポストは約320万回表示された。動画づくりをエージェントに任せる流れの象徴として話題になった。",
+"ja": "「HeyGen Computer」を公開したという発表。ChatGPTやClaudeなどのAIエージェントにつなぐと、会話で頼むだけでHeyGenの動画モデルや自分のアバター・声を使い、動画の制作や編集を進められるという内容。",
+"detail": "## ひとことで\n動画生成のHeyGenが、AIエージェントから動画制作を丸ごと頼める「HeyGen Computer」を出した。\n## ポイント\n- ChatGPT、Claude、Cursor、Muse、GeminiなどにHeyGenのMCPを接続して使う。APIキーは要らない\n- エージェントが計画を示し、必要な点だけ質問してから制作を進め、途中の下書きで方向を直せる\n- 文章や画像からの動画化、素材の切り出し、字幕や音楽、他言語への翻訳、縦長などの書き出しに対応\n- 動画の生成はクレジット制で、無料プランでは有料の動画生成を使えない\n## 背景\nAIエージェントに外部ツールをつなぐ仕組みが広がり、画像や動画の制作もチャットから頼む形が増えている。\n## なぜ重要か\n- 動画編集の専門ソフトを開かずに、会話だけで仕上げまで進める使い方が現実的になってきた\n## 今後の注目点\n- 企業での導入や、他の動画AI企業の追随",
+"dsrc": [
+{
+"title": "HeyGen(@HeyGen)のポスト",
+"url": "https://x.com/HeyGen/status/2135423369830961229"
+},
+{
+"title": "Give your agent a computer to make videos(HeyGen)",
+"url": "https://www.heygen.com/heygen-computer"
+},
+{
+"title": "Best Tweets of the Week: AI Launch Posts on X(doomers.ai)",
+"url": "https://doomers.ai/guides/best-ai-launch-posts-this-week"
+}
+],
+"url": "https://x.com/HeyGen/status/2135423369830961229",
+"source": "HeyGen",
+"handle": "@HeyGen",
+"views": "表示320万"
+},
+{
+"id": "n14iv5lu",
+"kind": "news",
+"buzz": false,
+"cat": "biz",
+"date": "2026-12-22",
+"added": "2026-12-24T22:17:04.000Z",
+"title": "Mujin、1.68億ドル調達 工場ロボの基盤ソフト強化",
+"summary": "東京に本社を置くロボット制御ソフトのMujinが、シリーズDの追加で1億6800万ドルを調達した。7000万ドルが株式、9800万ドルが日本の金融機関からの借り入れで、デンソーなどが新たに出資した。",
+"ja": "",
+"detail": "## ひとことで\n工場や倉庫のロボットを動かすソフトを作るMujinが、大型の追加資金を得た。\n## ポイント\n- 調達額は1億6800万ドルで、株式が7000万ドル、日本の金融機関からの借り入れが9800万ドル\n- MujinOSを使う顧客でもあるデンソーが新たに出資し、ヒューリックやみずほキャピタルなども加わった\n- 2025年12月の初回クローズ(2億3300万ドル)と合わせ、累計の調達額は約5億7900万ドル\n- 資金は、自動化が難しかった作業向けのロボット用途とMujinOSの開発に充てる\n## 背景\nMujinOSは、ロボットやコンベヤー、保管設備を施設の仮想の複製(デジタルツイン)でつなぎ、AIで全体を調整するソフト。共同創業者は6月、2030年までの上場を目指すと語っていた。\n## なぜ重要か\n- 現場のロボットをAIで動かす「フィジカルAI」で、日本発の企業が大きな資金を集めた\n## 今後の注目点\n- 施設全体の自動化を進めるパートナーとの展開と、上場への動き",
+"dsrc": [
+{
+"title": "Mujin raises $168M to expand the software that runs factory robots(The Next Web)",
+"url": "https://thenextweb.com/news/mujin-168m-series-d-extension-mujinos-physical-ai"
+}
+],
+"url": "https://thenextweb.com/news/mujin-168m-series-d-extension-mujinos-physical-ai",
+"source": "The Next Web",
+"handle": "",
+"views": ""
+},
+{
+"id": "nz2x81q",
+"kind": "news",
+"buzz": false,
+"cat": "research",
+"date": "2026-12-22",
+"added": "2026-12-24T22:17:03.000Z",
+"title": "18〜24歳の53%がAI製コンテンツを拒否 ベイン調査",
+"summary": "米コンサルのベインが米英で調べたところ、米国の18〜24歳でAIが作った作品に触れたくない人は53%と、前年の43%から増えた。本や音楽、ニュースで特に抵抗が強かった。",
+"ja": "",
+"detail": "## ひとことで\nAIで作られた本や音楽などを避けたい人が、若い世代を中心に増えているとの調査をベインが出した。\n## ポイント\n- 米国の18〜24歳で、AI製コンテンツには触れないという回答は43%から53%に増えた\n- 米国全体では27%から38%に、英国では27%から33%に増えた\n- 抵抗が強いのは本・電子書籍(52%)、音楽(46%)、ニュース(45%)で、短い動画やゲームは3割前後\n- 米国では半数が、中心的な創作にAIを使うクリエイターを低く評価すると答えた\n## 背景\n生成AIで作った動画や画像が大量に出回り、質の低い量産品への反発も広がっている。ベインは、確かな作り手としての評判が既存メディアの強みになるとみている。\n## なぜ重要か\n- 人が作ったことや、AIをどう使ったかの説明が、作品の評価を左右しうる\n## 今後の注目点\n- メディアや制作会社が、AIの使い方をどう開示していくか",
+"dsrc": [
+{
+"title": "Bain report: younger audiences increasingly reject AI-generated content(SSBCrack News)",
+"url": "https://news.ssbcrack.com/bain-report-younger-audiences-increasingly-reject-ai-generated-content-giving-human-led-storytelling-an-edge"
+}
+],
+"url": "https://news.ssbcrack.com/bain-report-younger-audiences-increasingly-reject-ai-generated-content-giving-human-led-storytelling-an-edge",
+"source": "SSBCrack News",
+"handle": "",
+"views": ""
+},
+{
+"id": "n270s90",
+"kind": "news",
+"buzz": false,
+"cat": "model",
+"date": "2026-12-22",
+"added": "2026-12-24T22:17:02.000Z",
+"title": "Mistral、Vibeに月74.99ドルの「Max」プラン",
+"summary": "仏Mistral AIが、AIアシスタント「Vibe」に月74.99ドルの上位プラン「Max」を加えた。Proの5倍の利用枠に、混雑時の優先利用やMistral 5 Flash・Nanoの利用が付く。",
+"ja": "",
+"detail": "## ひとことで\nMistral AIが、Vibeを多く使う人向けに月74.99ドルのMaxプランを始めた。\n## ポイント\n- VibeとAPIの利用枠はProの5倍。月75ドル分のAPIクレジットも付くと担当者が説明している\n- Proの機能をすべて含み、混雑時の優先アクセスとチャット・メールでのサポートが加わる\n- Mistral 5 FlashとMistral 5 Nanoを使える\n- Proは月14.99ドル、Teamは1人あたり月24.99ドルで、Proの利用枠は変わらない\n## 背景\nVibeはチャットに加え、コーディングエージェントや作業の予約実行などの機能を持つ。これまで個人向けの有料プランはProだけだった。\n## なぜ重要か\n- 欧州のAI企業も、利用量の多い個人に向けた高価格帯を広げ始めた\n## 今後の注目点\n- 利用者の反応と、ほかのプランの見直し",
+"dsrc": [
+{
+"title": "Mistral launches $74.99 Vibe Max plan with 5x Pro usage(TestingCatalog)",
+"url": "https://www.testingcatalog.com/mistral-launches-74-99-vibe-max-plan-with-5x-pro-usage"
+}
+],
+"url": "https://www.testingcatalog.com/mistral-launches-74-99-vibe-max-plan-with-5x-pro-usage",
+"source": "TestingCatalog",
 "handle": "",
 "views": ""
 },
@@ -1525,6 +1809,32 @@
 "url": "https://news.mynavi.jp/techplus/article/20261222-5584989",
 "source": "マイナビニュース TECH+",
 "handle": "",
+"views": ""
+},
+{
+"id": "ncifne9",
+"kind": "x",
+"buzz": false,
+"cat": "model",
+"date": "2026-12-21",
+"added": "2026-12-24T22:17:07.000Z",
+"title": "Claudeに3D設計の新機能 Krieger氏はオカリナを印刷",
+"summary": "AnthropicのMike Krieger氏が、Claudeで3Dの物を設計できる新機能「3D Builds」を紹介。娘に頼まれたフットボール形のオカリナを設計し、自宅で印刷したと投稿した。",
+"ja": "今日、3D Buildsという新しい種類のアーティファクトを公開した。娘にフットボール形のオカリナが欲しいと言われたのでClaudeで設計し、家で3Dプリントしたところ、ちゃんといい音が出た(自分の演奏の腕なりに)、という投稿。",
+"detail": "## ひとことで\nClaudeで、文章や写真から3Dプリントできる物を設計する新機能「3D Builds」がベータ公開された。\n## ポイント\n- 説明文、写真、スケッチ、CADファイルから3Dの物を設計し、チャットやコメントで手直しできる\n- 部品の配置や作り方、組み立て方も示す。CADの経験は要らない\n- 物理シミュレーションで動きを試せ、どこが曲がったり壊れたりしやすいかの目安も出せる\n- Pro・Max・Ultraプランでベータ提供。通常のチャットより利用枠を多く使う\n## 背景\nAnthropicは同じ日にClaude Opus 5.6とSonnet 5.6を公開し、空間を扱う力が上がったとしている。武器や著作権のあるキャラクターの設計は利用規定で認めていない。\n## なぜ重要か\n- 3Dプリンターを持つ個人が、専門ソフトなしで実用品を作れる道が広がる\n## 今後の注目点\n- 強度が必要な部品での信頼性(公式も実物での確認を勧めている)",
+"dsrc": [
+{
+"title": "Mike Krieger(@mikeyk)のポスト",
+"url": "https://x.com/mikeyk/status/2135098026037571710"
+},
+{
+"title": "Turn ideas into physical objects with Claude 3D Builds(Claude)",
+"url": "https://claude.com/blog/claude-3d-builds"
+}
+],
+"url": "https://x.com/mikeyk/status/2135098026037571710",
+"source": "Mike Krieger",
+"handle": "@mikeyk",
 "views": ""
 },
 {
