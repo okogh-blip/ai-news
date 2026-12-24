@@ -1722,6 +1722,43 @@
 "added": "2026-12-20T00:40:00.000Z"
 },
 {
+"id": "dory2-0-4b",
+"name": "Dory2.0 4B",
+"company": "NVIDIA",
+"country": "米国",
+"type": "llm",
+"tier": "小型(オープン)",
+"open": true,
+"released": "2026-12-22",
+"context": "25.6万トークン",
+"price": "",
+"desc": "NVIDIA(米国)の研究チームが出した、40億パラメーターの小型オープンウェイトモデル。24層の共通ブロックを1トークンごとに1〜4回まわす「ループ型」で、パラメーターを増やさずに計算の回数で賢さを調整できる。繰り返しの多い自分を先生にして少ない回数の自分を鍛える「深さの蒸留」を使っている。",
+"can": [
+"推論の深さ(ループ回数)を1〜4回から選ぶ",
+"数学やコーディングの問題を解く",
+"25.6万トークンの長い文脈を扱う",
+"手元の環境で動かす(BF16・NVFP4・GGUF)"
+],
+"notes": [
+"AIME25:94.6(4ループ、NVIDIA発表)",
+"SWE-bench Verified:65.5(4ループ、NVIDIA発表)",
+"13ベンチマーク平均:58.6(4ループ、NVIDIA発表)"
+],
+"keys": [
+"Dory2.0",
+"Nemotron Labs Dory"
+],
+"scores": {},
+"scoreAt": {},
+"src": [
+{
+"title": "NVIDIA Research:Dory2.0 4B",
+"url": "https://research.nvidia.com/labs/nemotron/dory2.0"
+}
+],
+"added": "2026-12-24T09:24:59.000Z"
+},
+{
 "id": "gpt-ada",
 "name": "GPT-Ada",
 "company": "OpenAI",

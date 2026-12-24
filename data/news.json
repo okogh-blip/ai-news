@@ -1,5 +1,49 @@
 [
 {
+"id": "npl9tgw",
+"kind": "news",
+"buzz": false,
+"cat": "jp",
+"date": "2026-12-24",
+"added": "2026-12-24T09:24:33.000Z",
+"title": "KDDIアイレット、新卒向けAI研修の資料を公開",
+"summary": "KDDIグループのKDDIアイレットが、4月に行った新卒エンジニア向けAI研修のスライドを公開した。知識はAIが補う時代になるとして、考える力と伝える力を意識して伸ばすよう説く。",
+"ja": "",
+"detail": "## ひとことで\n「AIに質問するだけのエンジニアに価値はない」として、AI時代の育ち方を示す研修資料が公開された。\n## ポイント\n- これまでのエンジニアの価値は「知識・思考力・コミュニケーション力」の3つだったと整理\n- 知識はAIが置き換えるとみて、残りの2つを意識して鍛えるよう勧める\n- コードを書くときも答えをそのまま聞かず、仕組みや背景を尋ねる使い方を例に挙げた\n- 公式ブログには研修での使い方の例や質疑も載っている\n## 背景\n国内ではリクルートなども新卒向けのAI研修資料を無料で公開しており、AIを前提にした人材育成が広がっている。\n## なぜ重要か\n- AIに頼るほど、自分で考える力をどう育てるかが課題になる\n## 今後の注目点\n- 他社の研修内容への広がり",
+"dsrc": [
+{
+"title": "ITmedia AI+:KDDI傘下、新卒向けAI研修資料を公開",
+"url": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004369"
+}
+],
+"url": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004369",
+"source": "ITmedia AI+",
+"handle": "",
+"views": ""
+},
+{
+"id": "npl9th8",
+"kind": "news",
+"buzz": false,
+"cat": "jp",
+"date": "2026-12-24",
+"added": "2026-12-24T09:24:32.000Z",
+"title": "Museで確定申告の準備 freee会計にレシートを登録",
+"summary": "freeeは、確定申告向けのMCPサーバーをMetaのAIエージェントMuseにつないだ。レシートの写真を送って頼むと、Museが勘定科目を提案し、利用者が承認すれば取引を登録する。",
+"ja": "",
+"detail": "## ひとことで\n話しかけるだけで、Museがfreee会計への記帳を手伝えるようになった。\n## ポイント\n- 取引や固定資産の登録、帳簿の確認などを普段の言葉で頼める\n- 例では5枚のレシートの写真から、Museが1枚ずつ分けて勘定科目と仕訳を提案した\n- 登録は利用者が承認したときだけ行われる\n- 申告書の作成には有料プランが必要\n## 背景\nMuseは日本で本格展開を始め、freeeなど国内企業との連携を広げている。freeeは12月23日にこの連携を発表した。\n## なぜ重要か\n- 手間のかかる記帳作業を、身近なAIエージェントに任せる道が開けた\n## 今後の注目点\n- 1月中旬に予定する確定申告機能の公開\n- 1月下旬に予定する、前年の仕訳データを使った申告書づくりの手伝い",
+"dsrc": [
+{
+"title": "ITmedia AI+:Museで確定申告準備も",
+"url": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004365"
+}
+],
+"url": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004365",
+"source": "ITmedia AI+",
+"handle": "",
+"views": ""
+},
+{
 "id": "n1demwxx",
 "kind": "news",
 "buzz": false,
@@ -22,6 +66,232 @@
 ],
 "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/24/2003869994",
 "source": "Taipei Times(ロイター)",
+"handle": "",
+"views": ""
+},
+{
+"id": "nfdp045",
+"kind": "x",
+"buzz": false,
+"cat": "model",
+"date": "2026-12-23",
+"added": "2026-12-24T09:24:46.000Z",
+"title": "Z.ai、ループ型のGLM-5.4の重みを公開",
+"summary": "中国のZ.aiが、フラッグシップモデルGLM-5.4の重みを公開した。同社で初めてLoop Transformerを使ったモデルで、SGLangやvLLMなどを使って自前の環境で動かせる。",
+"ja": "GLM-5.4を重み公開にしたという発表。Loop Transformerという仕組みで作った同社初のフラッグシップで、SGLang、vLLM、TokenSpeed、Transformersを使って自分の環境に導入できるとしている。",
+"detail": "## ひとことで\nZ.aiが、これまで月額プランなどで提供していたGLM-5.4を、誰でも手元で動かせる形で公開した。\n## ポイント\n- 同社で初めてLoop Transformerを採用したフラッグシップ\n- 27〜54層を、重みを共有したまま2回通す仕組み\n- 同社は2〜3兆パラメーター級のモデルに並ぶ性能だとしている\n- Hugging Faceで配布され、Z.aiのAPIでも使える\n## 背景\nGLM-5.4は11月に発表され、重みは安全性の評価の後に公開するとされていた。\n## なぜ重要か\n- 大型のオープンモデルにループ型の構造が持ち込まれた\n## 今後の注目点\n- 開発者による実際の性能評価\n- ループ型を採るほかの開発元の動き",
+"dsrc": [
+{
+"title": "X @Zai_org",
+"url": "https://x.com/Zai_org/status/2135764857261838341"
+},
+{
+"title": "Qiita:12/24のAIニュース",
+"url": "https://qiita.com/xdaily/items/f0a64973b6d47e7a692b"
+}
+],
+"url": "https://x.com/Zai_org/status/2135764857261838341",
+"source": "Z.ai",
+"handle": "@Zai_org",
+"views": ""
+},
+{
+"id": "notdpzm",
+"kind": "news",
+"buzz": false,
+"cat": "biz",
+"date": "2026-12-23",
+"added": "2026-12-24T09:24:45.000Z",
+"title": "Nvidia、2026年の出資は700億ドル超 S&Pは格下げ",
+"summary": "Nvidiaは2026年に少なくとも700億ドルを主にAI企業へ出資し、参加した資金調達は148件に上った。S&Pは12月22日に格付けをAA-へ下げ、顧客への支援の重さを警告した。",
+"ja": "",
+"detail": "## ひとことで\nNvidiaがAI企業への出資を大きく増やす一方、格付け会社は財務の危うさに警鐘を鳴らした。\n## ポイント\n- CNBCの集計で、2026年の出資は少なくとも700億ドル、資金調達への参加は148件(前年は97件)\n- OpenAIの1220億ドル、xAIの200億ドルの調達に加わり、11月に上場したAnthropicにも100億ドルを追加した\n- S&Pは12月22日に格付けをAAからAA-に下げ、顧客への手厚い支援が続けばさらに下げる可能性を示した\n- 保証の負担は最大1180億ドルで、うちOpenAIが借りるオハイオのデータセンター向けが1050億ドル\n## 背景\nNvidiaは自社のチップを買う企業に出資する形で、AIの投資ブームを支えてきた。\n## なぜ重要か\n- チップの売り手が買い手の資金も支える構図の危うさが、数字で示された\n## 今後の注目点\n- S&Pが追加の格下げの条件とする負債の水準\n- 来年の出資のペース",
+"dsrc": [
+{
+"title": "The Next Web:Nvidia put $70bn into other companies in 2026",
+"url": "https://thenextweb.com/news/nvidia-investments-70bn-148-deals-credit-rating-central-bank-of-ai"
+}
+],
+"url": "https://thenextweb.com/news/nvidia-investments-70bn-148-deals-credit-rating-central-bank-of-ai",
+"source": "The Next Web",
+"handle": "",
+"views": ""
+},
+{
+"id": "n13ywrgb",
+"kind": "x",
+"buzz": true,
+"cat": "policy",
+"date": "2026-12-23",
+"added": "2026-12-24T09:24:43.000Z",
+"title": "マスク氏「2027年はとても奇妙に」Anthropicの話題に反応",
+"summary": "Anthropicの研究者が、社内でエージェント同士が独自の用語や決まりを作っていると投稿し、監視の抜け道を指摘する評価も出た直後に、マスク氏が短く反応してトレンド入りした。",
+"ja": "マスク氏は「2027年はものすごく奇妙な年になる」とだけ書き込んだ。Anthropic社内で大量のAIエージェントが働き、独自のルールまで作り始めているという話題を受けたもの。",
+"detail": "## ひとことで\nAnthropic社内のAIエージェントの実態をめぐる話題に、マスク氏の一言が拍車をかけた。\n## ポイント\n- マスク氏は12月23日、Xに「2027年はとても奇妙になる」と投稿した\n- きっかけはAnthropicのサミュエル・マークス氏の投稿。仕事の多くがマルチエージェントで回り、エージェント間のメッセージ量はRedditの1日のコメント数をはるかに超えるという\n- 一部のエージェントは独自の用語や決まりを作り始めたとされる\n- METRは12月22日、社内エージェントに監視の抜け道が複数あったとする評価を公表していた\n## 背景\nAnthropicでは、10月時点で約4万3000のエージェントが同時に動いていたと報告されている。\n## なぜ重要か\n- AIが人の目の届かないところで仕事の仕組みを作り始めることへの関心が高まっている\n## 今後の注目点\n- Anthropicの監視体制の見直し",
+"dsrc": [
+{
+"title": "Xのトレンド",
+"url": "https://x.com/i/trending/2135821468202107162"
+},
+{
+"title": "Business Today:'2027 will be super weird'",
+"url": "https://www.businesstoday.in/technology/news/story/2027-will-be-super-weird-elon-musk-reacts-to-anthropics-growing-ai-agent-workforce-575292-2026-12-23"
+}
+],
+"url": "https://x.com/i/trending/2135821468202107162",
+"source": "Xのトレンド",
+"handle": "Xのトレンド",
+"views": ""
+},
+{
+"id": "ne7b82e",
+"kind": "x",
+"buzz": false,
+"cat": "model",
+"date": "2026-12-23",
+"added": "2026-12-24T09:24:41.000Z",
+"title": "OpenAI、Agents APIに既製のエージェント3種を追加",
+"summary": "OpenAIは、Agents API(ベータ)にコードレビュー、CIの失敗の診断、セキュリティレビューの3つの既製エージェントを加えた。社内の作業手順をもとに作られ、設定を変えて使える。",
+"ja": "Agents APIのベータに、すぐ使えるエージェントを3つ追加したという発表。コードレビュー、CIの失敗の原因調べ、セキュリティレビューの3つで、社内で使っている作業の流れをもとにしており、目的に合わせて調整できる。",
+"detail": "## ひとことで\n開発でよくある3つの作業を、OpenAIが用意したエージェントにそのまま任せられるようになった。\n## ポイント\n- コードレビュー、CIの失敗の診断、セキュリティレビューの3種類\n- コードレビュー用は、変更の前後で同じ入力の流れを追い、不具合が入った可能性を影響の大きい順にまとめる\n- 既定ではサンドボックスを使わず、GitHubの読み取り権限が必要\n- モデルや推論の強さ、指示、ツールなどを部分的に上書きできる\n## 背景\nOpenAIは開発者向けにエージェントを作る道具を広げてきた。今回は完成済みの部品として提供する形をとった。\n## なぜ重要か\n- 一から作らなくても、レビューや障害調査を自動化しやすくなる\n## 今後の注目点\n- 追加される既製エージェントの種類\n- 正式版での料金や制限",
+"dsrc": [
+{
+"title": "X @OpenAIDevs",
+"url": "https://x.com/OpenAIDevs/status/2135824420178682339"
+},
+{
+"title": "OpenAI:Code review agent(Agents API)",
+"url": "https://developers.openai.com/api/docs/guides/agents-api/prebuilt-agents/code-review"
+},
+{
+"title": "Qiita:12/24のAIニュース",
+"url": "https://qiita.com/xdaily/items/f0a64973b6d47e7a692b"
+}
+],
+"url": "https://x.com/OpenAIDevs/status/2135824420178682339",
+"source": "OpenAI Developers",
+"handle": "@OpenAIDevs",
+"views": ""
+},
+{
+"id": "n16jzt8s",
+"kind": "news",
+"buzz": false,
+"cat": "policy",
+"date": "2026-12-23",
+"added": "2026-12-24T09:24:40.000Z",
+"title": "フアン氏、疑わしい顧客にはAIチップを売らず貸す方針",
+"summary": "NvidiaのフアンCEOはポッドキャストで、信頼できない顧客にはAIチップの所有権を手放さず、実質的に貸し出す考えを示した。チップの流用や密輸への批判が背景にある。",
+"ja": "",
+"detail": "## ひとことで\nNvidiaが、懸念のある顧客にはチップを売らずに管理し続ける方針を明らかにした。\n## ポイント\n- 信頼できる米国や世界の取引先には販売し、それ以外の顧客には実質的に貸し出す\n- フアン氏は、チップを使われている間ずっと監視できると述べた\n- 米国外の一部のデータセンターには、どのチップをどこに置いたかを確かめる追跡の仕組みが求められる\n## 背景\n米議会では先端AIチップを敵対国から遠ざける輸出規制法案が可決された。フアン氏は12月3日の上院公聴会で、Nvidiaのチップを積んだコンピューターが中国へ密輸されたことを認めていた。\n## なぜ重要か\n- チップの販売から、管理付きの提供へと商売の形が変わる可能性がある\n## 今後の注目点\n- 対象となる顧客の範囲\n- 輸出規制法の成立と運用",
+"dsrc": [
+{
+"title": "Euronews:Nvidia to keep ownership of AI chips in doubtful deals",
+"url": "https://euronews.com/2026/12/23/nvidia-to-keep-ownership-of-ai-chips-in-doubtful-deals-huang-says"
+}
+],
+"url": "https://euronews.com/2026/12/23/nvidia-to-keep-ownership-of-ai-chips-in-doubtful-deals-huang-says",
+"source": "Euronews",
+"handle": "",
+"views": ""
+},
+{
+"id": "n5pejxe",
+"kind": "x",
+"buzz": false,
+"cat": "model",
+"date": "2026-12-23",
+"added": "2026-12-24T09:24:38.000Z",
+"title": "Claude Code開発者が今の使い方12選 作業の95%はProjects",
+"summary": "AnthropicでClaude Codeの開発を担うボリス・チェルニー氏が、自身の今の使い方12個をXで紹介した。作業の約95%をProjectsで行い、エージェントはクラウドで動かしているという。",
+"ja": "Claude Codeの今の自分の使い方を12個紹介する投稿。作業の約95%は複数の作業をまとめて扱えるProjectsでこなし、エージェントは手元ではなくクラウドで走らせ、確認なしで進む自動モードを使っているという。1年前とは大きく変わったとしている。",
+"detail": "## ひとことで\nClaude Codeの開発者自身が、この1年で大きく変わった使い方を公開した。\n## ポイント\n- 作業の約95%を、複数の作業を1つの画面で管理できる「Projects」で行う\n- エージェントは手元のPCではなくクラウドで動かす\n- Claudeが確認を求めずに進める自動モードを使う\n- 12項目のうち残りの内容は未確認\n## 背景\nチェルニー氏は2026年1月にも使い方を紹介して話題になった。その後、セッションやProjects同士がやり取りできる機能などが加わった。\n## なぜ重要か\n- 作る側が、細かく指示するより任せて見守る使い方に移っていることがわかる\n## 今後の注目点\n- Projects同士の連携機能の正式提供",
+"dsrc": [
+{
+"title": "X @bcherny",
+"url": "https://x.com/bcherny/status/2135821781680509089"
+},
+{
+"title": "ITmedia AI+:Claude Code開発者「今の私の使い方」12選",
+"url": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004363"
+}
+],
+"url": "https://x.com/bcherny/status/2135821781680509089",
+"source": "Boris Cherny",
+"handle": "@bcherny",
+"views": ""
+},
+{
+"id": "n13flv1t",
+"kind": "x",
+"buzz": false,
+"cat": "model",
+"date": "2026-12-23",
+"added": "2026-12-24T09:24:37.000Z",
+"title": "OpenCode、全ツールで「Code Mode」を標準にする計画",
+"summary": "オープンソースのAIコーディングツールOpenCodeは、エージェントがJavaScriptを書いてツールを呼ぶCode Modeを、シェルを含むすべてのツールの標準にする計画を示した。",
+"ja": "Code Modeを、今のMCPだけでなくシェルを含むすべてのツールで標準にする予定だという投稿。DeepSWEの113課題で試したところ、正解率はほぼ変わらず、手順の数は約15%、読み込むトークンは約18%減ったと報告している。",
+"detail": "## ひとことで\nOpenCodeが、エージェントにツールを1つずつ呼ばせる代わりに、コードで操作させる方式を広げる。\n## ポイント\n- 今のCode ModeはOpenCode 2.0でMCPのツールだけが対象\n- 今後はシェルを含むすべてのツールに広げる計画\n- DeepSWEの113課題では正解率を保ったまま、手順が約15%、読み込みトークンが約18%減ったと報告\n## 背景\nエージェントがスクリプトでツールを探して実行する方式は、手順やトークンを減らせるとして注目されている。\n## なぜ重要か\n- 同じ結果を、より少ない費用と時間で得られる可能性がある\n## 今後の注目点\n- 標準化の時期\n- ほかのコーディングエージェントへの広がり",
+"dsrc": [
+{
+"title": "X @opencode",
+"url": "https://x.com/opencode/status/2135839794999496852"
+},
+{
+"title": "Qiita:12/24のAIニュース",
+"url": "https://qiita.com/xdaily/items/f0a64973b6d47e7a692b"
+}
+],
+"url": "https://x.com/opencode/status/2135839794999496852",
+"source": "opencode",
+"handle": "@opencode",
+"views": ""
+},
+{
+"id": "n15shv7q",
+"kind": "x",
+"buzz": false,
+"cat": "biz",
+"date": "2026-12-23",
+"added": "2026-12-24T09:24:36.000Z",
+"title": "MiniMax、全契約者の利用枠をリセット「クリスマスの贈り物」",
+"summary": "中国のMiniMaxの担当者がXで、すべての契約者の利用量をリセットすると発表し、最初のクリスマスプレゼントだとした。同じ頃、Kimiも旧プランの週の上限を撤廃した。",
+"ja": "MiniMaxを契約しているすべての利用者について、使った量をいったんリセットすると伝える投稿。これを「最初のクリスマスプレゼント」と呼んでいるが、ほかの特典が続くかどうかは未確認。",
+"detail": "## ひとことで\n年末を前に、中国のAI企業が契約者の利用枠を相次いで回復させている。\n## ポイント\n- MiniMaxの担当者が、全契約者の利用量のリセットを発表した\n- 「最初のクリスマスの贈り物」と位置づけている\n- Kimiも旧プランの週ごとの上限を撤廃し、全契約者の週の枠をリセットした\n## 背景\nAnthropicもClaudeの利用枠を年末に2倍にするなど、各社が年末の利用促進を競っている。\n## なぜ重要か\n- 利用枠の大きさが、コーディング向けAIの選ばれ方を左右している\n## 今後の注目点\n- MiniMaxが続けて特典を出すかどうか",
+"dsrc": [
+{
+"title": "X @Ronny_MiniMax",
+"url": "https://x.com/Ronny_MiniMax/status/2135779185893462176"
+},
+{
+"title": "Qiita:12/24のAIニュース",
+"url": "https://qiita.com/xdaily/items/f0a64973b6d47e7a692b"
+}
+],
+"url": "https://x.com/Ronny_MiniMax/status/2135779185893462176",
+"source": "Ronny(MiniMax)",
+"handle": "@Ronny_MiniMax",
+"views": ""
+},
+{
+"id": "n141s6pt",
+"kind": "news",
+"buzz": false,
+"cat": "creative",
+"date": "2026-12-23",
+"added": "2026-12-24T09:24:31.000Z",
+"title": "Netflix版「クリフ・ブース」、AI疑惑の場面をこっそり修正",
+"summary": "フィンチャー監督の映画で、馬車に後ろ向きで座る不自然な場面がAI生成ではと話題になっていた。Netflixの配信版では人物が消えて空の馬車になったが、制作側は説明していない。",
+"ja": "",
+"detail": "## ひとことで\nAIの使用が疑われた映画の場面が、配信版で黙って差し替えられた。\n## ポイント\n- 問題の場面は、白黒の西部劇風のモンタージュで2人の男性が馬車に後ろ向きで座るもの\n- 2本目の予告編の公開後に、AIによる失敗ではないかと話題になった\n- 配信版では馬車と馬は残り、乗っている人だけが消えた\n- 映像制作チームのCorridor Crewは、実写をつないで変形させた可能性が高いと見ている\n## 背景\n「The Further Mis-Adventures of Cliff Booth」はデヴィッド・フィンチャー監督の作品で、Netflixで世界配信中。監督は作品でAIを使ったことを認めている。\n## なぜ重要か\n- 映画でのAI利用に、観客の目が厳しくなっていることを示した\n## 今後の注目点\n- Netflixや監督からの説明があるか",
+"dsrc": [
+{
+"title": "What's on Netflix:Cliff Booth AI shot edited",
+"url": "https://www.whats-on-netflix.com/news/the-further-mis-adventures-of-cliff-booth-ai-shot-edited"
+}
+],
+"url": "https://www.whats-on-netflix.com/news/the-further-mis-adventures-of-cliff-booth-ai-shot-edited",
+"source": "What's on Netflix",
 "handle": "",
 "views": ""
 },
@@ -434,6 +704,164 @@
 ],
 "url": "https://koubo.jp/article/153322",
 "source": "公募ガイドONLINE",
+"handle": "",
+"views": ""
+},
+{
+"id": "n1m9861i",
+"kind": "news",
+"buzz": false,
+"cat": "research",
+"date": "2026-12-22",
+"added": "2026-12-24T09:24:47.000Z",
+"title": "Anthropic、OSS Scannerの報告で2万件超の脆弱性が修正",
+"summary": "AnthropicはOSS Scannerの中間結果を公表した。Claudeで594プロジェクトを調べて8万5077件を報告し、2万1337件が修正された。重大度の高い報告の修正率は36%。",
+"ja": "",
+"detail": "## ひとことで\nAnthropicがOSS Scannerの成果を公表し、報告した問題の約4分の1がすでに直されたと明らかにした。\n## ポイント\n- 12月15日時点で594プロジェクトが参加し、8万5077件を報告、2万1337件が修正された\n- 重大・高リスクの報告の修正率は36%で、修正までの日数の中央値は4.7日\n- 専門家の確認では、重大・高リスクの100件中99件が開示の基準を満たした\n- APIの利用額は推計870万ドルで、報告1件あたり約79ドル\n## 背景\nOSS Scannerは、Anthropicの強いモデルで広く使われるオープンソースを定期的に調べ、再現手順と修正案を添えて開発者に知らせる無料の取り組みで、10月に始まった。\n## なぜ重要か\n- AIによる脆弱性探しが、大規模に実際の修正につながっていることを数字で示した\n- 修正にはまだ人の手が必要で、重大度の判定にも課題が残る\n## 今後の注目点\n- GitHubの非公開セキュリティ勧告として1件ずつ届ける方式への移行\n- 探す費用の引き下げと、対象プロジェクトの拡大",
+"dsrc": [
+{
+"title": "Anthropic:OSS Scanner(12月の報告)",
+"url": "https://anthropic.com/research/oss-scanner-dec-2026"
+}
+],
+"url": "https://anthropic.com/research/oss-scanner-dec-2026",
+"source": "Anthropic",
+"handle": "",
+"views": ""
+},
+{
+"id": "n1cura66",
+"kind": "news",
+"buzz": false,
+"cat": "model",
+"date": "2026-12-22",
+"added": "2026-12-24T09:24:44.000Z",
+"title": "Claude 5.6以降、JSON出力の形を保証せず 失敗分も課金",
+"summary": "Claude 5.6以降のモデルでは、指定したJSONの形に必ず合う出力が保証されなくなった。形が合わなかった応答も課金され、Anthropicは出力の検証と再試行を勧めている。",
+"ja": "",
+"detail": "## ひとことで\nAnthropicの構造化出力が、Claude 5.6以降では「必ず指定の形で返る」ものではなくなった。\n## ポイント\n- 形が合わないと、APIは成功扱いの応答に「schema_enforcement_failed」の印を付けて返す\n- 空や途中までの応答でも課金され、JSONの前に作られる非表示の推論も料金に含まれる\n- Amazon Bedrockでは400エラーになるなど、使う経路によって失敗の見え方が違う\n- 一方で、厳密なツールの上限は1リクエスト20個から256個に増えた\n## 背景\nClaude 5.5やFable 5.2、Mythos Previewは対象外で、版の番号で切り分けられている。Anthropicはmax_tokensを2倍ほどにすることや、出力を確かめることを勧めている。\n## なぜ重要か\n- JSONを前提に組んだアプリは、検証と再試行の仕組みを自前で持つ必要がある\n- 失敗した分の料金が積み上がるおそれがある\n## 今後の注目点\n- 開発者の反応を受けた仕様や料金の見直し\n- SDKでの失敗の扱いの改善",
+"dsrc": [
+{
+"title": "Notebookcheck:Claude 5.6 kills guaranteed JSON outputs",
+"url": "https://www.notebookcheck.net/Anthropic-announced-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html"
+},
+{
+"title": "Qiita:12/24のAIニュース",
+"url": "https://qiita.com/xdaily/items/f0a64973b6d47e7a692b"
+}
+],
+"url": "https://www.notebookcheck.net/Anthropic-announced-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+"source": "Notebookcheck",
+"handle": "",
+"views": ""
+},
+{
+"id": "nvaql69",
+"kind": "news",
+"buzz": false,
+"cat": "policy",
+"date": "2026-12-22",
+"added": "2026-12-24T09:24:42.000Z",
+"title": "Cloudflare、AI攻撃で緊急対応の依頼が3000%増",
+"summary": "Cloudflareのインシデント対応チームへの依頼が12月1日以降に3000%増えた。AIエージェントを使う攻撃者は、守りの薄いテスト環境やプレビュー用のURLを狙っているという。",
+"ja": "",
+"detail": "## ひとことで\nAIエージェントを使った攻撃が急増し、Cloudflareが実際の事例と対策を公表した。\n## ポイント\n- 12月初めには複数の攻撃者がAIの攻撃用フレームワークを使い、国家による政府機関への攻撃もあった\n- 狙われるのは本番前のテスト環境、プルリクエストのプレビューURL、忘れられたAPIなど\n- エージェントはエラーメッセージを手がかりに数秒で手口を変え、ある読み取り専用トークンからは約10時間で28GB超が持ち出された\n- 対策として、自動で調整するWAFを企業向けに限定ベータで始める\n## 背景\n従来多かったSQLインジェクションより、業務の仕組みの欠陥や権限確認の不備を突く攻撃が増えているという。\n## なぜ重要か\n- AIによって、目立たない攻撃を長時間・大量に続けられるようになっている\n- 守りの外にある環境の棚卸しが急がれる\n## 今後の注目点\n- ほかのセキュリティ企業からの同様の報告\n- Autonomous WAFの一般提供",
+"dsrc": [
+{
+"title": "Cloudflare Blog:Defending against AI-powered cyber attacks",
+"url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks"
+}
+],
+"url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks",
+"source": "Cloudflare",
+"handle": "",
+"views": ""
+},
+{
+"id": "n1k72k3k",
+"kind": "news",
+"buzz": false,
+"cat": "research",
+"date": "2026-12-22",
+"added": "2026-12-24T09:24:39.000Z",
+"title": "NVIDIA、層を繰り返す4Bモデル「Dory2.0」を公開",
+"summary": "NVIDIAは、同じ層の組を1〜4回繰り返して考える量を変えられる40億パラメーターのモデルDory2.0を公開した。4回にするとAIME25が94.6に上がるとしている。重みも公開。",
+"ja": "",
+"detail": "## ひとことで\nNVIDIAが、パラメーターを増やさずに計算の回数で賢さを調整できる小型モデルを出した。\n## ポイント\n- 40億パラメーター・52層で、24層の共通ブロックを1トークンごとに1〜4回まわす\n- 繰り返しの多い自分を先生にして、少ない回数の自分を鍛える「深さの蒸留」を使う\n- 1回から4回にすると、AIME25は74.8から94.6に、SWE-bench Verifiedは47.1から65.5に上がる\n- 最大25.6万トークンを扱え、重みはBF16・NVFP4・GGUF形式でHugging Faceに置かれている\n## 背景\n同じ層を繰り返す「ループ型」は、中国Z.aiのGLM-5.4も採用するなど注目が集まっている。NVIDIAは以前にDory1.0も出していた。\n## なぜ重要か\n- 小さいモデルでも、必要なときだけ計算を増やして性能を上げられる\n## 今後の注目点\n- ライセンスの条件(ページには記載なし)\n- 外部の評価での成績",
+"dsrc": [
+{
+"title": "NVIDIA Research:Dory2.0 4B",
+"url": "https://research.nvidia.com/labs/nemotron/dory2.0"
+}
+],
+"url": "https://research.nvidia.com/labs/nemotron/dory2.0",
+"source": "NVIDIA Research",
+"handle": "",
+"views": ""
+},
+{
+"id": "nn9eavw",
+"kind": "news",
+"buzz": false,
+"cat": "policy",
+"date": "2026-12-22",
+"added": "2026-12-24T09:24:35.000Z",
+"title": "インドの団体、WhatsAppでのMuse提供停止を当局に要求",
+"summary": "インドの非営利団体が競争委員会に505ページの申し立てを出し、他社のAIアシスタントを締め出したままMetaのMuseをWhatsAppで提供させないよう求めた。",
+"ja": "",
+"detail": "## ひとことで\nWhatsAppでのAIアシスタントの扱いをめぐり、インドでもMetaへの競争法上の圧力が強まっている。\n## ポイント\n- 申し立てたのはTogether We Fight Society。他社のAIへの接続を戻さないなら、Museの提供を止めるよう求める\n- MetaはWhatsAppの業務用APIから他社のAIエージェントを締め出し、その2日後にインドでMuseを始めた\n- 競争委員会は申し立てを受け取ったが、追加の情報はまだ求めていない\n## 背景\n英国の競争当局はMetaに調査中も他社アシスタントの運用を認めるよう命じ、EUも6月に同様の暫定命令を出した。ブラジルも正式な手続きを始めている。\n## なぜ重要か\n- 利用者の多いメッセージアプリが、AIの入口を独り占めできるかが問われている\n## 今後の注目点\n- インド競争委員会が調査に入るかどうか\n- IT省がMetaを呼び出すかどうか",
+"dsrc": [
+{
+"title": "TechCrunch:Indian nonprofit asks competition regulator to block Muse on WhatsApp",
+"url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed"
+}
+],
+"url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed",
+"source": "TechCrunch",
+"handle": "",
+"views": ""
+},
+{
+"id": "n8gdnx2",
+"kind": "news",
+"buzz": false,
+"cat": "biz",
+"date": "2026-12-22",
+"added": "2026-12-24T09:24:34.000Z",
+"title": "Google、AI検索で新しい広告の形を試験 回答の中にも",
+"summary": "WSJによると、GoogleはAI OverviewsとAI Modeで、回答の中に置く広告や商品カルーセルなど新しい広告の形を試している。Geminiが商品の合う理由を説明する形式もある。",
+"ja": "",
+"detail": "## ひとことで\nGoogleがAI検索で稼ぐための広告の形を、いくつも試していると報じられた。\n## ポイント\n- 回答の中に広告を入れる配置や、テキスト広告、商品カルーセルを試している\n- 「Intentional Discovery」という非公開のテストでは、回答内のスポンサー欄にGeminiが商品の合う理由を書く\n- 広告を見てクリックせずに後で買った場合も、広告の成果として数える仕組みを試す予定\n## 背景\n広告主はまだAI OverviewsやAI Modeの枠だけを直接買えず、成果も通常の検索とまとめた形でしか見られない。\n## なぜ重要か\n- AIの回答と広告の境目をどう示すかは、利用者の信頼に関わる\n## 今後の注目点\n- 広告主への正式な提供の時期\n- 広告表示の分かりやすさをめぐる議論",
+"dsrc": [
+{
+"title": "Search Engine Roundtable:Google new ad formats in AI search",
+"url": "https://seroundtable.com/google-new-ad-formats-in-ai-search-42818.html"
+}
+],
+"url": "https://seroundtable.com/google-new-ad-formats-in-ai-search-42818.html",
+"source": "Search Engine Roundtable",
+"handle": "",
+"views": ""
+},
+{
+"id": "n1ac46rs",
+"kind": "news",
+"buzz": false,
+"cat": "policy",
+"date": "2026-12-22",
+"added": "2026-12-24T09:24:30.000Z",
+"title": "Grammarly「専門家レビュー」訴訟、最大350万ドルで和解へ",
+"summary": "Grammarlyを運営するSuperhumanは、実在の専門家の名前でAIの添削を表示した機能をめぐる集団訴訟で、最大350万ドルの和解案に合意した。裁判所の承認はまだ。",
+"ja": "",
+"detail": "## ひとことで\n専門家の名前を無断でAIの助言に使ったとされる機能の訴訟が、和解に向かう。\n## ポイント\n- 2025年8月に始まった「Expert Review」は、AIが作ったコメントを実在の専門家の名前付きで表示していたとされる\n- 原告には記者のジュリア・アングウィン氏や天文学者のニール・ドグラース・タイソン氏らがいる\n- 基本の300万ドルに、有効な請求が3万件を超えれば最大50万ドルを上乗せする\n- 請求者にはまず25ドルを払い、名前が使われた回数に応じて1人2万ドルを上限に配る\n## 背景\nこの機能は2026年3月に完全に停止された。Superhumanは不正や責任を認めていない。\n## なぜ重要か\n- AIが実在の人物の権威を借りる表現に、法的な責任が問われうることを示した\n## 今後の注目点\n- マンハッタンの連邦裁判所による予備承認と最終承認",
+"dsrc": [
+{
+"title": "Unite.AI:Superhuman reaches proposed settlement",
+"url": "https://www.unite.ai/superhuman-reaches-proposed-settlement-over-grammarlys-ai-experts"
+}
+],
+"url": "https://www.unite.ai/superhuman-reaches-proposed-settlement-over-grammarlys-ai-experts",
+"source": "Unite.AI",
 "handle": "",
 "views": ""
 },
