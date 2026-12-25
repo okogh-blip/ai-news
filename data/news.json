@@ -1,5 +1,27 @@
 [
 {
+"id": "n1vy2got",
+"kind": "news",
+"buzz": false,
+"cat": "policy",
+"date": "2026-12-25",
+"added": "2026-12-25T09:30:20.000Z",
+"title": "韓国関税庁、AI悪用疑いの侵入で約86万人の情報流出か",
+"summary": "韓国関税庁は、AIを使ったとみられる不正アクセスで、旅行者など約86万人の氏名や生年月日、旅券番号の一部、税関申告の内容が漏れた可能性があると発表した。",
+"ja": "",
+"detail": "## ひとことで\n韓国の関税庁が、AIを使った疑いのあるハッキングで、旅行者など約86万人分の情報が流出した恐れがあると明らかにした。\n## ポイント\n- 対象は氏名、生年月日、旅券番号の先頭3文字、税関申告の内容、同行する家族の人数、乗務員かどうか\n- 火曜日に異常なアクセスを見つけ、すぐに遮断などの緊急措置をとった\n- AIが使われたと判断した理由は説明されていない\n- 情報機関とサイバーセキュリティ機関に合同の点検を求め、影響を受けた人に知らせる方針\n## 背景\n韓国では銀行や金融会社、公共機関などを狙ったサイバー攻撃が続いており、AIを使った攻撃への警戒が強まっている。\n## なぜ重要か\n- 政府機関での大規模な個人情報の流出で、AIを使った攻撃の広がりを示す例になりうる\n## 今後の注目点\n- 侵入の手口と、本当にAIが使われたのかの調査結果\n- 容疑者の特定(現時点では未確認)",
+"dsrc": [
+{
+"title": "Free Malaysia Today:South Korea says suspected AI hack exposes data of 860,000 travellers",
+"url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/25/south-korea-says-suspected-ai-hack-exposes-data-of-860-000-travellers"
+}
+],
+"url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/25/south-korea-says-suspected-ai-hack-exposes-data-of-860-000-travellers",
+"source": "Free Malaysia Today(AFP)",
+"handle": "",
+"views": ""
+},
+{
 "id": "n8kdb68",
 "kind": "news",
 "buzz": false,
@@ -66,6 +88,280 @@
 ],
 "url": "https://aisokuho.com/2026/12/25/%e5%8f%a4%e3%81%84%e3%82%b7%e3%82%b9%e3%83%86%e3%83%a0%e3%82%92ai%e3%81%a7%e8%aa%ad%e3%81%bf%e8%a7%a3%e3%81%8d%e3%80%81%e4%bb%95%e6%a7%98%e6%9b%b8%e3%82%92%e5%be%a9%e5%85%83%e3%80%82%e6%97%a5%e9%89%84",
 "source": "AI速報ドットコム",
+"handle": "",
+"views": ""
+},
+{
+"id": "nlz8feo",
+"kind": "x",
+"buzz": true,
+"cat": "model",
+"date": "2026-12-24",
+"added": "2026-12-25T09:30:21.000Z",
+"title": "マスク氏、Grok 4.8は1.8兆のループ型に クリスマス後に試験版",
+"summary": "来週公開としていたGrok 4.8の中身を、より大きなループ型モデルに切り替えると表明。公開予定と設計の変更が重なり、国内外のメディアが一斉に取り上げた。",
+"ja": "マスク氏によると、Grok 4.8には1.8兆パラメーターのループ型モデルを使う。ループなしの1.7兆モデルより大幅に成績が良かったためで、今は強化学習で評価の値が伸びている段階。クリスマスの少し後にベータ版を出す予定で、3.6兆のループ型モデルの学習も始めたという。",
+"detail": "## ひとことで\nSpaceXAIのマスク氏が、Grok 4.8を1.8兆パラメーターのループ型モデルにすると投稿し、ベータ版をクリスマス後に出す考えを示した。\n## ポイント\n- 当初の1.7兆パラメーターのループなしモデルより、ループ型の方が大幅に良い結果だったと説明\n- 1.8兆モデルは強化学習の段階で、評価の値が上がっているという\n- ベータ版はクリスマスの少し後に公開する予定\n- 3.6兆パラメーターのループ型モデルの学習も始まったとされる\n## 背景\nマスク氏は12月18日ごろ、Grok 4.8(1.7兆)を翌週に出し、ループ型の1.8兆は次のGrok 4.9で使うと話していた。今回の投稿で、ループ型を4.8に前倒しする形に変わった。\n## なぜ重要か\n- 同じ層を何度も通す「ループ型」を、兆単位の大規模モデルで使う例として注目される\n- 公開予定の変更が続いており、実際の提供時期と性能が焦点になる\n## 今後の注目点\n- ベータ版の公開日と、ベンチマークや料金の発表(いずれも未発表)\n- 3.6兆モデルの使い道。利用者向けではなく教師役などに使うとの報道もある",
+"dsrc": [
+{
+"title": "Elon Musk(@elonmusk)のポスト",
+"url": "https://x.com/elonmusk/status/2136222634945790377"
+},
+{
+"title": "GIGAZINE:Grok 4.8 employs a loop-type model with 1.8 trillion parameters",
+"url": "https://gigazine.net/gsc_news/en/20261225-grok-4-8-looped-model"
+},
+{
+"title": "HuggingNews:xAI to Release Beta of 1.8T Parameter Grok 4.8 Shortly After Christmas",
+"url": "https://huggingnews.com/ai/xai-to-release-beta-of-18t-parameter-grok-48-shortly-after-christmas-f11daf0b"
+}
+],
+"url": "https://x.com/elonmusk/status/2136222634945790377",
+"source": "Elon Musk",
+"handle": "@elonmusk",
+"views": ""
+},
+{
+"id": "n5lnk9s",
+"kind": "news",
+"buzz": false,
+"cat": "policy",
+"date": "2026-12-24",
+"added": "2026-12-25T09:30:19.000Z",
+"title": "オランダの裁判所、Metaのカメラ付き眼鏡の販売停止を命令",
+"summary": "アムステルダム地裁は仮の判断として、Metaにカメラ付きスマートグラスのオランダでの販売停止と、国内の人を写した映像をAIの学習に使うことの禁止を命じた。Metaは控訴する方針。",
+"ja": "",
+"detail": "## ひとことで\nオランダの消費者団体などの訴えを受け、アムステルダム地裁がMetaのスマートグラスの販売を国内で直ちに止めるよう命じた。\n## ポイント\n- 迅速な手続きによる暫定的な判断で、本案の判決ではない\n- オランダに住む人の映像の処理を禁じ、AIの学習に使うことも認めない\n- 2027年1月18日以降、従わなければ1日10万ユーロ、上限1000万ユーロの制裁金\n- すでに買った眼鏡を持つことや使うことは対象外。製造パートナーのLuxotticaも対象外\n## 背景\n訴えたのは消費者団体Consumentenbondと、デジタル権利団体のOfflimits、The Firewall。裁判所は、録画中を示すランプでは周りの人に十分伝わらない恐れや、GDPR上の根拠が示されていない点を挙げた。\n## なぜ重要か\n- AI機能を持つ身につける機器と、周りの人のプライバシーをめぐる司法判断として先例になりうる\n## 今後の注目点\n- Metaの控訴の行方と、ほかの欧州の国への広がり",
+"dsrc": [
+{
+"title": "PetaPixel:Dutch Court Orders Meta to Halt Smart Glasses Sales Over Privacy Fears",
+"url": "https://petapixel.com/2026/12/24/dutch-court-orders-meta-to-halt-smart-glasses-sales-over-privacy-fears"
+}
+],
+"url": "https://petapixel.com/2026/12/24/dutch-court-orders-meta-to-halt-smart-glasses-sales-over-privacy-fears",
+"source": "PetaPixel",
+"handle": "",
+"views": ""
+},
+{
+"id": "noj5607",
+"kind": "news",
+"buzz": false,
+"cat": "model",
+"date": "2026-12-24",
+"added": "2026-12-25T09:30:18.000Z",
+"title": "テンセント、220Bの「Hy4.1 flash」の重みを公開",
+"summary": "テンセントは、総パラメーター220B、1回に動くのは約12Bの低コスト向けモデル「Hy4.1 flash」の重みを公開した。100万トークンの文脈と画像の入力に対応し、PC操作の成績を伸ばした。",
+"ja": "",
+"detail": "## ひとことで\nテンセントのHyチームが、低コスト向けモデルの改良版「Hy4.1 flash」を、重みを公開する形で出した。\n## ポイント\n- 総パラメーターは220Bで、トークンごとに動くのは約12B\n- 文脈は100万トークン。文章と画像を入力して文章を出力する\n- PC操作の評価OSWorld 2.1で74.9%と、前のHy4 flashより6.8ポイント高い(テンセント発表)\n- スライドや文書、表計算の編集、フロントエンドづくりを強化したとしている\n## 背景\n11月に公開したHy4 flashの後継。ライセンスはテンセント独自のもので、一般的なオープンソースのライセンスとは違うため、商用で使うには条件の確認が必要とされる。\n## なぜ重要か\n- 中国勢のオープンウェイトの公開が12月に相次いでおり、その流れの一つ\n- 動く部分が小さく、比較的少ない計算資源で動かしやすい\n## 今後の注目点\n- 第三者による性能評価(Artificial AnalysisやArenaにはまだ載っていない)\n- 料金はHy4 flashと同じとされ、OpenRouterなどでの利用の広がり",
+"dsrc": [
+{
+"title": "HOL:Tencent Hy4.1 Flash specs, 220B MoE weights, and serving costs",
+"url": "https://hol.org/blog/tencent-hy4-1-flash"
+},
+{
+"title": "Hugging Face:tencent/Hy4.1-flash",
+"url": "https://huggingface.co/tencent/Hy4.1-flash"
+}
+],
+"url": "https://hol.org/blog/tencent-hy4-1-flash",
+"source": "HOL",
+"handle": "",
+"views": ""
+},
+{
+"id": "n1k6g2so",
+"kind": "news",
+"buzz": false,
+"cat": "model",
+"date": "2026-12-24",
+"added": "2026-12-25T09:30:17.000Z",
+"title": "Claude、サイトのログインを保存し代わりにサインイン 米国で",
+"summary": "Anthropicは、Claudeが作業中に使うWebサイトのユーザー名とパスワードを保存し、ユーザーに代わってログインできる機能のベータ版を、米国のPro・Max・Ultra向けに順次提供し始めた。",
+"ja": "",
+"detail": "## ひとことで\nClaudeがブラウザでの作業中にログインが必要になったとき、保存したログイン情報を使って自分でサインインできるようになる。\n## ポイント\n- 対象は米国のPro、Max、Ultraプラン。Web版、Mac版(macOS 15以降)、iOS版などで使える\n- 初期設定は「毎回確認する」で、ログインのたびにパスキーで承認する\n- 情報はAES-256-GCMで暗号化し、「毎回確認する」ではAnthropicが持たない鍵を使う\n- パスワードは最後の保存から90日で消え、表示や書き出しはできない\n## 背景\nClaudeはクラウドのブラウザなどを使ってWeb上の作業を代わりに進める機能を広げている。ログインの壁は、こうした作業を任せるうえでの課題だった。\n## なぜ重要か\n- 予約や手続きなど、ログインが必要な作業をAIに任せやすくなる\n- 一方で、認証情報をAIに預けることの安全性が問われる\n## 今後の注目点\n- 米国以外への提供と、Windows版やAndroid版への対応",
+"dsrc": [
+{
+"title": "Impress Watch:Claude、Webサイトのログイン情報を保存可能に 米国で",
+"url": "https://www.watch.impress.co.jp/docs/news/2167629.html"
+},
+{
+"title": "Claudeヘルプセンター:ログインを保存して Claude にサインインしてもらう",
+"url": "https://support.claude.com/ja/articles/19073289-ログインを保存して-claude-にサインインしてもらう"
+}
+],
+"url": "https://www.watch.impress.co.jp/docs/news/2167629.html",
+"source": "Impress Watch",
+"handle": "",
+"views": ""
+},
+{
+"id": "n10xtor6",
+"kind": "news",
+"buzz": false,
+"cat": "biz",
+"date": "2026-12-24",
+"added": "2026-12-25T09:30:16.000Z",
+"title": "バイトダンスのAI研究トップ、呉永輝氏が退社へ",
+"summary": "バイトダンスのAI部門「Seed」を率いた呉永輝氏が退社する見通しと報じられた。梁汝波CEOが部門を直接率いる体制に変わってから約2週間後で、本人は個人的な理由と説明したという。",
+"ja": "",
+"detail": "## ひとことで\nGoogleでGeminiの開発に関わり、バイトダンスに移った呉永輝氏が、同社を離れる見込みになった。\n## ポイント\n- The Informationが匿名の関係者の話として報じた\n- 梁汝波CEOがSeedを直接率いる組織変更から約2週間後\n- 呉氏は社員に、個人的な理由で辞めると伝えたとされる\n- バイトダンスは発表しておらず、次の行き先は未確認\n## 背景\n呉氏は2025年初めにGoogle DeepMindから移り、Seedの研究を率いてきた。Seedは動画生成では世界の先頭に立つ一方、コーディングや推論では米国の最先端モデルに追いつけていないとされる。\n## なぜ重要か\n- 中国大手のAI開発で、トップ人材の動きと体制の立て直しが続いている\n## 今後の注目点\n- 呉氏の移籍先と、新しい体制でのSeedの成果",
+"dsrc": [
+{
+"title": "PYMNTS:ByteDance AI Chief Set to Leave 2 Weeks After CEO Takes Over Division",
+"url": "https://www.pymnts.com/news/artificial-intelligence/2026/bytedance-ai-chief-leave-2-weeks-after-ceo-takes-over-division"
+}
+],
+"url": "https://www.pymnts.com/news/artificial-intelligence/2026/bytedance-ai-chief-leave-2-weeks-after-ceo-takes-over-division",
+"source": "PYMNTS",
+"handle": "",
+"views": ""
+},
+{
+"id": "n133sbr2",
+"kind": "x",
+"buzz": true,
+"cat": "model",
+"date": "2026-12-24",
+"added": "2026-12-25T09:30:15.000Z",
+"title": "Googleの「AI活用ワザ70選」が日本でも話題に",
+"summary": "Googleが2026年に紹介したAIの使い方を70個まとめて公開。公式Xの投稿は400万回以上表示され、日本でも実用的なプロンプト集として共有が広がった。",
+"ja": "",
+"detail": "## ひとことで\nGoogleが今年紹介したAIの使い方とプロンプトを70個まとめたブログ記事が、日本のXでもトレンドに入った。\n## ポイント\n- Gemini、検索のAIモード、Googleフォト、マップ、Meetなど幅広い製品が対象\n- 仕事、学習、買い物、旅行、写真、家族と安全などの分野に分けて整理\n- 例としてMeetの63言語の音声翻訳や、Sheetsで最大3000セルをまとめて埋める機能を紹介\n- 元になった公式アカウントの投稿は、12月24日時点で400万回以上表示された\n## 背景\n記事はGoogleの公式ブログで12月21日に公開された。日本のメディアも紹介したが、日本で使えるかどうかは機能ごとに違い、英語での紹介が多い。\n## なぜ重要か\n- 年末に1年分の使い方をまとめて振り返れる資料として広く共有された\n## 今後の注目点\n- 日本でまだ使えない機能の提供時期",
+"dsrc": [
+{
+"title": "Xのトレンド",
+"url": "https://x.com/i/trending/2136005422196871630"
+},
+{
+"title": "スマートウォッチライフ:Googleの「2026年の便利な使い方70選」がXで話題",
+"url": "https://www.smartwatchlife.jp/110443"
+},
+{
+"title": "Google:70 of our most helpful AI tips and prompts of 2026",
+"url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026"
+}
+],
+"url": "https://x.com/i/trending/2136005422196871630",
+"source": "Xのトレンド",
+"handle": "Xのトレンド",
+"views": "表示400万超(元投稿)"
+},
+{
+"id": "n1capag4",
+"kind": "x",
+"buzz": false,
+"cat": "model",
+"date": "2026-12-24",
+"added": "2026-12-25T09:30:14.000Z",
+"title": "Antigravity、クリスマスイブにGeminiの利用枠をリセット",
+"summary": "Google Antigravityを率いるVarun Mohan氏が、クリスマスの贈り物としてGeminiの利用枠をリセットすると投稿。週ごとの回復時刻は変えず、利用者に不利にならない形にした。",
+"ja": "サンタが贈り物を持ってきたとして、AntigravityでGeminiの利用枠をリセットすると告知。リセットの仕組みを変え、毎週の回復時刻はそのまま残すので、数日後に回復する予定だった人もその日に回復する。リセットは得になる方向だけにしたいと述べ、休暇のあいさつで結んだ。",
+"detail": "## ひとことで\nGoogleのAIコーディング環境「Antigravity」で、Geminiの利用枠が休暇の特典として一度リセットされた。\n## ポイント\n- 投稿したのはAntigravityチームを率いるVarun Mohan氏\n- 週ごとの回復時刻は変わらず、もともと近く回復する予定の人もそのまま回復する\n- 入力欄の左上にサンタ帽のアイコンが出て、押すと特典の案内が表示されるという\n## 背景\nAntigravityはこれまでも1周年などの節目に利用枠のリセットを行ってきた。年末には各社が利用枠を広げる特典を出している。\n## なぜ重要か\n- 利用枠の上限が開発者の使い勝手を大きく左右しており、各社が特典で利用者をつなぎとめている\n## 今後の注目点\n- 年明け以降の利用枠の仕組みの見直し",
+"dsrc": [
+{
+"title": "Varun Mohan(@_mohansolo)のポスト",
+"url": "https://x.com/_mohansolo/status/2136233307503525904"
+},
+{
+"title": "9to5Google:Google Antigravity resets Gemini quota as holiday surprise",
+"url": "https://9to5google.com/2026/12/24/google-antigravity-holiday-quota-reset"
+}
+],
+"url": "https://x.com/_mohansolo/status/2136233307503525904",
+"source": "Varun Mohan",
+"handle": "@_mohansolo",
+"views": ""
+},
+{
+"id": "nwlq8pa",
+"kind": "news",
+"buzz": false,
+"cat": "biz",
+"date": "2026-12-24",
+"added": "2026-12-25T09:30:13.000Z",
+"title": "SKハイニックス、AI・半導体ファンドに約100億ドル出資へ",
+"summary": "韓国SKハイニックスは、外部に設けるAI・半導体分野のファンドに約100億ドルを現金で出資すると、規制当局への届け出で明らかにした。払い込みは分割で行う。",
+"ja": "",
+"detail": "## ひとことで\nAI向けメモリで業績を伸ばすSKハイニックスが、外部のファンドを通じてAI・半導体分野に間接的に投資する。\n## ポイント\n- 出資額は約100億ドル(韓国の報道では13.4兆ウォン)\n- 外部にファンドを設け、そこを通じて投資する形\n- 払い込みは現金で分割、投資期間は1年で、状況により変わる可能性がある\n- 運用者や投資先は明らかにされていない(未確認)\n## 背景\nAIデータセンター向けの需要でメモリ各社の収益が大きく伸びており、その資金をAI関連の成長分野に振り向ける動きが出ている。\n## なぜ重要か\n- メモリ大手が、AI産業にお金を出す側としても存在感を強める\n## 今後の注目点\n- ファンドの投資先と運用の詳細",
+"dsrc": [
+{
+"title": "The Korea Times:SK hynix to invest $10 bil. in AI semiconductor fund",
+"url": "https://www.koreatimes.co.kr/business/20261224/sk-hynix-to-invest-10-bil-in-ai-semiconductor-fund"
+}
+],
+"url": "https://www.koreatimes.co.kr/business/20261224/sk-hynix-to-invest-10-bil-in-ai-semiconductor-fund",
+"source": "The Korea Times",
+"handle": "",
+"views": ""
+},
+{
+"id": "nizwz5",
+"kind": "x",
+"buzz": true,
+"cat": "jp",
+"date": "2026-12-24",
+"added": "2026-12-25T09:30:10.000Z",
+"title": "電話や予約を代わりにするAI「Hello」、日本など9地域で",
+"summary": "店への電話や予約、買い物の手続きまで代わりに進めるパーソナルAI「Hello」が、日本を含む9地域で提供開始。電話を任せられる点が注目され、Xのトレンドに入った。",
+"ja": "",
+"detail": "## ひとことで\n株式会社HelloAIが、チャットで頼むと調べ物や電話、予約までこなすAIアシスタント「Hello」の提供を始めた。\n## ポイント\n- 店への電話は内容が文字で表示され、途中で指示を出したり自分が代わったりできる\n- 日本では専用の050番号で、出られない電話を代わりに受けることもできる\n- 予約や買い物はカートまで進め、最後の確定は本人が金額を確かめて押す\n- 提供地域は日本、韓国、台湾、香港、シンガポール、米国、カナダ、オーストラリア、ニュージーランド\n## 背景\nAIエージェントが電話や予約を代わりに行うサービスは国内外で増えている。HelloはGmail、Googleカレンダー、Notion、Slackとも連携する。\n## なぜ重要か\n- 人手のかかる電話の手続きを任せられるかどうかが、使い勝手の分かれ目になる\n## 今後の注目点\n- 料金や使っているAIモデル(いずれも未確認)と、提供地域の拡大",
+"dsrc": [
+{
+"title": "Xのトレンド",
+"url": "https://x.com/i/trending/2135985680836964703"
+},
+{
+"title": "MoguLive:HelloAI、パーソナルアシスタント「Hello」を日米など9地域で提供開始",
+"url": "https://www.moguravr.com/helloai-personal-assistant-hello-launch"
+}
+],
+"url": "https://x.com/i/trending/2135985680836964703",
+"source": "Xのトレンド",
+"handle": "Xのトレンド",
+"views": ""
+},
+{
+"id": "n12wfuyl",
+"kind": "x",
+"buzz": false,
+"cat": "model",
+"date": "2026-12-24",
+"added": "2026-12-25T09:30:09.000Z",
+"title": "「12月はオープンウェイトの当たり月」公開ラッシュを一覧に",
+"summary": "Victor M氏が、12月はオープンウェイトのモデル公開がとても多い月だと投稿。30MBほどの音声認識モデルから754BのLLMまで、分野ごとに主な公開を一覧にまとめた。",
+"ja": "2026年12月はオープンソースのAIにとって、とてつもなく公開が多い月だと紹介。30MBほどの音声認識から754BのLLMまで、あらゆる分野で重みが出ており、月末まで1週間残っている。LLMや埋め込みの分野ではMistral 5 Nano Previewなどを挙げている。",
+"detail": "## ひとことで\nオープンウェイトのAIモデルが12月に相次いで公開されたことを、分野別の一覧で振り返る投稿。\n## ポイント\n- 小さな音声認識モデルから754BのLLMまで、規模も分野も幅広いと指摘\n- LLM・VLM・埋め込みの項目ではMistral 5 Nano Previewなどを挙げている\n- 月末まで1週間を残した時点でのまとめ\n## 背景\n12月はMistral、NVIDIA、Z.ai、テンセントなどが、重みを公開したモデルを相次いで出した。\n## なぜ重要か\n- 公開モデルの選択肢が急に増え、手元で動かせるAIの幅が広がっている\n## 今後の注目点\n- 年末から年始にかけての追加の公開",
+"dsrc": [
+{
+"title": "Victor M(@victormustar)のポスト",
+"url": "https://x.com/victormustar/status/2136065977976562090"
+}
+],
+"url": "https://x.com/victormustar/status/2136065977976562090",
+"source": "Victor M",
+"handle": "@victormustar",
+"views": ""
+},
+{
+"id": "n11shzmb",
+"kind": "news",
+"buzz": false,
+"cat": "creative",
+"date": "2026-12-24",
+"added": "2026-12-25T09:30:08.000Z",
+"title": "細田守監督、AIの企画が面白くない理由を語る",
+"summary": "アニメ映画監督の細田守氏がITmediaの取材で、AIが出す企画案はアイデアの質ではなく自分の動機と結びつかない点で物足りないと話した。面倒な作業を任せる使い方には前向きだ。",
+"ja": "",
+"detail": "## ひとことで\n細田守監督が、AIを企画づくりに使うことの難しさと、作業の手助けとしての可能性について語った。\n## ポイント\n- AIは企画案を大量に出せるが、自分で思いついたものでないため動機につながらないと指摘\n- 調べ物も、答えが正確になっても自分を動かすことにはならないという考え\n- 文章の校正や絵の仕上げ、3DCGソフトの操作などは任せ、考える時間に回せるなら良いとした\n- 大勢で一緒に作る面白さはAIの時代も変わらないとの見方\n## 背景\n記事は、スタートアップ支援のPlug and Play Japanのイベントに登壇した後の個別取材をもとにしている。アカデミー賞の短編部門でAI製のアニメを認めない方向の議論にも触れた。\n## なぜ重要か\n- 日本のアニメ制作の第一線から、AIとの付き合い方の具体的な線引きが示された\n## 今後の注目点\n- AIで作った作品への観客の抵抗感が今後どう変わるか",
+"dsrc": [
+{
+"title": "ITmedia ビジネスオンライン:細田守監督が語る「なぜ、AIの企画は面白くないのか」",
+"url": "https://www.itmedia.co.jp/business/articles/2612/24/news013.html"
+}
+],
+"url": "https://www.itmedia.co.jp/business/articles/2612/24/news013.html",
+"source": "ITmedia ビジネスオンライン",
 "handle": "",
 "views": ""
 },
@@ -320,6 +616,54 @@
 ],
 "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/24/2003869994",
 "source": "Taipei Times(ロイター)",
+"handle": "",
+"views": ""
+},
+{
+"id": "n1usncdf",
+"kind": "news",
+"buzz": false,
+"cat": "jp",
+"date": "2026-12-23",
+"added": "2026-12-25T09:30:12.000Z",
+"title": "経産省、国産AI基盤モデル開発に8577億円 27年度予算",
+"summary": "2027年度予算案で、ロボットなどを動かすフィジカルAI向けの国産基盤モデルの開発に8577億円を充てることが、財務相と経産相の折衝で決まった。製造や介護などでの活用を見込む。",
+"ja": "",
+"detail": "## ひとことで\n政府が進めるフィジカルAIの基盤モデル開発に、来年度の予算で大きな額が付くことになった。\n## ポイント\n- 金額は8577億円で、片山財務相と赤澤経産相の折衝で認められた\n- 政府主導の開発計画「FRONTia」の一部で、モデル開発はNoetraが担う\n- 製造、介護、医療、災害対応、原子力施設の廃炉作業などでの活用を想定\n- 予算案は国会の承認が必要で、開発の成果を約束するものではない\n## 背景\nNoetraとNEDOは12月18日に国産LLM「Noetra-110B」と「Noetra-226B-A20B」を公開したばかり。政府は12月25日、総額151兆6587億円の2027年度予算案を閣議決定した。\n## なぜ重要か\n- 産業のデータを国内で守りながら、人手不足に対応する狙いがある\n## 今後の注目点\n- 国会での審議と、画像・動画・音声へ広げる計画の進み具合",
+"dsrc": [
+{
+"title": "Unite.AI:FRONTia、2027年度予算で8577億円を確保",
+"url": "https://www.unite.ai/ja/frontia-secures-857-7-billion-in-japans-fiscal-2027-development-budget"
+},
+{
+"title": "NHK:2027年度予算案を閣議決定 総額151兆6587億円 過去最大",
+"url": "https://news.web.nhk/newsweb/na/nd-20261225de97287"
+}
+],
+"url": "https://www.unite.ai/ja/frontia-secures-857-7-billion-in-japans-fiscal-2027-development-budget",
+"source": "Unite.AI",
+"handle": "",
+"views": ""
+},
+{
+"id": "n1xy7uc1",
+"kind": "news",
+"buzz": false,
+"cat": "biz",
+"date": "2026-12-23",
+"added": "2026-12-25T09:30:11.000Z",
+"title": "サムスンとSK、AI向けメモリの供給契約を最長7年に",
+"summary": "サムスン電子とSKハイニックスが、データセンターやAI企業向けのメモリ長期供給契約の期間を5年から7年に延ばしていると韓国紙が報じた。前払い金を求める契約も増えている。",
+"ja": "",
+"detail": "## ひとことで\nAI需要でメモリ不足が長引くとみる買い手が、より長い期間の供給を確保しようとしている。\n## ポイント\n- 韓国のソウル経済新聞の報道として伝えられた\n- 契約期間は5年から最長7年に。マイクロンも最長7年に移っているとされる\n- 新しい契約では契約額の25%を超える前払いを求めることが多く、途中でやめると違約金がかかる\n- サムスンは2030年までに生産能力の最大7割、SKハイニックスは2027〜28年の生産の5割超が長期契約で埋まる見込みと報じられた\n## 背景\n大手のデータセンター事業者やAI企業は、不足が2033年ごろまで続く可能性もあるとみて、供給の確保を急いでいる。\n## なぜ重要か\n- 長期契約に入れない小さな買い手は、残った生産枠を奪い合うことになる\n## 今後の注目点\n- スマホやPCなど一般向け製品の価格への影響",
+"dsrc": [
+{
+"title": "Crypto Briefing:Samsung and SK Hynix reportedly stretch memory chip supply deals to seven years",
+"url": "https://cryptobriefing.com/samsung-sk-hynix-seven-year-memory-deals"
+}
+],
+"url": "https://cryptobriefing.com/samsung-sk-hynix-seven-year-memory-deals",
+"source": "Crypto Briefing",
 "handle": "",
 "views": ""
 },

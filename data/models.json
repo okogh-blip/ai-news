@@ -1798,6 +1798,46 @@
 "added": "2026-12-21T22:30:00.000Z"
 },
 {
+"id": "hy4-1-flash",
+"name": "Hy4.1 flash",
+"company": "Tencent",
+"country": "中国",
+"type": "llm",
+"tier": "軽量・高速(オープン)",
+"open": true,
+"released": "2026-12-24",
+"context": "100万トークン",
+"price": "$0.07 / $0.281",
+"desc": "中国テンセントのHyチームが公開した、低コスト・高速向けのモデル。総パラメーター220Bのうち1トークンごとに動くのは約12Bで、100万トークンの文脈と画像の入力に対応する。重みはテンセント独自のライセンスで公開され、PC操作や事務作業を前のHy4 flashより強化した。",
+"can": [
+"文章と画像を読んで答える",
+"100万トークンの長い文脈を扱う",
+"PC操作などのエージェント作業",
+"スライドや文書、表計算の編集"
+],
+"notes": [
+"OSWorld 2.1:74.9%(テンセント発表)",
+"MMLU-Pro(ベースモデル):71.1(テンセント発表)"
+],
+"keys": [
+"Hy4.1 flash",
+"Hy4.1"
+],
+"scores": {},
+"scoreAt": {},
+"src": [
+{
+"title": "Hugging Face:tencent/Hy4.1-flash",
+"url": "https://huggingface.co/tencent/Hy4.1-flash"
+},
+{
+"title": "HOL:Tencent Hy4.1 Flash specs, 220B MoE weights, and serving costs",
+"url": "https://hol.org/blog/tencent-hy4-1-flash"
+}
+],
+"added": "2026-12-25T09:28:31.000Z"
+},
+{
 "id": "intellect-4",
 "name": "INTELLECT-4",
 "company": "Prime Intellect",
