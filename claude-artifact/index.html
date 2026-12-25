@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>AIニュース</title>
-<meta name="claude:search" content="国内外のAIニュース記事とX(旧Twitter)の注目ポスト・X記事、海外でバズったポストの日本語訳を一か所にまとめて読めるニュースリーダー。記事はアプリ内の詳細画面でClaudeの解説を読み、その話題について質問できる。AIモデルのベンチマーク一覧ページもあり、総合指標・人の好み(Arena)・費用で並べ替え、会社や国、できることの説明を読める。ニュース・X・海外バズの切り替え、モデル・製品、画像・動画・音楽、企業・市場、規制・安全、研究・活用、国内のカテゴリで絞り込み、キーワード検索、既読管理、あとで読む保存ができる。空色のヘッダーに件数が並び、日付ごとに記事カードが続く。ボタン一つでClaudeがWeb検索して最新の記事とポストを追加する、RSSリーダーやニュースアグリゲーターのようなアプリ。">
+<meta name="claude:search" content="国内外のAIニュース記事とX(旧Twitter)の注目ポスト・X記事、国内外でバズったポスト(英語などは日本語訳つき)を一か所にまとめて読めるニュースリーダー。記事はアプリ内の詳細画面でClaudeの解説を読み、その話題について質問できる。AIモデルのベンチマーク一覧ページもあり、総合指標・人の好み(Arena)・費用で並べ替え、会社や国、できることの説明を読める。ニュース・X・バズの切り替え、モデル・製品、画像・動画・音楽、企業・市場、規制・安全、研究・活用、国内のカテゴリで絞り込み、キーワード検索、既読管理、あとで読む保存ができる。空色のヘッダーに件数が並び、日付ごとに記事カードが続く。ボタン一つでClaudeがWeb検索して最新の記事とポストを追加する、RSSリーダーやニュースアグリゲーターのようなアプリ。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700&family=Inter:wght@400;600&family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
@@ -122,7 +122,7 @@ h1{margin:0;font-size:clamp(34px,7vw,52px);line-height:1.05;font-weight:700}
 <button type="button" data-kind="all" aria-pressed="true">両方</button>
 <button type="button" data-kind="news" aria-pressed="false">ニュース</button>
 <button type="button" data-kind="x" aria-pressed="false">X</button>
-<button type="button" data-kind="buzz" aria-pressed="false">海外バズ</button>
+<button type="button" data-kind="buzz" aria-pressed="false">バズ</button>
 </div>
 <input id="q" type="search" placeholder="キーワードで検索(例: Gemini、動画)" aria-label="キーワード検索">
 </div>
@@ -264,7 +264,7 @@ body.lock{overflow:hidden}
 <footer><div class="wrap">
 <p>記事をタップするとアプリ内で詳細が開きます。見出し・要約・解説はClaudeが元記事や複数の情報源をもとに日本語で書いたもので、元記事の全文ではありません。解説は記事を取得するときに一緒に作って保存するので、開けばすぐ読めます。解説がまだない記事は、アプリを開いている間に裏で順番に作ります(解説の作成と質問にはあなたの利用枠を使います)。</p>
 <p>記事は毎日7時ごろと18時ごろに自動で追加されます(アプリを開いていなくても更新され、開いている間に届いた記事はそのまま一覧に現れます)。すぐに最新を見たいときは「最新を取得」を押してください。</p>
-<p>「最新を取得」はClaudeがWeb検索して、ニュース記事とXの投稿・X記事を追加します(あなたの利用枠を使います)。Xは検索で見つかる公開ポストに限られ、タイムラインのすべてではありません。「海外バズ」の日本語訳は、英語などの投稿の要点を日本語にしたもので、全文の直訳ではありません。取得するのは、いま選んでいる種類(両方・ニュース・X・海外バズ)の分だけです。既読はこの端末だけ、保存はアカウントに記録されます。</p>
+<p>「最新を取得」はClaudeがWeb検索して、ニュース記事とXの投稿・X記事を追加します(あなたの利用枠を使います)。Xは検索で見つかる公開ポストに限られ、タイムラインのすべてではありません。「バズ」のうち英語などの投稿の日本語訳は、投稿の要点を日本語にしたもので、全文の直訳ではありません。取得するのは、いま選んでいる種類(両方・ニュース・X・バズ)の分だけです。既読はこの端末だけ、保存はアカウントに記録されます。</p>
 </div></footer>
 
 <script>
@@ -607,13 +607,13 @@ ${knownX}
 出力はJSON配列だけにしてください(前後の説明文やコードフェンスは不要)。各要素の形式:
 {"title":"投稿内容を表す日本語の見出し(40字以内。自分の言葉で)","summary":"投稿の要点を日本語で(60〜100字。原文を写さず言い換える)","ja":"英語など日本語以外の投稿のときだけ、投稿の内容を日本語に訳した要点(80〜140字。全文の直訳ではなく自然な日本語で言い換える)。日本語の投稿なら空文字","url":"https://x.com/ユーザー名/status/数字 または https://x.com/ユーザー名/article/数字","author":"アカウントの表示名","handle":"@ユーザー名","date":"投稿日 YYYY-MM-DD","cat":"model|creative|biz|policy|research|jp のどれか","kind":"x"}
 URLが上の形で確かめられない投稿は入れないでください。cat の意味: model=新モデル・製品・機能, creative=画像・動画・音楽などクリエイティブ, biz=企業・資金・市場, policy=規制・訴訟・安全, research=研究・活用事例, jp=日本国内の話題`;
-  const promptB=`今日は${today()}(日本時間)です。Web検索で、海外(主に英語圏)のX(旧Twitter、x.com)で直近3日以内に大きくバズったAI関連のポストを8件前後探してください。検索語に site:x.com を付け、表示回数・いいね・リポストが多い投稿や、Xのトレンドになった話題を優先してください。
+  const promptB=`今日は${today()}(日本時間)です。Web検索で、日本国内と海外(主に英語圏)のX(旧Twitter、x.com)で直近3日以内に大きくバズったAI関連のポストを8件前後探してください。日本語の投稿と海外の投稿をおおむね半々にしてください。検索語に site:x.com を付け、表示回数・いいね・リポストが多い投稿や、Xのトレンドになった話題を優先してください。
 新モデルのデモ、驚きの活用例、AI企業の発表や騒動、安全性をめぐる議論、画像・動画生成の作例などを幅広く含めてください。
 次の投稿は登録済みなので除外してください:
 ${knownX}
 
 出力はJSON配列だけにしてください(前後の説明文やコードフェンスは不要)。各要素の形式:
-{"title":"日本語の見出し(40字以内。自分の言葉で)","ja":"投稿の内容を日本語に訳した要点(80〜140字。全文の直訳ではなく、言っていることが伝わる自然な日本語で言い換える)","summary":"なぜ話題になっているか・背景を日本語で(50〜90字)","views":"分かる範囲の反響(例: 表示330万、いいね2.1万)。不明なら空文字","url":"https://x.com/ユーザー名/status/数字 または https://x.com/i/trending/数字","author":"アカウントの表示名","handle":"@ユーザー名","date":"投稿日 YYYY-MM-DD","cat":"model|creative|biz|policy|research|jp のどれか","kind":"x","buzz":true}
+{"title":"日本語の見出し(40字以内。自分の言葉で)","ja":"英語など日本語以外の投稿のときだけ、投稿の内容を日本語に訳した要点(80〜140字。全文の直訳ではなく、言っていることが伝わる自然な日本語で言い換える)。日本語の投稿なら空文字","summary":"なぜ話題になっているか・背景を日本語で(50〜90字)","views":"分かる範囲の反響(例: 表示330万、いいね2.1万)。不明なら空文字","url":"https://x.com/ユーザー名/status/数字 または https://x.com/i/trending/数字","author":"アカウントの表示名","handle":"@ユーザー名","date":"投稿日 YYYY-MM-DD","cat":"model|creative|biz|policy|research|jp のどれか","kind":"x","buzz":true}
 URLが上の形で確かめられない投稿は入れないでください。`;
   const prompt=`今日は${today()}(日本時間)です。Web検索で、直近3日以内に公開されたAI関連の重要ニュースを12件前後集めてください。
 日本語か英語の媒体から、日本と海外の両方を選んでください。1つの話題を扱う個別の記事を選び、複数の話題を並べた日刊まとめ・ダイジェストのページは避けてください。新モデル・製品、画像/動画/音楽の生成AI、企業・市場の動き、規制・安全、研究・活用事例、日本国内の話題をバランスよく含めてください。
@@ -645,7 +645,7 @@ cat の意味: model=新モデル・製品・機能, creative=画像・動画・
     return n;
   };
   const why=e=>e?.code==="rate_limited"?"利用上限に達しました":e?.code==="not_granted"?"Claudeへの依頼が許可されていません":"取得に失敗しました";
-  const jobs={news:[["ニュース",prompt,false,false]],x:[["X",promptX,true,false],["海外バズ",promptB,true,true]],buzz:[["海外バズ",promptB,true,true]]};
+  const jobs={news:[["ニュース",prompt,false,false]],x:[["X",promptX,true,false],["バズ",promptB,true,true]],buzz:[["バズ",promptB,true,true]]};
   jobs.all=[...jobs.news,...jobs.x];
   let msg=[];
   for(const[name,p,isX,isB]of jobs[state.kind]||jobs.all){
