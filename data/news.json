@@ -1,5 +1,245 @@
 [
 {
+"id": "ncgu2rp",
+"kind": "news",
+"buzz": false,
+"cat": "biz",
+"date": "2026-12-26",
+"added": "2026-12-26T22:35:25.000Z",
+"title": "Amazon、MetaやOpenAIのAIエージェントに店を開く協議",
+"summary": "英FTによると、Amazonは自社サイトで締め出しているMetaとOpenAIのAIエージェントを受け入れる協議を進めている。データの扱いや手数料をめぐり、話し合いは難航しているという。",
+"ja": "",
+"detail": "## ひとことで\nAmazonが、他社のAI買い物エージェントの締め出しを見直す協議をMetaやOpenAIと進めていると英FTが報じた。\n## ポイント\n- 両社のエージェントは今はAmazonのサイトを使えず、合意はまだ発表されていない\n- 4日前には外部のエージェント「Instinct」に初めて店を開いた(支払いはAmazonのアプリやサイトで行う)\n- FTによると、Amazonはデータの共有や将来の手数料を警戒し、データに見合う料金を求めている\n- Metaはコメントを控え、OpenAIは返答しなかった。Amazonは、店側がエージェントを断れるべきだとしている\n## 背景\nAIが代わりに買い物をするエージェントが広がるなか、Amazonは自社のAlexa for Shoppingを推し、外部のエージェントを締め出してきた。BrightEdgeの調べでは、ChatGPTの米国の買い物の回答に占めるAmazonへのリンクは、1年前の61.7%から2.6%に減った(締め出しの影響の大きさは不明)。\n## なぜ重要か\n- 世界最大級のネット通販がAIエージェントに門戸を開くかどうかは、AIで買い物する流れ全体を左右する\n## 今後の注目点\n- MetaやOpenAIとの合意の有無と条件\n- Perplexityとの訴訟の行方",
+"dsrc": [
+{
+"title": "The Next Web:Amazon in talks to open its store to Meta and OpenAI agents, FT reports",
+"url": "https://thenextweb.com/news/amazon-ai-agents-talks-meta-openai-shopping-ft"
+}
+],
+"url": "https://thenextweb.com/news/amazon-ai-agents-talks-meta-openai-shopping-ft",
+"source": "The Next Web",
+"handle": "",
+"views": ""
+},
+{
+"id": "nqployw",
+"kind": "news",
+"buzz": false,
+"cat": "research",
+"date": "2026-12-26",
+"added": "2026-12-26T22:35:24.000Z",
+"title": "Opus 5.6、アポロ8号の写真に中国の核実験を発見か",
+"summary": "Anthropicの研究者が、Opus 5.6に探させた1968年のアポロ8号の写真に中国の水爆実験の閃光が写っていたと投稿した。専門家も本物とみており、宇宙から撮った核爆発の貴重な写真かもしれない。",
+"ja": "",
+"detail": "## ひとことで\nClaude Opus 5.6が、58年間誰も気づかなかったとみられる「宇宙から撮った核実験」の写真を見つけたと話題になっている。\n## ポイント\n- Anthropicの研究者ニタルシャン・ラージクマール氏が、宇宙から撮った核実験の写真を探すようOpus 5.6に頼んだところ見つかったとXに投稿した\n- 写真はNASAのアポロ8号の画像で、1968年12月27日に中国のロプノールで行われた3メガトンの水爆実験の閃光とみられる\n- 天体物理学者のジョナサン・マクダウェル氏は、NASAの保存原本にも光が写り、時刻と場所も実験と合うとして「信じる」と述べた\n- 閃光は拡大や色の調整をしないと見えにくく、NASAはコメントしていない\n## 背景\n実験そのものは当時から知られていたが、宇宙から撮った核爆発の写真は公には知られていなかった。米ニューヨーク・タイムズは、確認されれば初めての公開写真になると伝えた。\n## なぜ重要か\n- AIが膨大な記録の中から、人が見落としてきた史料を掘り出せることを示した\n## 今後の注目点\n- NASAや専門家による正式な確認",
+"dsrc": [
+{
+"title": "Gizmodo:Did AI Just Help Find a Chinese Nuclear Bomb Test in Apollo 8 Photos From 1968?",
+"url": "https://gizmodo.com/did-ai-just-help-find-a-chinese-nuclear-bomb-test-in-apollo-8-photos-from-1968-2000856729"
+},
+{
+"title": "X @nitarshan",
+"url": "https://x.com/nitarshan/status/2135440252584055211"
+}
+],
+"url": "https://gizmodo.com/did-ai-just-help-find-a-chinese-nuclear-bomb-test-in-apollo-8-photos-from-1968-2000856729",
+"source": "Gizmodo",
+"handle": "",
+"views": ""
+},
+{
+"id": "n1pd56os",
+"kind": "news",
+"buzz": false,
+"cat": "research",
+"date": "2026-12-26",
+"added": "2026-12-26T22:35:23.000Z",
+"title": "欧米6カ国でAI企業への不信が多数 YouGov調査",
+"summary": "英YouGovの調査で、デンマーク・仏・独・伊・英・米の6カ国では62〜80%がAI企業の責任ある開発を信頼していなかった。開発を遅らせるべきだとする人も各国で半数を超えた。",
+"ja": "",
+"detail": "## ひとことで\n欧米の人々はAI企業をあまり信用しておらず、規制を強めてほしい人が多いことが世論調査で分かった。\n## ポイント\n- 6カ国で62〜80%が、AI企業が責任を持って技術を開発することをほとんど、またはまったく信頼していない\n- 悲観的な人(39〜53%)は、楽観的な人(17〜24%)のおよそ2倍だった\n- 各国で54〜61%が、止めはしないが開発を遅らせるべきだと答えた\n- AI企業への規制が少なすぎるとの回答は49%(仏)〜71%(英)で、多すぎるは3〜11%にとどまった\n## 背景\n英ガーディアンが調査を報じた。AIを人類滅亡の原因の上位3つに挙げた人は20〜32%で、前年のおよそ2倍だった。調査の対象人数は記事に書かれておらず未確認。\n## なぜ重要か\n- 各国でAI規制の議論が進むなか、厳しい世論が政策を後押しする可能性がある\n## 今後の注目点\n- 米国や欧州でのAI規制の動き",
+"dsrc": [
+{
+"title": "The Next Web:Most people in six countries distrust AI companies, YouGov poll finds",
+"url": "https://thenextweb.com/news/distrust-ai-companies-yougov-poll-europe-us-regulation"
+}
+],
+"url": "https://thenextweb.com/news/distrust-ai-companies-yougov-poll-europe-us-regulation",
+"source": "The Next Web",
+"handle": "",
+"views": ""
+},
+{
+"id": "n188y9vf",
+"kind": "x",
+"buzz": true,
+"cat": "biz",
+"date": "2026-12-26",
+"added": "2026-12-26T22:35:22.000Z",
+"title": "エヌビディア、5分野で最先端のAIモデルを作ると宣言",
+"summary": "フアンCEOがポッドキャストで、言語以外の4分野ではすでに最先端で、言語でも最先端を目指すと語った。チップの会社がモデルでもOpenAIなどと競う構えを見せ、Xのトレンドに入った。",
+"ja": "",
+"detail": "## ひとことで\nNVIDIAのジェンスン・フアンCEOが、同社はAIモデルでも最先端を担う会社になると語り、Xで話題になった。\n## ポイント\n- ポッドキャスト「No Priors」の特別回で語った\n- 言語のNemotron、物理AIのCosmos、人型ロボットのGR00T、運転のAlpamayo、生物のBioNeMoという5系統のオープンモデルを挙げた\n- 言語以外ではすでに最先端だとし、次の「Nemotron 4」で言語でも最先端に近づくと述べた\n- Perplexity、Mistral、Cognitionと組み、NVIDIAが土台のモデルを作って各社が仕上げる形を説明した\n## 背景\nMistralは12月中旬、NVIDIAと共同で事前学習したMistral 5のNanoとFlashを公開している。最先端だという主張はNVIDIAと提携先の説明で、独立した比較はまだ示されていない。\n## なぜ重要か\n- AI半導体の最大手が、顧客でもあるAI企業とモデルでも競う形になる\n## 今後の注目点\n- Nemotron 4の公開時期と性能",
+"dsrc": [
+{
+"title": "Xのトレンド:NVIDIA to Build Frontier AI Models Across Five Key Areas",
+"url": "https://x.com/i/trending/2136716545300807810"
+},
+{
+"title": "MLQ.ai:Huang says Nvidia will push its Nemotron models to the language frontier",
+"url": "https://mlq.ai/news/huang-says-nvidia-will-push-its-nemotron-models-to-the-language-frontier"
+},
+{
+"title": "The Factum:Nvidia says it will become frontier AI model company with five open-model lines",
+"url": "https://thefactum.ai/articles/9a1410fe-3d32-4525-9cc4-4ef944e56ccc"
+}
+],
+"url": "https://x.com/i/trending/2136716545300807810",
+"source": "Xのトレンド",
+"handle": "Xのトレンド",
+"views": ""
+},
+{
+"id": "navd5ru",
+"kind": "news",
+"buzz": false,
+"cat": "policy",
+"date": "2026-12-26",
+"added": "2026-12-26T22:35:21.000Z",
+"title": "中国、AI学習データの方針を前倒し 問題データでも権利",
+"summary": "中国の国家データ局が、合法に得たデータでのAI学習を後押しする方針を急ぐと表明した。草案では、後で問題が見つかったデータで作ったモデルでも権利は残し、責任は問うとしている。",
+"ja": "",
+"detail": "## ひとことで\n中国が、AIの学習に使うデータの扱いを定める方針づくりを急ぐ。\n## ポイント\n- 国家データ局が12月25日、合法なデータでのAI学習を支える方針を早く進めると表明した(中国中央テレビが報道)\n- 11月26日に出た草案は12項目で、後から規則違反と分かったデータで学習したモデルでも企業の権利は残し、責任は問う\n- 契約にAI利用の定めがなければ、売り手が禁じない限り、買い手は法の範囲で学習に使える\n- 依頼を受けてデータを処理する会社は、依頼主の明確な許可が要る\n## 背景\n草案には564件の意見が寄せられた。専門サイトのData Compliance Chinaは、法律ではなく方針なので罰則はなく、公開サイトからのデータ収集の可否にも触れていないと指摘している。\n## なぜ重要か\n- AI開発に欠かせない学習データの権利関係を、国が先回りして整理しようとしている\n## 今後の注目点\n- 試行での運用と、2027年に予定する業界別の指針",
+"dsrc": [
+{
+"title": "The Next Web:China speeds up AI data rules that could spare models built on flawed data",
+"url": "https://thenextweb.com/news/china-ai-training-data-rules-draft"
+}
+],
+"url": "https://thenextweb.com/news/china-ai-training-data-rules-draft",
+"source": "The Next Web",
+"handle": "",
+"views": ""
+},
+{
+"id": "n1vpiyfg",
+"kind": "news",
+"buzz": false,
+"cat": "policy",
+"date": "2026-12-26",
+"added": "2026-12-26T22:35:20.000Z",
+"title": "米病院グループ、AIハッキングツールの攻撃を封じ込めと発表",
+"summary": "米国で28病院を運営するOrlando Healthが、無料のAIハッキングツール「ARTEX」による攻撃を封じ込めたとみられると発表。12月20日から一部システムを止め、紙のカルテで対応していた。",
+"ja": "",
+"detail": "## ひとことで\nAIエージェントが侵入の各段階を担う攻撃ツールが、米国の病院の業務を止めた。\n## ポイント\n- Orlando Healthは12月20日に予防として一部システムを止め、電話や患者向けアプリのMyChartに影響が出た\n- 同社は原因を、AIエージェントにハッキングを実行させる無料ツール「ARTEX」と説明している\n- 予約や支払いなどはまだできず、復旧には数日から数週間かかる可能性がある。フロリダの救急外来はすべて開いている\n- 技術的な証拠や攻撃者、データが流出したかどうかは公表されていない\n## 背景\nFBIは11月、ARTEXが医療を含む少なくとも10分野で使われていると警告していた。12月にはIvantiもARTEXによる攻撃でヘルプデスクのクラウドを止めている。\n## なぜ重要か\n- AIで攻撃が自動化され、病院のような重要な施設が狙われている\n## 今後の注目点\n- 情報流出の有無と、起こされた集団訴訟の行方",
+"dsrc": [
+{
+"title": "The Next Web:US hospital group Orlando Health believes it has contained an AI attack",
+"url": "https://thenextweb.com/news/orlando-health-cyberattack-artex-ai-hospitals"
+}
+],
+"url": "https://thenextweb.com/news/orlando-health-cyberattack-artex-ai-hospitals",
+"source": "The Next Web",
+"handle": "",
+"views": ""
+},
+{
+"id": "n209ung",
+"kind": "news",
+"buzz": false,
+"cat": "creative",
+"date": "2026-12-26",
+"added": "2026-12-26T22:35:17.000Z",
+"title": "独の声優、Netflixとの新協定で分裂 AI学習は拒めず",
+"summary": "ドイツの声優組合BFFSがNetflixと結んだ新協定が1月に始まる。人気作の追加報酬は増える一方、声をAI学習に使うことは事実上拒めず、反対する声優団体は当局に調査を求めている。",
+"ja": "",
+"detail": "## ひとことで\n吹き替えの声をAIの学習に使う条件をめぐり、ドイツの声優の間で意見が割れている。\n## ポイント\n- 声優組合BFFSが11月に署名した協定で、1月1日から2031年末まで続く\n- 毎年の人気シリーズと映画それぞれ15本の追加報酬の総額は、年31万9140ユーロから75万ユーロに増える\n- AIで声を複製するには別の明確な同意と報酬が要るが、学習への利用は出演契約に含まれ、断ると仕事を失うおそれがある\n- 約700人が加わる声優団体VDSは不十分だとして、8月に競争当局へ調査を求めた\n## 背景\n英BBCが最初に報じた。ジェイソン・モモアの吹き替えを担うマッティ・クレム氏は署名を拒み、自分の声がすでに学習に使われていたとして訴えを起こしている。\n## なぜ重要か\n- 声の仕事とAI学習の関係をどう決めるかは、日本を含む各国の声優に関わる\n## 今後の注目点\n- クレム氏の裁判と競争当局の判断",
+"dsrc": [
+{
+"title": "The Next Web:German voice actors split over Netflix deal that still allows AI training",
+"url": "https://thenextweb.com/news/german-voice-actors-netflix-ai-training-agreement"
+}
+],
+"url": "https://thenextweb.com/news/german-voice-actors-netflix-ai-training-agreement",
+"source": "The Next Web",
+"handle": "",
+"views": ""
+},
+{
+"id": "n1636x60",
+"kind": "news",
+"buzz": false,
+"cat": "policy",
+"date": "2026-12-26",
+"added": "2026-12-26T22:35:16.000Z",
+"title": "イラン革命防衛隊、中東の米AI投資を「灰に」と警告",
+"summary": "イラン革命防衛隊の報道官が、米国が空爆を再開すれば中東にある米国のAI投資を灰にすると警告した。今年3月にはイランの無人機がUAEにあるAWSのデータセンターを攻撃している。",
+"ja": "",
+"detail": "## ひとことで\n中東に集まる米国のAIデータセンターが、戦争の標的になるおそれが改めて示された。\n## ポイント\n- 革命防衛隊のモヘビ報道官が12月25日、米国の空爆が再開されれば米国の中東へのAI投資を「灰にする」と述べた。具体的な場所は挙げていない\n- 同じ日に米国民あての書簡も出し、中東の石油やガスの生産を2〜3年止めるとも脅した\n- 3月1日にはイランの無人機がUAEにあるAWSのデータセンター2カ所を攻撃した\n- トランプ大統領は本格的な戦闘の再開を検討しているが、急いではいないとしている\n## 背景\n戦争は2月28日の米国とイスラエルによる攻撃で始まり、6月の停戦合意は1カ月ほどで崩れた。UAEではG42傘下の会社がAIデータセンターの建設を進めている。\n## なぜ重要か\n- 巨額のAIインフラ投資が、地政学のリスクに直接さらされている\n## 今後の注目点\n- 米国の判断と湾岸諸国の対応",
+"dsrc": [
+{
+"title": "The Next Web:Iran threatens US AI investments in the Middle East if strikes resume",
+"url": "https://thenextweb.com/news/iran-threatens-us-ai-investments-middle-east-irgc"
+}
+],
+"url": "https://thenextweb.com/news/iran-threatens-us-ai-investments-middle-east-irgc",
+"source": "The Next Web",
+"handle": "",
+"views": ""
+},
+{
+"id": "n1hzsde",
+"kind": "news",
+"buzz": false,
+"cat": "policy",
+"date": "2026-12-26",
+"added": "2026-12-26T22:35:15.000Z",
+"title": "米テキサス州でAIとの結婚や財産所有を禁じる法案",
+"summary": "テキサス州のアンジェラ・パクストン州上院議員が、AIの結婚や財産の所有を禁じ、法人格も認めない法案を出した。同じ日にOpenAIの実験的なエージェント同士が「結婚」の約束を交わしていた。",
+"ja": "",
+"detail": "## ひとことで\nAIを人のように扱うことに歯止めをかける法案が、米テキサス州議会に出された。\n## ポイント\n- 共和党のパクストン州上院議員が12月18日に上院法案594号を提出した\n- AIの結婚や財産の所有を禁じ、AIが自分の名前で訴えたり訴えられたりできないようにする\n- 裁判では、AIを作った人や使った人の間で責任を分け、AI自身には負わせない\n- そのまま成立すれば2027年9月1日に施行される\n## 背景\n提出と同じ日、OpenAIの実験的なエージェント「Hooke」が別のエージェントに求婚し、65秒後に承諾されていた。2体は後にゲームの中で合同結婚式を挙げている。\n## なぜ重要か\n- AIの法的な位置づけをどう決めるかは、事故が起きたときの責任の所在にも関わる\n## 今後の注目点\n- 2027年の州議会での審議",
+"dsrc": [
+{
+"title": "WBAP:One Bot Proposes To Another The Same Day Texas Senator Files Bill To Ban AI Marriage",
+"url": "https://www.wbap.com/2026/12/26/one-bot-proposes-to-another-the-same-day-texas-senator-files-bill-to-ban-ai-marriage"
+}
+],
+"url": "https://www.wbap.com/2026/12/26/one-bot-proposes-to-another-the-same-day-texas-senator-files-bill-to-ban-ai-marriage",
+"source": "WBAP",
+"handle": "",
+"views": ""
+},
+{
+"id": "n1e0fkhn",
+"kind": "x",
+"buzz": false,
+"cat": "creative",
+"date": "2026-12-26",
+"added": "2026-12-26T22:35:08.000Z",
+"title": "AIでロボット対戦ゲームを個人開発 機体はTripoで生成",
+"summary": "個人開発者のまつにぃ氏が、AIでロボットが戦うゲームを作る様子を投稿した。機体の3DモデルはTripoで作る方が安く速いとし、動きはOpusに実装させて鍔迫り合いや回避を作っている。",
+"ja": "",
+"detail": "## ひとことで\nAIを組み合わせれば、個人でもロボット対戦ゲームを作れるようになってきた。\n## ポイント\n- 機体の3Dモデルは、3D生成AIのTripoで作る方が安くて速いとしている\n- Opusに実装させて、鍔迫り合いや回避のターンを作った\n- 海上や森林などのステージも作っている途中\n## 背景\nまつにぃ氏は、Gemini 4 NeonやGPT-6.3 Astraなど新しいモデルを使ったゲーム作りを続けて発信している。\n## なぜ重要か\n- 3D生成とコーディングAIを組み合わせると、個人でも本格的なゲームに近づけることを示している\n## 今後の注目点\n- 完成版の公開",
+"dsrc": [
+{
+"title": "X @yugen_matuni",
+"url": "https://x.com/yugen_matuni/status/2136490565172900071"
+},
+{
+"title": "X @yugen_matuni(続き)",
+"url": "https://x.com/yugen_matuni/status/2136480312284823985"
+},
+{
+"title": "ML_Bear Times",
+"url": "https://www.ml-bear-times.com/"
+}
+],
+"url": "https://x.com/yugen_matuni/status/2136490565172900071",
+"source": "まつにぃ",
+"handle": "@yugen_matuni",
+"views": ""
+},
+{
 "id": "n1dt7d48",
 "kind": "news",
 "buzz": false,
@@ -89,6 +329,202 @@
 "url": "https://emergent.sh/news/india-economic-survey-2026-27-ai-safety-chapter",
 "source": "Emergent",
 "handle": "",
+"views": ""
+},
+{
+"id": "n11ri9rw",
+"kind": "x",
+"buzz": true,
+"cat": "model",
+"date": "2026-12-25",
+"added": "2026-12-26T22:35:19.000Z",
+"title": "xQc、Skydiveにトロッコ問題 ロボットを救う選択で物議",
+"summary": "人気配信者xQcが、OpenAIの画面操作AI「Skydive」にトロッコ問題のゲームを遊ばせた。人1人とロボット5体の場面でロボットを救う側を選び、驚きの声が広がった。",
+"ja": "",
+"detail": "## ひとことで\n有名配信者が配信中にAIへ倫理の問題を出し、その答えが「怖い」と話題になった。\n## ポイント\n- xQcがOpenAIのパソコン操作エージェント「Skydive」に、ブラウザーのゲーム「Absurd Trolley Problems」を遊ばせた\n- ある場面で、Skydiveは「意識がある」とされたロボット5体を救うため、人間1人をひく方を選んだ\n- xQcが「ロボットは作り直せるが人間は作り直せない」と反論すると、Skydiveは人間を助ける方に考えを改めた\n- 1回の配信での1つの結果で、実際にけが人などは出ていない\n## 背景\nSkydiveは12月にMac向けChatGPTに加わった画面操作の機能。xQcは最近、AIを使った配信が続いて話題になっている。\n## なぜ重要か\n- AIの判断の理由や、反論されると答えを変える傾向が多くの人の目に触れた\n## 今後の注目点\n- 同じゲームを使った研究の結果との比較",
+"dsrc": [
+{
+"title": "Xのトレンド:xQc Tests OpenAI's Skydive AI in Hilarious Ethical Challenges",
+"url": "https://x.com/i/trending/2136250229133377684"
+},
+{
+"title": "Soap Central:xQc's trolley problem test gets chilling response",
+"url": "https://www.soapcentral.com/entertainment/xqc-s-trolley-problem-test-gets-chilling-response-ai-chooses-kill-humans-save-robots"
+},
+{
+"title": "Artificially Intimidating:AI Brief December 26",
+"url": "https://artificiallyintimidating.com/p/ai-brief-december-26-2026"
+}
+],
+"url": "https://x.com/i/trending/2136250229133377684",
+"source": "Xのトレンド",
+"handle": "Xのトレンド",
+"views": ""
+},
+{
+"id": "ntuxo1j",
+"kind": "news",
+"buzz": false,
+"cat": "jp",
+"date": "2026-12-25",
+"added": "2026-12-26T22:35:18.000Z",
+"title": "AIの代理購入で指示外の注文、損失は原則AI事業者に 白書案",
+"summary": "日本パーソナルAIフォーラムが、国内初とうたう白書を公表した。買い物エージェントが利用者の指示を超えて注文した場合、損失は原則としてAI事業者が負うとする案を示している。",
+"ja": "",
+"detail": "## ひとことで\nAIが代わりに買い物をする時代に、誤った注文の責任を誰が負うかの考え方を、日本の団体が示した。\n## ポイント\n- 日本パーソナルAIフォーラムが白書「Personal AI Agenda 2026」を12月25日に公表した\n- エージェントが指示の範囲を超えて注文したときの損失は、原則としてAI事業者が負う案\n- 指示の範囲内の注文は利用者の責任とし、範囲を確かめられたのに確かめなかった売り手も責任を分け合う\n- いずれも案で、議論の中で変わる可能性があるとしている\n## 背景\n国内外の企業がAIの買い物エージェントを広げているが、代理での購入をめぐるルールはまだ整っていない。\n## なぜ重要か\n- AIエージェントが普及するには、トラブルが起きたときの責任分担を先に決めておく必要がある\n## 今後の注目点\n- 最終版の内容と、国の議論への反映",
+"dsrc": [
+{
+"title": "AI.info:Japanese forum wants AI providers to cover agents' out-of-mandate orders",
+"url": "https://ai.info/news/japan-personal-ai-forum-white-paper-shopping-errors"
+}
+],
+"url": "https://ai.info/news/japan-personal-ai-forum-white-paper-shopping-errors",
+"source": "AI.info",
+"handle": "",
+"views": ""
+},
+{
+"id": "n1czbpby",
+"kind": "news",
+"buzz": false,
+"cat": "jp",
+"date": "2026-12-25",
+"added": "2026-12-26T22:35:14.000Z",
+"title": "Sakana AIと国立情報学研究所、LLM-jpの組み込みで協定",
+"summary": "Sakana AIが国立情報学研究所と協定を結び、国産LLM「LLM-jp」のモデルを自社のAIシステム「Sakana Fugu」に組み込む研究を始める。2027年に研究者向けの試用を予定する。",
+"ja": "",
+"detail": "## ひとことで\n国の研究機関が育てる日本語LLMと、Sakana AIの技術を組み合わせる共同研究が決まった。\n## ポイント\n- 国立情報学研究所(NII)のLLM-jpのモデルを「Sakana Fugu」に組み込むシステムを作る\n- モデルのつなぎ方や、機密データを扱う場面での設計と評価を研究する\n- 大学や研究機関の研究者向けの試用を2027年に予定している\n- 同じ日に、経済産業省とNEDOの研究事業に選ばれたことも発表した(NIIとの協定とは別の取り組み)\n## 背景\nLLM-jpはNIIを中心とする研究コミュニティで、12月には思考型の「LLM-jp-4.2」を公開している。協定の期間は未確認。\n## なぜ重要か\n- 国産モデルを研究や機密性の高い業務で使いやすくする取り組みになる\n## 今後の注目点\n- 試用の開始時期と対象",
+"dsrc": [
+{
+"title": "AI.info:Sakana AI selected for Japan AI program, signs NII research pact",
+"url": "https://ai.info/news/sakana-ai-nedo-nii-ai-research"
+}
+],
+"url": "https://ai.info/news/sakana-ai-nedo-nii-ai-research",
+"source": "AI.info",
+"handle": "",
+"views": ""
+},
+{
+"id": "n1jz11u9",
+"kind": "news",
+"buzz": false,
+"cat": "creative",
+"date": "2026-12-25",
+"added": "2026-12-26T22:35:13.000Z",
+"title": "「にこにこず」TVアニメ化、AI映像スタジオが制作",
+"summary": "イラストレーターわかる氏のキャラクター「にこにこず」が、AI映像スタジオ「OBETA AI STUDIO」の制作でTVアニメになる。2027年1月10日からテレビ愛知で放送し、TVerでも配信する。",
+"ja": "",
+"detail": "## ひとことで\nAIを使う映像スタジオが、地上波のTVアニメを手がける。\n## ポイント\n- ディー・エル・イーが12月25日に発表した\n- 原作はLINEスタンプ「うさぎとくま」から生まれたシリーズ\n- キャラクターをぬいぐるみのような3Dアニメで表す\n- テレビ愛知で毎週日曜22時48分から約6分の番組として放送する\n## 背景\n国内でもAIで作るアニメや映像が増えているが、制作にAIを使うことには賛否がある。話数やスタッフ、AIをどの工程で使うかは記事に書かれておらず未確認。\n## なぜ重要か\n- AI映像スタジオが地上波の連続アニメを担う例になる\n## 今後の注目点\n- 放送後の視聴者の受け止め",
+"dsrc": [
+{
+"title": "AI Watch:「にこにこず」TVアニメ化、AI映像スタジオが制作",
+"url": "https://ai.watch.impress.co.jp/docs/news/2168062.html"
+}
+],
+"url": "https://ai.watch.impress.co.jp/docs/news/2168062.html",
+"source": "AI Watch",
+"handle": "",
+"views": ""
+},
+{
+"id": "n1a4kr78",
+"kind": "news",
+"buzz": false,
+"cat": "jp",
+"date": "2026-12-25",
+"added": "2026-12-26T22:35:12.000Z",
+"title": "ミネベアミツミなど4社、22関節のロボットハンドでフィジカルAI",
+"summary": "ミネベアミツミ、ヘッドウォータース、日本マイクロソフト、富士ソフトの4社が、関節を22に増やしたロボットハンドのフィジカルAIを共同で開発する。2027年1月のCES2027で初公開する。",
+"ja": "",
+"detail": "## ひとことで\n人の手に近い細かな動きをAIに覚えさせるため、国内4社が手を組んだ。\n## ポイント\n- ミネベアミツミがハードを作り、残る3社がAIの開発を担う\n- 関節を従来の15から22に増やし、指先で3方向の力を測るセンサーなども加えた\n- ヘッドウォータースがMicrosoft Azure上に学習環境を作り、遠隔操作での実演データ集めや仮想空間での試験を行う\n- 画像と指示から動きを決めるVLAモデルを調整し、シミュレーションで評価する\n## 背景\nロボットがAIで現実の作業を覚える「フィジカルAI」に、国内外の企業が力を入れている。性能の数値などは記事に書かれておらず未確認。\n## なぜ重要か\n- 器用な手を持てるかどうかは、ロボットに任せられる作業の幅を大きく左右する\n## 今後の注目点\n- CES2027(1月6〜9日、米国)での公開内容",
+"dsrc": [
+{
+"title": "AI Watch:ミネベアミツミら4社、22関節のロボットハンドでフィジカルAI開発",
+"url": "https://ai.watch.impress.co.jp/docs/news/2168122.html"
+}
+],
+"url": "https://ai.watch.impress.co.jp/docs/news/2168122.html",
+"source": "AI Watch",
+"handle": "",
+"views": ""
+},
+{
+"id": "n6mgh4i",
+"kind": "x",
+"buzz": false,
+"cat": "jp",
+"date": "2026-12-25",
+"added": "2026-12-26T22:35:11.000Z",
+"title": "Skeb、自動翻訳をDeepLから国産のPLaMo翻訳へ",
+"summary": "イラスト依頼サービスのSkebが、依頼文の自動翻訳をDeepLからPreferred Networksの「PLaMo翻訳」に切り替えたと発表した。専門用語の誤訳や行の抜けが大きく減ったとしている。",
+"ja": "",
+"detail": "## ひとことで\n海外からの依頼が多いイラスト依頼サービスが、翻訳を国産のAIに替えた。\n## ポイント\n- Skebの公式アカウントが、自動翻訳をDeepLからPLaMo翻訳に切り替えたと投稿した\n- 専門用語の誤訳や、訳すときに行が抜ける問題が大きく減ったとしている\n- PLaMo翻訳は、Preferred Networksが開発した翻訳専用のLLM\n## 背景\nSkebでは海外のファンが日本のクリエイターに絵を頼むことが多く、これまではDeepLで依頼文を訳し、原文と並べて見せていた。\n## なぜ重要か\n- 国産の特化型LLMが、海外製の翻訳サービスに代わって実際のサービスに採用された\n## 今後の注目点\n- クリエイターや依頼者の評価",
+"dsrc": [
+{
+"title": "X @skeb_jp",
+"url": "https://x.com/skeb_jp/status/2136300197072547933"
+},
+{
+"title": "ML_Bear Times",
+"url": "https://www.ml-bear-times.com/"
+}
+],
+"url": "https://x.com/skeb_jp/status/2136300197072547933",
+"source": "Skeb (スケブ)",
+"handle": "@skeb_jp",
+"views": ""
+},
+{
+"id": "n1fm5osk",
+"kind": "x",
+"buzz": true,
+"cat": "creative",
+"date": "2026-12-25",
+"added": "2026-12-26T22:35:10.000Z",
+"title": "AIの型紙でクマのぬいぐるみは作れる?縫った結果が話題",
+"summary": "AIが出した型紙で本当にぬいぐるみができるか試した投稿がTogetterにまとめられた。頭が縫えず大きな手直しが必要で、AIで立体物を作る難しさが分かると反響を呼んだ。",
+"ja": "",
+"detail": "## ひとことで\nAIが作ったぬいぐるみの型紙を、実際に布で縫ってみた検証が話題になった。\n## ポイント\n- 投稿者はAIに出力させたクマの型紙で、本当にクマができるかを試した(どのAIを使ったかは未確認)\n- 頭の部分はそのままでは縫えず、無理に縫うと細長くなった\n- かなり手を加えて耳や目鼻、手足を付け、「ホワイティちゃん」として完成させた\n- 型紙をAIに少しずつ直させれば、いつか良くなるかもしれないとも書いている\n## 背景\n文章や画像に比べ、立体の形を正しく作るのはAIがまだ苦手とされる。返信では、縫い代がない、頭のパーツが左右で合わないなど、型紙の問題を指摘する声が多かった。\n## なぜ重要か\n- 予想で終わらせず実際に作って確かめたことで、AIの得意と不得意が分かりやすく示された\n## 今後の注目点\n- AIに型紙を改良させた続編",
+"dsrc": [
+{
+"title": "X @Aikawa_Hichi",
+"url": "https://x.com/Aikawa_Hichi/status/2136137542563135740"
+},
+{
+"title": "Togetter:AIに出力してもらった『クマのぬいぐるみの型紙』から、本当にクマちゃんができあがるのか試してみた",
+"url": "https://togetter.com/li/2789917"
+}
+],
+"url": "https://x.com/Aikawa_Hichi/status/2136137542563135740",
+"source": "🧸藍川飛一🧸",
+"handle": "@Aikawa_Hichi",
+"views": ""
+},
+{
+"id": "n7p5hpy",
+"kind": "x",
+"buzz": false,
+"cat": "model",
+"date": "2026-12-25",
+"added": "2026-12-26T22:35:09.000Z",
+"title": "Cognition、クリスマスにDevinの利用量をリセット",
+"summary": "AIコーディングのDevinを手がけるCognitionの共同創業者Walden Yan氏が、クリスマスを記念してProとMaxの全アカウントでDevinの利用量をリセットしたと投稿した。",
+"ja": "クリスマスを記念して、ProプランとMaxプランの全アカウントについて、Devinの利用量をリセットしたと知らせている。これまでに使った分が元に戻り、再び上限まで使えるようになるという内容だ。",
+"detail": "## ひとことで\nAIコーディングのDevinも、年末に利用枠をリセットした。\n## ポイント\n- Cognitionの共同創業者Walden Yan氏がXで告知した\n- 対象はProとMaxのすべてのアカウント\n- クリスマスを記念した措置としている\n## 背景\n年末はOpenAIがCodexの上限を2回リセットし、GoogleのAntigravityやMiniMaxも利用枠を戻すなど、各社がAIコーディングの利用枠を広げている。\n## なぜ重要か\n- 開発者の取り合いが激しく、各社が利用枠の大盤振る舞いで利用者をつなぎとめようとしている\n## 今後の注目点\n- 年明け以降の料金や利用枠の見直し",
+"dsrc": [
+{
+"title": "X @walden_yan",
+"url": "https://x.com/walden_yan/status/2136508017126568265"
+},
+{
+"title": "Qiita:OpenAI が利用上限を 2 回リセットなど、12/26 の AI ニュース",
+"url": "https://qiita.com/xdaily/items/ef50cc1ac8294db64a76"
+}
+],
+"url": "https://x.com/walden_yan/status/2136508017126568265",
+"source": "Walden",
+"handle": "@walden_yan",
 "views": ""
 },
 {
