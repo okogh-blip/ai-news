@@ -981,6 +981,52 @@
 "added": "2026-12-20T00:40:00.000Z"
 },
 {
+"id": "ling-3-3-flash",
+"name": "Ling-3.3-flash",
+"company": "Ant Group",
+"country": "中国",
+"type": "llm",
+"tier": "中位(オープン)",
+"open": true,
+"released": "2026-12-26",
+"context": "100万トークン",
+"price": "",
+"desc": "中国アント・グループのAI部門inclusionAIが公開した、総パラメータ約560B(1トークンごとに動くのは25B)のMoEモデル。テキスト・画像・動画を入力でき、100万トークンの文脈を扱える。重みはMITライセンスで公開され、前版よりエージェント作業の性能と処理効率を高めたとしている。",
+"can": [
+"テキスト・画像・動画を読んで答える",
+"100万トークンの長い文脈を扱う",
+"ツールを使うエージェント作業",
+"重みを使った自社環境での運用"
+],
+"notes": [
+"Terminal-Bench-Science 0.1:39.0%(inclusionAI発表)",
+"HLE Diamond:37.1(inclusionAI発表)",
+"AutomationBench-AA:78.7(inclusionAI発表)"
+],
+"keys": [
+"Ling-3.3",
+"Ling 3.3",
+"inclusionAI"
+],
+"scores": {
+"aa": 41
+},
+"scoreAt": {
+"aa": "2026-12-26"
+},
+"src": [
+{
+"title": "Pandaily:Ant Group's inclusionAI Open-Sources Ling-3.3-flash",
+"url": "https://pandaily.com/ant-group-inclusionai-ling-3-3-flash-multimodal-moe-open-source"
+},
+{
+"title": "Artificial Analysis(リーダーボード)",
+"url": "https://artificialanalysis.ai/leaderboards/models"
+}
+],
+"added": "2026-12-26T09:40:20.000Z"
+},
+{
 "id": "muse-wonder",
 "name": "Muse Wonder",
 "company": "Meta",
