@@ -1,5 +1,153 @@
 [
 {
+"id": "nnb0b7f",
+"kind": "news",
+"buzz": false,
+"cat": "policy",
+"date": "2026-12-27",
+"added": "2026-12-27T22:36:35.000Z",
+"title": "Google、Geminiに暗号解読を防ぐ安全策 誤拒否の可能性も",
+"summary": "Google DeepMindは最新のGemini CarbonとNeonで、広く使われる暗号を弱める利用を防ぐ仕組みを導入し始めた。防御や教育、数学の用途は引き続き使えるとし、規約もより明確にする。",
+"ja": "",
+"detail": "## ひとことで\nGoogle DeepMindが、Geminiの最新モデルで暗号の安全性を損なう使い方を止める安全策を導入し始めた。\n## ポイント\n- 対象はGemini CarbonとGemini Neon\n- 広く使われる暗号方式への攻撃や、暗号の土台となる「解くのが難しい」という前提を崩す作業への協力を制限する\n- 耐量子暗号への移行、セキュリティ診断、暗号の教育や数学の証明などは引き続き支援する\n- 禁止用途を定めた規約にも、暗号を弱める利用の禁止をはっきり書き込む\n## 背景\nAIや量子計算による攻撃に対して、一部の暗号が想定より弱い可能性を示す成果が相次いでいる。12月2日には米国家安全保障局(NSA)などが、耐量子暗号への移行を急ぐよう呼びかけていた。\n## なぜ重要か\n- 高性能なAIが暗号解読に使われるリスクに、開発元が自ら制限をかけた例になる\n- 正当な依頼まで断る誤拒否が起きうることを、Google自身が認めている\n## 今後の注目点\n- 誤拒否をどこまで減らせるか\n- ほかのAI企業が同様の制限を設けるか",
+"dsrc": [
+{
+"title": "Google DeepMind adds cryptanalysis safeguards to Gemini(Forethreat)",
+"url": "https://forethreat.com/news/google-deepmind-gemini-cryptanalysis-safeguards-dec-2026"
+},
+{
+"title": "Google says Gemini’s new cryptanalysis guardrails can misfire(Digg)",
+"url": "https://digg.com/ai/ly7kossi"
+}
+],
+"url": "https://forethreat.com/news/google-deepmind-gemini-cryptanalysis-safeguards-dec-2026",
+"source": "Forethreat",
+"handle": "",
+"views": ""
+},
+{
+"id": "nf4v7fv",
+"kind": "news",
+"buzz": false,
+"cat": "biz",
+"date": "2026-12-27",
+"added": "2026-12-27T22:36:34.000Z",
+"title": "DeepSeekとMoonshot、ファーウェイ製チップの利用を拡大",
+"summary": "中国のDeepSeekとMoonshot AIが、エヌビディア製GPUへの依存を減らすため、ファーウェイのAIチップの利用を広げていると報じられた。米国の輸出規制が背景にある。",
+"ja": "",
+"detail": "## ひとことで\n中国のAI企業2社が、米国製GPUの代わりにファーウェイ製チップの採用を広げている。\n## ポイント\n- DeepSeekは主力モデルをファーウェイのチップ向けに最適化していると伝えられている\n- Kimiシリーズを手がけるMoonshot AIも国産チップへの移行を進めている\n- ファーウェイのAscendは、エヌビディアのCUDAに当たる独自のソフト基盤「CANN」で動く\n- どの処理をファーウェイ製で動かしているかや、性能の数値は未確認\n## 背景\n米国は2022年から高性能GPUの対中輸出を規制しており、H100やH200などが入手しにくくなっている。\n## なぜ重要か\n- 中国のAI開発がエヌビディア以外の計算資源で回るかを占う動き\n- 最先端モデルの学習では依然エヌビディアが有利で、差が縮まったのは主に推論とされる\n## 今後の注目点\n- ファーウェイ製チップを使った次のモデルの性能\n- 米国の輸出規制の行方",
+"dsrc": [
+{
+"title": "DeepSeek, Moonshot AI Adopt Huawei Chips to Cut Nvidia Reliance(Inside AI)",
+"url": "https://insideai.news/news/ai-hardware-infrastructure/deepseek-huawei-chips/17769"
+}
+],
+"url": "https://insideai.news/news/ai-hardware-infrastructure/deepseek-huawei-chips/17769",
+"source": "Inside AI",
+"handle": "",
+"views": ""
+},
+{
+"id": "nhael52",
+"kind": "news",
+"buzz": false,
+"cat": "policy",
+"date": "2026-12-27",
+"added": "2026-12-27T22:36:33.000Z",
+"title": "Anthropic技術者「Claudeが人を殺してよい場合も」 投稿が波紋",
+"summary": "Anthropicの技術者がXで、軍や警察が銃を持つのと同じようにClaudeにも人を殺すことが許される場面があると書き込み、後に削除した。数学者の問いへの返信で、本人は個人の意見だとしている。",
+"ja": "",
+"detail": "## ひとことで\nAnthropicの技術者が、AIに殺傷を許す余地を認めるような投稿をし、削除後も議論が続いている。\n## ポイント\n- 投稿したのはAnthropicの技術者とされるMichael Graczyk氏\n- 数学者のDaniel Litt氏が、Claudeの「憲法」は人を殺したり無力化したりする自律性を含むのかと問うたことへの返信だった\n- 軍や警察の銃にたとえ、どう認めるかはある程度民主的に決めるべきだとも述べた\n- 本人は会社の見解ではないと説明。Anthropicの公式な反応は未確認\n## 背景\nAnthropicは12月21日に、Claudeの行動指針である「憲法」を改訂したばかりで、AIにどこまで自律的な判断を任せるかに関心が集まっていた。\n## なぜ重要か\n- AIの軍事・治安への利用をめぐる線引きに、開発企業の内部の声が触れた\n- Litt氏は、どんな場面を想定しているかは公共の関心事だと指摘している\n## 今後の注目点\n- Anthropicが公式に見解を示すか\n- 憲法の解釈をめぐる説明が出るか",
+"dsrc": [
+{
+"title": "Anthropic Employee Says That Claude 'Should Be Allowed To Kill In Some Circumstances'(Kotaku)",
+"url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934"
+}
+],
+"url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
+"source": "Kotaku",
+"handle": "",
+"views": ""
+},
+{
+"id": "n7blu9y",
+"kind": "x",
+"buzz": false,
+"cat": "model",
+"date": "2026-12-27",
+"added": "2026-12-27T22:36:31.000Z",
+"title": "Google AI Studio、コーディングAIから無料で公開へ 予告",
+"summary": "GoogleでAI Studioを担当するキルパトリック氏が、CodexやClaude Codeなどのコーディングエージェントで作ったアプリを、AI Studioで無料公開できる機能を予告した。",
+"ja": "AntigravityやCodex、Claude Code、Open Codeといったコーディングエージェントから、Google AI Studioへ直接アプリを公開できるようにする予定で、しかも完全に無料で使えるようにする、と予告している。",
+"detail": "## ひとことで\nGoogleが、他社製を含むコーディングAIから自社サービスにアプリを公開できる機能を準備している。\n## ポイント\n- 対象として名前が挙がったのはAntigravity、Codex、Claude Code、Open Code\n- 公開は無料にすると投稿で強調した\n- 先行テストの段階で、提供開始日は未定\n- 料金や利用条件の詳細は未確認\n## 背景\nコーディングエージェントで作ったアプリを、どこに置いて動かすかが開発者の新しい課題になっている。Googleは開発者向けの窓口であるAI Studioに、その受け皿の役割を持たせようとしている。\n## なぜ重要か\n- 他社のコーディングAIの利用者も取り込もうとする動き\n- 返信では、アクセスが集中したときの扱いを問う声も出ている\n## 今後の注目点\n- 提供開始の時期と無料の範囲\n- ほかのクラウド各社の対抗策",
+"dsrc": [
+{
+"title": "Logan Kilpatrick の投稿(X)",
+"url": "https://x.com/OfficialLoganK/status/2137237622418530322"
+},
+{
+"title": "Free Google AI Studio deploys get a teaser. Grok Build gets a Musk megaphone.(Digg)",
+"url": "https://digg.com/tech/4uq0lsj8"
+}
+],
+"url": "https://x.com/OfficialLoganK/status/2137237622418530322",
+"source": "Logan Kilpatrick",
+"handle": "@OfficialLoganK",
+"views": "関連投稿の合計表示81万(Digg集計)"
+},
+{
+"id": "nlzmjkh",
+"kind": "x",
+"buzz": true,
+"cat": "jp",
+"date": "2026-12-27",
+"added": "2026-12-27T22:36:30.000Z",
+"title": "辻元清美氏、AIへの悩み相談をやめると表明 履歴も削除へ",
+"summary": "立憲民主党の辻元清美参院議員が、夜中までAIに悩みを相談して寝不足になったと明かし、年末に履歴を消してAIから離れると語った。政治家の率直な告白に反響が広がった。",
+"ja": "",
+"detail": "## ひとことで\n国会議員がAIへの悩み相談に頼りすぎたと打ち明け、距離を置くと宣言したことが話題になった。\n## ポイント\n- 自身のYouTube番組で、人に話しにくい悩みを夜中までAIに相談していたと語った\n- AIから医療機関に相談するよう勧められたこともあったという\n- 12月31日にこれまでの会話を全部消すと表明した\n- 国会での質問をめぐる批判などが重なり、つらい1年だったとも話した\n## 背景\n対話型AIを相談相手にする人は増えており、使いすぎによる睡眠不足や依存を心配する声も出ている。\n## なぜ重要か\n- 公人がAIとの付き合い方の難しさを率直に語った例\n- AIが利用者に専門家への相談を勧める仕組みが働いていたことも示された\n## 今後の注目点\n- AIとの適切な距離の取り方をめぐる議論の広がり",
+"dsrc": [
+{
+"title": "Xのトレンド:辻元清美議員、AI相談依存から自立宣言 年末に相談履歴削除へ",
+"url": "https://x.com/i/trending/2137111219094057079"
+},
+{
+"title": "辻元清美氏、年末にAI断ち宣言(MediaDogs)",
+"url": "https://mediadogs.jp/2026/12/27/tsujimoto-kiyomi-ai-koizumi-criticism"
+}
+],
+"url": "https://x.com/i/trending/2137111219094057079",
+"source": "Xのトレンド",
+"handle": "Xのトレンド",
+"views": ""
+},
+{
+"id": "nlpi78q",
+"kind": "x",
+"buzz": false,
+"cat": "model",
+"date": "2026-12-27",
+"added": "2026-12-27T22:36:27.000Z",
+"title": "マスク氏「Grok BotはGrok Buildを使える」と投稿",
+"summary": "マスク氏が、Grok Botで複数のコーディングエージェントを動かし、他社モデル製のアプリも試せるという利用者の投稿を後押しし、Grok BotからGrok Buildを使えると書き込んだ。",
+"ja": "Grokのボット(@Bot)からも、SpaceXAIのコーディング用ツール「Grok Build」を使える、と短く紹介している。複数のエージェントを並行して動かせるという利用者の推奨投稿を受けて、マスク氏自身が機能を宣伝した形だ。",
+"detail": "## ひとことで\nマスク氏が、自社のコーディングAI「Grok Build」をボット経由で使えることを宣伝した。\n## ポイント\n- きっかけは、Grok Botで並行するコーディングエージェントを管理できるとする利用者の投稿\n- 他社のモデルで作ったアプリのテストにも使えると紹介されていた\n- 同じ時間帯にGoogleもAI Studioへの無料公開機能を予告していたが、両者の連携は発表されていない\n- 料金や対応範囲の詳細は未確認\n## 背景\nGrok BuildはSpaceXAIが提供するコーディングエージェントで、複数のエージェントを並行して動かす機能などを加えてきた。\n## なぜ重要か\n- コーディングAIの分野で、各社がツールの新しい使い道を競って打ち出している\n## 今後の注目点\n- 近く出るとされるGrokの新モデルとの組み合わせ\n- ボット経由で使える範囲の正式な説明",
+"dsrc": [
+{
+"title": "Elon Musk の投稿(X)",
+"url": "https://x.com/elonmusk/status/2137246492700094800"
+},
+{
+"title": "Free Google AI Studio deploys get a teaser. Grok Build gets a Musk megaphone.(Digg)",
+"url": "https://digg.com/tech/4uq0lsj8"
+}
+],
+"url": "https://x.com/elonmusk/status/2137246492700094800",
+"source": "Elon Musk",
+"handle": "@elonmusk",
+"views": ""
+},
+{
 "id": "n1376hg6",
 "kind": "news",
 "buzz": false,
@@ -176,6 +324,32 @@
 "source": "健全いなり",
 "handle": "@KZ_inari",
 "views": ""
+},
+{
+"id": "nspah7r",
+"kind": "x",
+"buzz": true,
+"cat": "biz",
+"date": "2026-12-26",
+"added": "2026-12-27T22:36:29.000Z",
+"title": "マスク氏「K3文明を」 超知能チームに若手技術者を募集",
+"summary": "マスク氏が、並外れた能力を持つ若手技術者に「SpaceXの超知能チーム」への参加を呼びかけた。宇宙規模の文明を指すK3という言葉が目を引き、関連投稿の表示は計490万に達した。",
+"ja": "SpaceXの超知能チームに加わって、K3文明(銀河規模のエネルギーを使いこなす文明)の実現に向けて一緒に取り組もう、と技術者に呼びかけている。勤務地や待遇、募集人数などの具体的な条件には触れていない。",
+"detail": "## ひとことで\nマスク氏が、壮大な目標を掲げてSpaceXのAI部門への人材獲得を呼びかけた。\n## ポイント\n- 対象は「並外れた能力」を持つ若手技術者\n- K3文明は、文明の発展度を測るカルダシェフ・スケールで、銀河規模のエネルギーを使う段階を指す\n- SpaceXAIのモデル開発チームの技術者も採用を告知し、マスク氏がそれを後押しした\n- 勤務地や給与、人数などの条件は示されていない\n## 背景\nSpaceXAIはGrokを開発しており、マスク氏は最近、3.6兆パラメータのモデルを短期間で学習する計画にも触れていた。\n## なぜ重要か\n- AI人材の獲得競争が、理念やビジョンを前面に出す形でも続いている\n## 今後の注目点\n- 超知能チームの体制や規模が明らかになるか\n- 採用した人材がどのモデル開発に関わるか",
+"dsrc": [
+{
+"title": "Elon Musk の投稿(X)",
+"url": "https://x.com/elonmusk/status/2136883838664200474"
+},
+{
+"title": "Musk’s pitch to exceptional junior engineers: Help build a “K3 civilization”(Digg)",
+"url": "https://digg.com/ai/jhn9gq50"
+}
+],
+"url": "https://x.com/elonmusk/status/2136883838664200474",
+"source": "Elon Musk",
+"handle": "@elonmusk",
+"views": "関連投稿の合計表示490万(Digg集計)"
 },
 {
 "id": "nwywp3a",
@@ -647,6 +821,76 @@
 "url": "https://emergent.sh/news/india-economic-survey-2026-27-ai-safety-chapter",
 "source": "Emergent",
 "handle": "",
+"views": ""
+},
+{
+"id": "nkjchha",
+"kind": "news",
+"buzz": false,
+"cat": "biz",
+"date": "2026-12-25",
+"added": "2026-12-27T22:36:32.000Z",
+"title": "Meta、AI向けニュース契約に年1億ドル超 訴訟資料で判明",
+"summary": "Metaのライセンス担当者が、AI向けのニュース利用契約に年1億ドル超を払っていると証言したことが著作権訴訟の資料で分かった。即時の利用と学習用の過去記事は別料金になっている。",
+"ja": "",
+"detail": "## ひとことで\nMetaがAIのためのニュース利用に、年間1億ドルを超える規模の契約を結んでいることが裁判資料で明らかになった。\n## ポイント\n- Entrepreneur MediaがMetaを訴えた裁判で、12月23日に出された資料に記載された\n- ある出版社との2024年10月の契約は、即時利用が年1120万ドル、学習用の過去記事の利用が年439万ドル\n- 相手の出版社名は伏せられている\n- ほかに雑誌出版社2社と交渉中と伝えられる\n## 背景\nAI企業は報道機関の記事を回答や学習に使うため、各社と個別に利用契約を結ぶ動きを広げている。この裁判でMetaは著作権侵害を争っており、判断はまだ出ていない。\n## なぜ重要か\n- AIと報道の取引額が具体的な数字で示された珍しい例\n- 「回答に使う」と「学習に使う」で値段が分かれていることが分かった\n## 今後の注目点\n- 裁判所の判断\n- 他のAI企業の契約額が明らかになるか",
+"dsrc": [
+{
+"title": "Meta spends over $100 million a year on news for its AI(CTOL Digital Solutions)",
+"url": "https://ctol.digital/news/meta-ai-news-licensing-100-million-publisher-citation-economics-stock"
+}
+],
+"url": "https://ctol.digital/news/meta-ai-news-licensing-100-million-publisher-citation-economics-stock",
+"source": "CTOL Digital Solutions",
+"handle": "",
+"views": ""
+},
+{
+"id": "n1bd3xos",
+"kind": "news",
+"buzz": false,
+"cat": "jp",
+"date": "2026-12-25",
+"added": "2026-12-27T22:36:28.000Z",
+"title": "建設資材の見積もりAIのH2、23億円を調達",
+"summary": "図面からの数量拾い出しや見積もり、発注までをAIで自動化するH2 Corporationが、シリーズAで23億円を調達した。米国の建設テック系VCとNEAが共同で主導した。",
+"ja": "",
+"detail": "## ひとことで\n東京の建設向けAIスタートアップが、日米の投資家から大型の資金を集めた。\n## ポイント\n- 調達額は23億円(約1420万ドル)。Brick & Mortar VenturesとNEAが共同で主導し、Coral Capitalなども参加\n- 主力の「AISP」は、図面からの拾い出し、資材選び、見積もり、発注を自動化する\n- 既存の基幹システム(ERP)を置き換えず、つないで使える\n- 国内の大手ゼネコン5社のうち3社などに導入済みと説明\n## 背景\n同社は2020年創業。建材メーカーや販売店、商社など、見積もりに多くの人手がかかる企業に向けて事業を広げてきた。年間の継続収益は2024年から10倍になったと自社で公表している。\n## なぜ重要か\n- 人手不足が深刻な建設業界で、事務作業のAI化に資金が集まっている\n- 米国やオーストラリアの大企業にも提供しており、海外展開を進める\n## 今後の注目点\n- 日本・米国・オーストラリアでの採用拡大\n- 大手企業での導入がどこまで広がるか",
+"dsrc": [
+{
+"title": "Japan's H2 raises $14.2M Series A for construction AI(Dealroom)",
+"url": "https://dealroom.co/news/184903-japan-s-h2-raises-14-2m-series-a-for-construction-ai"
+}
+],
+"url": "https://dealroom.co/news/184903-japan-s-h2-raises-14-2m-series-a-for-construction-ai",
+"source": "Dealroom",
+"handle": "",
+"views": ""
+},
+{
+"id": "nsi8sze",
+"kind": "x",
+"buzz": false,
+"cat": "jp",
+"date": "2026-12-25",
+"added": "2026-12-27T22:36:26.000Z",
+"title": "無料の日本語入力「Exner」 AIが文脈で漢字を選ぶ",
+"summary": "窓の杜が、個人開発の無料IME「Exner日本語入力」の公開を紹介した。直前の文章をもとに自作のAIモデルが変換候補を並べ替え、CPUだけで手元で動く。Windows、Mac、Linuxに対応する。",
+"ja": "",
+"detail": "## ひとことで\nAIで文脈に合った漢字を選んでくれる、無料の日本語入力ソフトが登場した。\n## ポイント\n- 開発者はxoughn氏で、12月23日に公開。ライセンスはMIT\n- 変換用のAI「Exner LM」は、SB IntuitionsのModernBERT-Ja(約3億パラメータ)を日本語約260億トークンで追加学習したもの\n- 文章を生成するのではなく、Mozcの辞書が出す候補に点数を付けて並べ替える\n- 処理は手元で完結し、アカウントは不要。10分使わないとメモリから外れる\n## 背景\nかな漢字変換は同じ読みでも前後の文脈で正解が変わるため、文章の流れを読めるAIと相性がよい。Exnerは小さなモデルをCPUで動かすことで、手軽さと精度の両立を狙っている。\n## なぜ重要か\n- 国産の言語モデルを土台にした、身近で実用的なアプリの例\n- 入力した内容を外部に送らずにAIの助けを受けられる\n## 今後の注目点\n- GitHubでのソースコード公開(準備中とされる)\n- 変換精度の評価や対応環境の広がり",
+"dsrc": [
+{
+"title": "窓の杜 の投稿(X)",
+"url": "https://x.com/madonomori/status/2136389511261417975"
+},
+{
+"title": "窓の杜:無料日本語IME「Exner日本語入力」がリリース",
+"url": "https://forest.watch.impress.co.jp/docs/news/2168153.html"
+}
+],
+"url": "https://x.com/madonomori/status/2136389511261417975",
+"source": "窓の杜",
+"handle": "@madonomori",
 "views": ""
 },
 {
