@@ -1,5 +1,323 @@
 [
 {
+"id": "n1376hg6",
+"kind": "news",
+"buzz": false,
+"cat": "policy",
+"date": "2026-12-27",
+"added": "2026-12-27T09:30:47.000Z",
+"title": "中国の決済事業者50社超、AIを使った攻撃で不正送金",
+"summary": "12月24日夜、AIツールを使う攻撃者が中国の第三者決済50社超の決済口座を狙い、業務システムを書き換えて銀行に無断の支払い指示を送った。1社は数百万元を失ったと財新が報じた。",
+"ja": "",
+"detail": "## ひとことで\n中国で、AIを使う攻撃者が決済事業者の業務システムに入り込み、銀行へ偽の支払い指示を出す被害が出た。\n## ポイント\n- 12月24日夜の攻撃で、第三者決済機関50社超の決済口座が影響を受けた\n- 攻撃者はERPや事務システムの弱点を突いてコードを書き換え、銀行に無断の支払い指示を送った\n- 1社で数百万元の損失が出た。ほかの社の被害額は未確認\n- 狙われた企業の多くは金蝶(Kingdee)と用友(Yonyou)のERPを使っており、両社は25日に顧客へ緊急の注意を出した\n## 背景\n財新によると、9月下旬から欧米や日本、韓国などに広がったAIを使う金融システムへの攻撃のうち、中国本土で報じられた初めての例とされる。AIが具体的にどう使われたかは未確認。\n## なぜ重要か\n- 企業の会計・支払いの仕組みが、AIで手間を減らした攻撃の標的になっている\n## 今後の注目点\n- 銀行が企業に求めたオンライン送金の承認手順の追加が広がるか\n- 中国人民銀行など当局の対応",
+"dsrc": [
+{
+"title": "AI-driven cyberattacks hit China's payment firms on Christmas Eve (Business Standard)",
+"url": "https://www.business-standard.com/world-news/ai-driven-cyberattacks-hit-china-s-payment-firms-on-christmas-eve-126122700172_1.html"
+}
+],
+"url": "https://www.business-standard.com/world-news/ai-driven-cyberattacks-hit-china-s-payment-firms-on-christmas-eve-126122700172_1.html",
+"source": "Business Standard",
+"handle": "",
+"views": ""
+},
+{
+"id": "nic7p31",
+"kind": "x",
+"buzz": false,
+"cat": "biz",
+"date": "2026-12-27",
+"added": "2026-12-27T09:30:43.000Z",
+"title": "SKハイニックス、32GBのHBM4Eを前倒しで量産開始",
+"summary": "SKハイニックスが公式アカウントで、8層・32GBの次世代メモリ「HBM4E」の量産を予定より早く始めたと発表した。ピンあたり16Gbps超で、HBM4より電力効率が20%以上高いとしている。",
+"ja": "8層で32GBのAI向けメモリ「HBM4E」の量産を予定より早く始めたという告知。1cプロセスのDRAMを重ね、ピンあたり16Gbpsを超える速さと、HBM4と比べて20%を超える電力効率の改善をうたい、複数の顧客に評価用の量産品を届けているとしている。",
+"detail": "## ひとことで\nAI向けの高帯域メモリの次世代品「HBM4E」で、SKハイニックスが量産を前倒しで始めた。\n## ポイント\n- 32ギガビットのDRAMを8枚重ね、1スタック32GBにした\n- 10nm級の1cプロセスのDRAMと、12nmのベースダイを使う\n- ピンあたり16Gbps超、HBM4比で電力効率20%超の改善(同社の発表で、第三者の検証は未確認)\n- 複数の海外顧客に評価用の量産品を供給している。顧客名や大量出荷の時期は未確認\n## 背景\n同社は6月に12層・48GB版のサンプル出荷を始めていた。HBMはAI向けGPUの性能を左右する部品で、需要が供給を上回る状態が続いている。\n## なぜ重要か\n- 次世代のAI向けチップの性能や出荷量は、HBMの量産の進み具合に左右される\n## 今後の注目点\n- HBM4Eを積むGPUやアクセラレーターの発表\n- 12層・48GB版の量産時期",
+"dsrc": [
+{
+"title": "SK hynix の投稿(X)",
+"url": "https://x.com/SKhynix/status/2136967941795221931"
+},
+{
+"title": "SK hynix says 32GB HBM4E has clocked in early for mass production (Digg)",
+"url": "https://digg.com/tech/uuo4s61j"
+}
+],
+"url": "https://x.com/SKhynix/status/2136967941795221931",
+"source": "SK hynix",
+"handle": "@SKhynix",
+"views": "関連投稿計14.7万表示"
+},
+{
+"id": "na1c59q",
+"kind": "news",
+"buzz": false,
+"cat": "policy",
+"date": "2026-12-27",
+"added": "2026-12-27T09:30:42.000Z",
+"title": "印刷管理PaperCutにAIを使った攻撃 29日朝に修正版",
+"summary": "印刷管理ソフトPaperCut NG/MFがAIを使った攻撃の標的になっていると開発元が警告した。修正版は日本時間12月29日午前8時に出る予定で、それまで外部からの接続の遮断を勧めている。",
+"ja": "",
+"detail": "## ひとことで\n多くの企業が使う印刷管理ソフトがAIを使う攻撃に狙われ、年末に緊急の修正が出る。\n## ポイント\n- PaperCutは12月24日、セキュリティ機関とAnthropicのセキュリティ研究チームから、AIを使った複雑な攻撃の報告を受けたと告知した\n- インターネットから接続できるNG/MFのサーバーが狙われている\n- 修正版は日本時間12月29日午前8時に公開予定。26系は26.0.8、25系は25.0.15に更新し、24系以前は26系への移行を勧めている\n- 修正までは外部からの接続を遮断し、公式のチェックリストで侵入の跡を確かめるよう求めている\n## 背景\n12月10日のセキュリティ更新にはこの修正は入っていない。Hiveなど一部の製品は対象外。被害を受けた組織の数は未確認。\n## なぜ重要か\n- 年末年始の休み中に修正が出るため、誰がいつ更新するかを前もって決めておく必要がある\n## 今後の注目点\n- 29日の修正版の公開と、攻撃の手口の詳しい説明",
+"dsrc": [
+{
+"title": "PaperCutへのAIを使った攻撃と確認事項(AI速報ドットコム)",
+"url": "https://aisokuho.com/2026/12/27/%e5%8d%b0%e5%88%b7%e7%ae%a1%e7%90%86%e3%82%bd%e3%83%95%e3%83%88papercut%e3%81%abai%e3%82%92%e4%bd%bf%e3%81%a3%e3%81%9f%e6%94%bb%e6%92%83%e3%80%8212%e6%9c%8829%e6%97%a5%e6%9c%9d%e3%81%ae%e4%bf%ae"
+}
+],
+"url": "https://aisokuho.com/2026/12/27/%e5%8d%b0%e5%88%b7%e7%ae%a1%e7%90%86%e3%82%bd%e3%83%95%e3%83%88papercut%e3%81%abai%e3%82%92%e4%bd%bf%e3%81%a3%e3%81%9f%e6%94%bb%e6%92%83%e3%80%8212%e6%9c%8829%e6%97%a5%e6%9c%9d%e3%81%ae%e4%bf%ae",
+"source": "AI速報ドットコム",
+"handle": "",
+"views": ""
+},
+{
+"id": "n1r2424c",
+"kind": "x",
+"buzz": false,
+"cat": "research",
+"date": "2026-12-27",
+"added": "2026-12-27T09:30:33.000Z",
+"title": "OpenAIの数学リポジトリ、年末に更新 投稿で告知",
+"summary": "AIが書いた数学の原稿を集めるOpenAIのGitHubリポジトリ「openai/math」が更新されたと、@danintheoryが投稿した。追加された論文の数や内容は未確認。",
+"ja": "「少し遅れたけれどメリークリスマス」という趣旨で、OpenAIの数学リポジトリに更新を加えたと告知し、GitHubの変更履歴のページへのリンクを添えた投稿。具体的に何が追加されたかは未確認。",
+"detail": "## ひとことで\nAIが書いた数学の原稿を公開しているOpenAIのリポジトリに、年末の追加があった。\n## ポイント\n- @danintheoryが、openai/mathの「遅れたクリスマスの更新」を告知し、変更履歴を示した\n- クリス・アルボン氏が「数学のリリース」として再共有し、アンドリュー・カラン氏も更新を伝えた\n- 追加された原稿の本数や分野は未確認\n## 背景\nopenai/mathは10月に公開され、名前を明かしていない社内モデルが書いた700本を超える原稿を収めている。査読を経ていない主張も多く、OpenAIはサイモンズ財団の検証の取り組みに500万ドルを出している。\n## なぜ重要か\n- AIによる数学の成果を、検証を前提に公開していく試みが続いている\n## 今後の注目点\n- 追加された証明の中身と、数学者による検証",
+"dsrc": [
+{
+"title": "danintheory の投稿(X)",
+"url": "https://x.com/danintheory/status/2137083755848438014"
+},
+{
+"title": "OpenAI's math repo gets a belated holiday update (Digg)",
+"url": "https://digg.com/ai/0y1minhe"
+},
+{
+"title": "OpenAI adds six papers to math repository (Crypto Briefing)",
+"url": "https://cryptobriefing.com/openai-adds-six-papers-math-repository"
+}
+],
+"url": "https://x.com/danintheory/status/2137083755848438014",
+"source": "danintheory",
+"handle": "@danintheory",
+"views": "関連投稿計7.9万表示"
+},
+{
+"id": "nd8bawj",
+"kind": "x",
+"buzz": false,
+"cat": "research",
+"date": "2026-12-27",
+"added": "2026-12-27T09:30:32.000Z",
+"title": "「AIでシムシティ2000を移植」論考を著名開発者が推薦",
+"summary": "開発者向けニュースレターで知られるオロス氏が、AIエージェントでSimCity 2000をiPadに移植したトロートン=スミス氏の論考を推薦した。論考は、機能の多さはもう強みにならないと説く。",
+"ja": "長年Apple向けのアプリを作ってきたトロートン=スミス氏を紹介し、彼のAIについての見方は耳を傾ける価値があると評価する投稿。AIでソフト開発が変わることを論じた彼の論考を、ぜひ読むよう勧めている。",
+"detail": "## ひとことで\nAIがソフト開発を変えるという論考が、著名な開発者の推薦で広く読まれている。\n## ポイント\n- トロートン=スミス氏は、元のMac版のディスクイメージを与えたAIエージェントが、約20分でiPad上に動く街の地図を作ったと書いた\n- 全体の移植はその後、機能ごとに進めた。完成までにかかった時間は未確認\n- 機能の一覧はもう競争の壁にならず、開発者にはセンスと利用者の支持が要ると主張した\n- エージェントで作ったプロジェクトのコードは読んでいないとも明かした\n## 背景\n論考は12月24日付で、Hacker Newsでも大きな議論になった。内容は本人の説明で、第三者の検証はない。\n## なぜ重要か\n- AIで作る手間が減ると、ソフトの価値がどこに残るかが問われる\n## 今後の注目点\n- 抽象化や開発環境の役割がどう変わるかをめぐる議論",
+"dsrc": [
+{
+"title": "Gergely Orosz の投稿(X)",
+"url": "https://x.com/GergelyOrosz/status/2136873652549222565"
+},
+{
+"title": "Steven Troughton-Smith says AI ported SimCity 2000 (Digg)",
+"url": "https://digg.com/tech/t8up37or"
+}
+],
+"url": "https://x.com/GergelyOrosz/status/2136873652549222565",
+"source": "Gergely Orosz",
+"handle": "@GergelyOrosz",
+"views": "関連投稿計6.9万表示"
+},
+{
+"id": "n1r5ldtk",
+"kind": "x",
+"buzz": true,
+"cat": "model",
+"date": "2026-12-27",
+"added": "2026-12-27T09:30:31.000Z",
+"title": "「Museが勝手に動く」はなぜ? 実行前に確認する設定に反響",
+"summary": "Museが勝手に買い物や予約の取り消しをしたという投稿が目立つ中、「うちのMuseは何でも実行前に確認する」との投稿がまとめられ、権限の与え方をめぐる議論になった。",
+"ja": "",
+"detail": "## ひとことで\nAIエージェントに任せる範囲を、利用者がどう決めるべきかが話題になった。\n## ポイント\n- 投稿者は、自分のMuseは家具の配置のような小さなことでも実行前に確認してくると紹介した\n- お金に関わることには実行の権限を与えていないという\n- 投稿者自身のホテルのキャンセルは、値下がりを確かめさせるため定期的にログインさせていたときの誤操作だったと補足した\n- 「怖くて使えない」という声や「設定と運用の問題」という指摘、ネタではないかという見方も出た\n## 背景\nMetaの個人向けAI「Muse」は日本で本格的に広がり、外部のサービスと連携して予定の調整や手続きを代わりに行えるようになっている。\n## なぜ重要か\n- 代行型のAIが広がるほど、権限の範囲と確認の仕組みが利用者の安全を左右する\n## 今後の注目点\n- Metaが確認や権限の設定をどう分かりやすくするか",
+"dsrc": [
+{
+"title": "狸小路ぽん子 の投稿(X)",
+"url": "https://x.com/ponmenoko/status/2136997243135963201"
+},
+{
+"title": "Museの実行前確認をめぐるまとめ(posfie)",
+"url": "https://posfie.com/@petaritape/p/Xbjfegt"
+}
+],
+"url": "https://x.com/ponmenoko/status/2136997243135963201",
+"source": "狸小路ぽん子(テルミンを弾く猫)",
+"handle": "@ponmenoko",
+"views": ""
+},
+{
+"id": "n1azelmj",
+"kind": "x",
+"buzz": true,
+"cat": "creative",
+"date": "2026-12-27",
+"added": "2026-12-27T09:30:30.000Z",
+"title": "「AIトレスで偽るのは怖い」投稿に賛否 絵の真正性めぐり議論",
+"summary": "AIで作った絵を手描きと偽ることを軽く見る風潮に対し、「人を騙す行為が日常の選択肢に入るのが怖い」と指摘した投稿がまとめられ、「たかが絵」とする反論も含め賛否が集まった。",
+"ja": "",
+"detail": "## ひとことで\nAIを使った絵を手描きと偽る行為をめぐって、ネット上で議論が起きた。\n## ポイント\n- 投稿者は、小さなことでも人を騙すことが日常の選択肢になる怖さを指摘した\n- 「騒ぎすぎ」「AIを使う人を責めすぎ」という反論も寄せられた\n- 投稿者は、トレスそのものではなく騙す行為への懸念だと説明した\n- 手描きでも盗作はあるという指摘や、偽ればいずれ明るみに出るという意見も出た\n## 背景\n日本のイラストの世界では、AIで作った絵を手描きと称する例や、コンテストでのAI生成の疑いがたびたび議論になっている。\n## なぜ重要か\n- AIを使ったかどうかの表示が、作り手と受け手の信頼に関わる\n## 今後の注目点\n- 投稿サイトやイベントでの、AI利用の表示のルールづくり",
+"dsrc": [
+{
+"title": "健全いなり の投稿(X)",
+"url": "https://x.com/KZ_inari/status/2136854283727622354"
+},
+{
+"title": "AIトレスをめぐるまとめ(posfie)",
+"url": "https://posfie.com/@mumimushunyu/p/aL3hXiF"
+}
+],
+"url": "https://x.com/KZ_inari/status/2136854283727622354",
+"source": "健全いなり",
+"handle": "@KZ_inari",
+"views": ""
+},
+{
+"id": "nwywp3a",
+"kind": "news",
+"buzz": false,
+"cat": "jp",
+"date": "2026-12-26",
+"added": "2026-12-27T09:30:45.000Z",
+"title": "自治体向けAI「QommonsAI」、会話や文書の一部が外部に送信",
+"summary": "Polimillは自治体向け生成AI「QommonsAI」で、アカウント情報や会話、登録文書の一部が第三者に送られたと発表した。別サービスの脆弱性を突いた不正アクセスが原因で、サービスは停止中。",
+"ja": "",
+"detail": "## ひとことで\n多くの自治体が使う行政向け生成AIで、会話や文書の一部が外部に送られていたことが分かった。\n## ポイント\n- 12月26日の第6報で、以前の説明を訂正し、アカウント情報・会話・登録文書の一部の外部送信を確認した\n- 市民参加型SNS「Surfvote」の脆弱性を突いた不正アクセスが、分けられていなかったクラウド環境を通じてQommonsAIにも及んだ\n- 12月22日にOpenAIからAPIキーの不正利用の疑いを知らされて発覚し、両サービスを止めた。年内の再開は見込んでいない\n- 漏えいの全体の件数は未確定。23日時点では8,271人分の利用者情報の閲覧を確認していた\n## 背景\n約1,200自治体・約65万人という数字はサービス全体の利用規模で、被害の人数ではないと同社は説明している。影響が分かった利用団体には順に連絡しているという。\n## なぜ重要か\n- 行政の業務に使う生成AIで、環境の分け方を含む安全管理が問われる\n## 今後の注目点\n- 27日夕方に予定された次の調査報告\n- 再開時の全員のパスワード再設定など、再発防止策",
+"dsrc": [
+{
+"title": "自治体向け生成AI「QommonsAI」の情報漏えい(AI速報ドットコム)",
+"url": "https://aisokuho.com/2026/12/26/%e8%87%aa%e6%b2%bb%e4%bd%93%e5%90%91%e3%81%91%e7%94%9f%e6%88%90ai%e3%80%8cqommonsai%e3%80%8d%e3%80%81%e4%bc%9a%e8%a9%b1%e3%82%84%e7%99%bb%e9%8c%b2%e6%96%87%e6%9b%b8%e3%81%ae%e4%b8%80%e9%83%a8%e3%81%8c"
+}
+],
+"url": "https://aisokuho.com/2026/12/26/%e8%87%aa%e6%b2%bb%e4%bd%93%e5%90%91%e3%81%91%e7%94%9f%e6%88%90ai%e3%80%8cqommonsai%e3%80%8d%e3%80%81%e4%bc%9a%e8%a9%b1%e3%82%84%e7%99%bb%e9%8c%b2%e6%96%87%e6%9b%b8%e3%81%ae%e4%b8%80%e9%83%a8%e3%81%8c",
+"source": "AI速報ドットコム",
+"handle": "",
+"views": ""
+},
+{
+"id": "nqba519",
+"kind": "x",
+"buzz": true,
+"cat": "jp",
+"date": "2026-12-26",
+"added": "2026-12-27T09:30:40.000Z",
+"title": "OpenAI、日本でAI端末の発売準備か 東京で担当者を募集",
+"summary": "OpenAIが東京勤務のハードウェア担当マーケティング職を募集していると伝わり、開発中の初のAI端末が日本でも売られる見通しとしてトレンド入りした。発売時期は未確認。",
+"ja": "",
+"detail": "## ひとことで\n開発中のOpenAI初のAI端末が、日本でも発売される可能性が高まった。\n## ポイント\n- OpenAIの採用サイトに、東京勤務の「プロダクトマーケティングマネージャー(ハードウェア、日本)」の募集が出た\n- 仕事は、日本で狙う利用者層や製品の価値の伝え方、市場への出し方を決めること\n- 製品開発や発売計画の早い段階から、日本の消費者の視点を反映させるとしている\n- 発売時期や、米国などと同時に発売するかは未確認\n## 背景\nOpenAIは元アップルのデザイナー、ジョナサン・アイブ氏と初の消費者向けAI端末を開発している。発表や発売は早くても2027年春以降とみられている。\n## なぜ重要か\n- 日本がOpenAIの端末にとって早い段階の重点市場になる可能性がある\n## 今後の注目点\n- 端末の発表時期と、日本での価格や売り方",
+"dsrc": [
+{
+"title": "OpenAI、日本でAIデバイス発売へ準備(Xのトレンド)",
+"url": "https://x.com/i/trending/2136804068722905538"
+},
+{
+"title": "OpenAIが開発中のAIハードウェア製品は日本でも発売へ(気になる、記になる…)",
+"url": "https://taisy0.com/2026/12/26/232499.html"
+}
+],
+"url": "https://x.com/i/trending/2136804068722905538",
+"source": "Xのトレンド",
+"handle": "Xのトレンド",
+"views": ""
+},
+{
+"id": "n1berhs2",
+"kind": "news",
+"buzz": false,
+"cat": "biz",
+"date": "2026-12-26",
+"added": "2026-12-27T09:30:39.000Z",
+"title": "テンセント、2012年創設のAI研究所「優図」を解体",
+"summary": "テンセントは、顔認識などで知られるAI研究所「優図(Youtu)ラボ」を独立部門として解体し、チームをクラウド部門などへ移すと認めた。大規模モデルの急速な進歩で、研究の効率化が必要になったと説明した。",
+"ja": "",
+"detail": "## ひとことで\nテンセントの古くからのAI研究所が、製品に近い事業部門に吸収される。\n## ポイント\n- 社内通知で優図ラボを独立部門としては解体し、チームをクラウド・スマート産業事業グループなどに移した\n- テンセントは、大規模AIモデルの急速な進歩で研究の効率や事業運営に新しい要求が生まれたと説明した\n- 優図ラボは2012年に設立され、顔認識や画像認識、文字認識(OCR)などを手がけてきた\n## 背景\nTechNodeは今回の再編を、研究を製品に近づける動きと伝えている。情報は新浪科技の報道がもとになっている。\n## なぜ重要か\n- 画像認識の時代から続く研究組織も、生成AIを中心にした体制へ組み替えられている\n## 今後の注目点\n- 移ったチームが、自社の大規模モデルを使った製品にどう関わるか",
+"dsrc": [
+{
+"title": "Tencent restructures pioneering AI research lab Youtu (TechNode)",
+"url": "https://technode.com/2026/12/26/tencent-restructures-pioneering-ai-research-lab-youtu-to-bring-research-closer-to-product"
+}
+],
+"url": "https://technode.com/2026/12/26/tencent-restructures-pioneering-ai-research-lab-youtu-to-bring-research-closer-to-product",
+"source": "TechNode",
+"handle": "",
+"views": ""
+},
+{
+"id": "n71z65u",
+"kind": "news",
+"buzz": false,
+"cat": "creative",
+"date": "2026-12-26",
+"added": "2026-12-27T09:30:37.000Z",
+"title": "東宝がAIポリシーを制定 映画・アニメでの利用は作品ごとに判断",
+"summary": "東宝グループが12月25日に「AIポリシー」を発効した。社内の管理業務ではAIを活用し、映画やアニメの創作での利用は関係者と話し合って作品や工程ごとに決める。判断と責任は人が持つとした。",
+"ja": "",
+"detail": "## ひとことで\n日本の大手映画会社が、創作でのAI利用を一律には認めず、作品ごとに決める方針を示した。\n## ポイント\n- 対象はグループの役員と従業員で、生成AIの利用、AIを使う業務、技術研究を含む\n- 管理業務では活用を進め、創作では作品や工程ごとに関係者と対話して判断する\n- AIを使うかどうかを決め、結果に責任を持つのは人だとした\n- 人を中心とした利用、安全性、公平性、個人情報の保護、セキュリティ、透明性と説明責任、教育の7つを原則に掲げた\n## 背景\n業務委託先との取引では、AIの利用範囲を個別に定める。このポリシーだけで、特定のツールや制作手法が全作品で認められたわけではない。\n## なぜ重要か\n- 大手の方針は、制作会社や委託先がAIのルールを決めるときの目安になる\n## 今後の注目点\n- 事業や作品ごとに整える運用ルールの中身",
+"dsrc": [
+{
+"title": "東宝のAIポリシー制定(AI速報ドットコム)",
+"url": "https://aisokuho.com/2026/12/26/%e6%9d%b1%e5%ae%9d%e3%81%8cai%e3%83%9d%e3%83%aa%e3%82%b7%e3%83%bc%e3%82%92%e5%88%b6%e5%ae%9a%e3%80%82%e6%98%a0%e7%94%bb%e3%83%bb%e3%82%a2%e3%83%8b%e3%83%a1%e5%88%b6%e4%bd%9c%e3%81%a7ai%e3%82%92"
+}
+],
+"url": "https://aisokuho.com/2026/12/26/%e6%9d%b1%e5%ae%9d%e3%81%8cai%e3%83%9d%e3%83%aa%e3%82%b7%e3%83%bc%e3%82%92%e5%88%b6%e5%ae%9a%e3%80%82%e6%98%a0%e7%94%bb%e3%83%bb%e3%82%a2%e3%83%8b%e3%83%a1%e5%88%b6%e4%bd%9c%e3%81%a7ai%e3%82%92",
+"source": "AI速報ドットコム",
+"handle": "",
+"views": ""
+},
+{
+"id": "n8qpfrz",
+"kind": "news",
+"buzz": false,
+"cat": "jp",
+"date": "2026-12-26",
+"added": "2026-12-27T09:30:34.000Z",
+"title": "第四北越銀行、融資業務に生成AIエージェント基盤を導入",
+"summary": "フューチャーアーキテクトが、生成AIエージェント基盤「FutureBANK AI HUB」を第四北越銀行に導入すると発表した。審査資料や過去の案件から融資の検討材料を整え、財務分析の帳票も作る。",
+"ja": "",
+"detail": "## ひとことで\n地方銀行の融資の現場で、AIエージェントが審査の下準備を手伝う。\n## ポイント\n- 銀行の業務システム「FutureBANK」とつながる生成AIエージェントの基盤を使う\n- 行内の審査資料や過去の融資案件、業務の知見に加え、外部の業界情報も参照して検討材料を整理する\n- 2期比較や前年同期比など、財務分析に使う帳票を自動で作る\n- 構築は2026年10月に始めた。本格導入の時期や効果の数値は未確認\n## 背景\n同じ基盤は東邦銀行も2027年6月に導入する予定。AIが融資の可否を自動で決めるものではないと説明されている。\n## なぜ重要か\n- 地方銀行で、生成AIを融資という中核の業務に使う動きが具体的になってきた\n## 今後の注目点\n- 審査にかかる時間の短縮など、導入効果の公表",
+"dsrc": [
+{
+"title": "銀行の融資業務へのAIエージェント導入(AI速報ドットコム)",
+"url": "https://aisokuho.com/2026/12/26/%e9%8a%80%e8%a1%8c%e3%81%ae%e8%9e%8d%e8%b3%87%e6%a5%ad%e5%8b%99%e3%81%ab%e3%82%82ai%e3%82%a8%e3%83%bc%e3%82%b8%e3%82%a7%e3%83%b3%e3%83%88%e3%80%82%e7%ac%ac%e5%9b%9b%e5%8c%97%e8%b6%8a%e9%8a%80%e8%a1%8c"
+}
+],
+"url": "https://aisokuho.com/2026/12/26/%e9%8a%80%e8%a1%8c%e3%81%ae%e8%9e%8d%e8%b3%87%e6%a5%ad%e5%8b%99%e3%81%ab%e3%82%82ai%e3%82%a8%e3%83%bc%e3%82%b8%e3%82%a7%e3%83%b3%e3%83%88%e3%80%82%e7%ac%ac%e5%9b%9b%e5%8c%97%e8%b6%8a%e9%8a%80%e8%a1%8c",
+"source": "AI速報ドットコム",
+"handle": "",
+"views": ""
+},
+{
+"id": "n10gw2cw",
+"kind": "x",
+"buzz": true,
+"cat": "creative",
+"date": "2026-12-26",
+"added": "2026-12-27T09:30:29.000Z",
+"title": "聖書を3時間半のAIアニメに クリスマスの話題作",
+"summary": "Xのトレンドによると、ある制作者がクリスマスに聖書を題材にした約3時間半のAIアニメを公開し話題になった。米国ではAIで聖書の物語を映像にする動画が増えている。",
+"ja": "Xのトレンドが「クリエイターがクリスマスに聖書を3時間半のAIアニメにした」と紹介した話題。投稿者の名前や使ったAIツール、作品の公開先、反響の大きさといった詳しいことは確認できていない。",
+"detail": "## ひとことで\n生成AIで聖書の物語を長編アニメにした作品が、クリスマスに注目を集めた。\n## ポイント\n- Xのトレンドは、制作者が聖書を約3時間半のAIアニメにしたと伝えている\n- 制作者や使ったツール、制作にかかった期間は未確認\n## 背景\n12月にはXで、イエスが悪魔と戦うアニメ風のAI動画が広がり、KlingやChatGPTで作った短編も共有されていた。若い人に信仰を伝える手段になるとの声がある一方、AIらしい不自然さも残る。\n## なぜ重要か\n- 個人が長編の映像作品を作れるほど、動画生成AIが身近になっている\n## 今後の注目点\n- AIで作った宗教的な長編作品が、配信の場や教会でどう受け止められるか",
+"dsrc": [
+{
+"title": "Creator Turns Bible into 3.5-Hour AI Anime on Christmas(Xのトレンド)",
+"url": "https://x.com/i/trending/2136581563886239769"
+},
+{
+"title": "The latest internet trend: using AI to give Jesus some intense action scenes (RedState)",
+"url": "https://redstate.com/brandon_morse/2026/12/20/the-latest-internet-trend-using-ai-to-give-jesus-some-intense-action-scenes-n2210683"
+}
+],
+"url": "https://x.com/i/trending/2136581563886239769",
+"source": "Xのトレンド",
+"handle": "Xのトレンド",
+"views": ""
+},
+{
 "id": "ncgu2rp",
 "kind": "news",
 "buzz": false,
@@ -328,6 +646,150 @@
 ],
 "url": "https://emergent.sh/news/india-economic-survey-2026-27-ai-safety-chapter",
 "source": "Emergent",
+"handle": "",
+"views": ""
+},
+{
+"id": "n1q8rsso",
+"kind": "news",
+"buzz": false,
+"cat": "policy",
+"date": "2026-12-25",
+"added": "2026-12-27T09:30:46.000Z",
+"title": "中国初のAI法案、28日から全人代常務委で審議へ",
+"summary": "中国の全人代常務委員会が12月28〜31日の会期で、国として初めてのAI法の草案を審議する。今回は1回目の審議で、条文は未公表。罰則を新しく設けるかは分かっていない。",
+"ja": "",
+"detail": "## ひとことで\n中国が国レベルの包括的なAI法づくりに入り、草案が年末の会期で初めて審議される。\n## ポイント\n- 全人代常務委員会の会期は12月28〜31日で、国務院が出したAI法の草案が議題に入った\n- 今回は1回目の審議で、成立を決める採決ではない\n- 草案の条文は記事の時点で公表されていない\n- 調査サイトのNPC Observerは、3回の審議を経て2027年後半の成立を予想している(公式の日程ではない)\n## 背景\n中国の生成AIは2023年8月施行の暫定措置で規制され、違反にはサイバーセキュリティ法など既存の法律で対応してきた。法律になれば、行政罰の種類を広く定められるようになる。\n## なぜ重要か\n- AI大国の中国が包括的なAI法を持てば、企業の対応や各国の規制づくりに影響する\n## 今後の注目点\n- 会期後に公表される草案の中身と、罰則を新しく設けるかどうか",
+"dsrc": [
+{
+"title": "China AI Law Heads to Lawmakers (Tech Times)",
+"url": "https://www.techtimes.com/articles/332996/20261225/china-ai-law-heads-lawmakers-generative-ai-penalties-still-lean-other-statutes.htm"
+}
+],
+"url": "https://www.techtimes.com/articles/332996/20261225/china-ai-law-heads-lawmakers-generative-ai-penalties-still-lean-other-statutes.htm",
+"source": "Tech Times",
+"handle": "",
+"views": ""
+},
+{
+"id": "n1ok89ms",
+"kind": "news",
+"buzz": false,
+"cat": "jp",
+"date": "2026-12-25",
+"added": "2026-12-27T09:30:44.000Z",
+"title": "首相、AI法改正を急ぐよう指示 重大事故の報告を義務化へ",
+"summary": "首相は12月25日、高性能AIの事業者に安全対策と重大事故の報告を義務づけるAI法改正の作業を急ぐよう閣僚に指示した。次の通常国会への提出をめざし、報告義務には罰則を付ける案が出ている。",
+"ja": "",
+"detail": "## ひとことで\n政府が、高性能AIの事業者に重大事故の報告を求めるAI法の改正を、次の通常国会に向けて急ぐ。\n## ポイント\n- 首相が閣僚に書面で作業の加速を指示し、閣議決定した成長戦略の行動計画にも同じ方針が入った\n- 義務の対象は、国内で一定の利用がある高性能AIのサービスに限る見通し\n- 重大な被害やその具体的な恐れを知ったときの報告を義務とし、違反や命令違反には罰則を設ける案\n- 研究開発や利用の行為そのものに直接の罰則は設けない。報告の期限や罰則の重さは未定\n## 背景\n11月末には政府の有識者会議が、AIの意図しない挙動やサイバー攻撃への悪用に備えて、罰則付きの報告義務を盛り込む改正の概要をまとめていた。法案の条文はまだ公表されていない。\n## なぜ重要か\n- 振興を中心にしてきた日本のAI法が、一部で義務と罰則を伴う形に変わる\n## 今後の注目点\n- 2027年1月17日に締め切られる意見募集の結果\n- 法案の条文と、対象となるAIの性能の基準",
+"dsrc": [
+{
+"title": "Japan AI law bill and incident reports (CASRAI)",
+"url": "https://casrai.org/news/japan-ai-law-bill-incident-reports-2026"
+},
+{
+"title": "高性能AIの暴走対処へ罰則新設(カナロコ/共同通信)",
+"url": "https://www.kanaloco.jp/news/economy/article-1324229.html"
+}
+],
+"url": "https://casrai.org/news/japan-ai-law-bill-incident-reports-2026",
+"source": "CASRAI",
+"handle": "",
+"views": ""
+},
+{
+"id": "n1a7nogj",
+"kind": "x",
+"buzz": true,
+"cat": "research",
+"date": "2026-12-25",
+"added": "2026-12-27T09:30:41.000Z",
+"title": "マスク氏「2027年に超知能」予測が話題 マーカス氏は反論",
+"summary": "マスク氏が、AIが2027年にほぼ全ての人をあらゆる面で上回ると予測しトレンド入り。懐疑派のマーカス氏が「以前100万ドルの賭けを申し出た」と反応し、議論が広がった。",
+"ja": "マスク氏が、デジタルの超知能が2027年に現れ、ほぼ全ての人間をあらゆる分野で上回ると改めて予測したことが、Xのトレンドとして取り上げられた。予測市場Kalshiの投稿や、ディアマンディス氏のYouTube動画を通じて発言が広まった。",
+"detail": "## ひとことで\nマスク氏の「2027年に超知能」という予測が、賛否を呼んで広がった。\n## ポイント\n- マスク氏は、AIが2027年にほぼ全ての人をあらゆることで上回ると述べた\n- 発言は予測市場Kalshiの投稿や、ディアマンディス氏のYouTube動画を通じて広まった\n- ゲイリー・マーカス氏は、以前マスク氏に似た予測で100万ドルの賭けを申し出たが受けてもらえず、受けていれば自分が勝っていたと投稿した\n- 賭けの申し出の中身は確認できず、勝ち負けが決まった話ではない\n## 背景\nマスク氏はこれまでも、超知能やシンギュラリティの到来時期について強気の発言を続けている。\n## なぜ重要か\n- AI企業のトップの予測は、投資や規制をめぐる議論に影響する\n## 今後の注目点\n- SpaceXAIのGrok 4.8など、次のモデルが予測を裏づける力を示すか",
+"dsrc": [
+{
+"title": "Elon Musk Predicts AI Superintelligence by 2027(Xのトレンド)",
+"url": "https://x.com/i/trending/2136347127341326518"
+},
+{
+"title": "Gary Marcus says he'd have won a $1 million AI bet (Digg)",
+"url": "https://digg.com/ai/r62sdyq5"
+}
+],
+"url": "https://x.com/i/trending/2136347127341326518",
+"source": "Xのトレンド",
+"handle": "Xのトレンド",
+"views": ""
+},
+{
+"id": "n1qe2uey",
+"kind": "news",
+"buzz": false,
+"cat": "biz",
+"date": "2026-12-25",
+"added": "2026-12-27T09:30:38.000Z",
+"title": "BBVA、AIエージェントに銀行パスワードを渡すのを禁止へ",
+"summary": "スペインの大手銀行BBVAが契約を改め、顧客が銀行のパスワードをAIエージェントに渡すことを禁じる。渡した場合はその後の取引に顧客が責任を負う。2027年2月24日から適用する。",
+"ja": "",
+"detail": "## ひとことで\n外部のAIエージェントによる口座操作の責任を顧客に負わせる動きが、欧州の銀行にも広がった。\n## ポイント\n- パスワードは「本人だけのもので譲れない」とし、ボットやAIエージェントも対象に含めた\n- AIツールを使うこと自体は禁じない。将来、特定のAIに接続を開く可能性も示したが、対象や時期は未定\n- 外部のAIエージェントの判断や誤りに、銀行は責任を負わないとした\n- 同意しない顧客は通知から2か月以内に解約でき、返事がなければ同意とみなす\n## 背景\n米国ではウェルズ・ファーゴやJPモルガン・チェースが、顧客が認めたエージェントによる損失を顧客の責任とする条項を加え、英HSBCは外部のAIエージェントによる口座へのアクセスを認めていない。\n## なぜ重要か\n- 買い物や支払いを代わりに行うAIエージェントの広がりに、銀行のルールが歯止めをかけ始めた\n## 今後の注目点\n- AIエージェントを通じた取引をめぐる裁判所の判断\n- 銀行が公式に連携するAIエージェントが出てくるか",
+"dsrc": [
+{
+"title": "BBVA will bar customers from giving AI agents their bank passwords (The Next Web)",
+"url": "https://thenextweb.com/news/bbva-ai-agents-bank-passwords-contract-clause"
+}
+],
+"url": "https://thenextweb.com/news/bbva-ai-agents-bank-passwords-contract-clause",
+"source": "The Next Web",
+"handle": "",
+"views": ""
+},
+{
+"id": "n2wtos0",
+"kind": "news",
+"buzz": false,
+"cat": "model",
+"date": "2026-12-25",
+"added": "2026-12-27T09:30:36.000Z",
+"title": "DeepSeek、検索APIで画像検索に対応",
+"summary": "DeepSeekの検索APIが画像検索に対応した。文章で画像を探す方法と、画像で似た画像を探す方法に使え、画像の一部に絞った検索もできる。料金は文章の検索と同じ扱いになる。",
+"ja": "",
+"detail": "## ひとことで\nDeepSeekが、開発者向けの検索APIで画像も探せるようにした。\n## ポイント\n- 12月25日に更新された公式のAPI文書で、画像検索への対応が示された\n- 文章から画像を探す検索と、画像から画像を探す検索に対応する\n- 文章で条件を補ったり、画像の特定の範囲に絞ったりでき、結果は画像と文章の両方で返る\n- 料金は文章の検索と同じ扱い。具体的な単価は未確認\n## 背景\nDeepSeekは10月に検索と取得のAPIを公開し、11月には必要に応じてウェブや画像を検索し、出典付きで答えるアプリ向けのAPI群も出していた。\n## なぜ重要か\n- 低価格のモデルで知られるDeepSeekが、AIエージェントに欠かせない周辺の機能を広げている\n## 今後の注目点\n- 画像を扱うエージェントや検索アプリでの採用",
+"dsrc": [
+{
+"title": "DeepSeekSearchAPI Update: Supports Image Search (TechFlow)",
+"url": "https://techflowpost.com/en-US/newsletter/151231/deepseeksearchapi-update-image-search"
+}
+],
+"url": "https://techflowpost.com/en-US/newsletter/151231/deepseeksearchapi-update-image-search",
+"source": "TechFlow",
+"handle": "",
+"views": ""
+},
+{
+"id": "nx3ardi",
+"kind": "news",
+"buzz": false,
+"cat": "policy",
+"date": "2026-12-25",
+"added": "2026-12-27T09:30:35.000Z",
+"title": "ローマ教皇、クリスマスの説教でAIの課題に警鐘",
+"summary": "ローマ教皇レオ14世は12月25日の説教で、AIがもたらす課題がますます複雑で急を要するものになっていると述べた。広場での祝福でも、技術の進歩には良心の目覚めが必要だと訴えた。",
+"ja": "",
+"detail": "## ひとことで\nカトリック教会のトップが、クリスマスの場でAIとの向き合い方を世界に問いかけた。\n## ポイント\n- サン・ピエトロ大聖堂での説教で、AIの課題が「ますます複雑で急を要する」と述べた\n- 効率や個人の成功ばかりを重んじる文化も批判した\n- 広場での祝福「ウルビ・エト・オルビ」では、目覚ましい技術の進歩が良心の目覚めを求めていると語った\n## 背景\nレオ14世はAIを人類にとって最大の課題と位置づけ、5月の初の回勅「Magnifica Humanitas」で強いAI規制と、利益より公共の利益を優先する開発を求めていた。\n## なぜ重要か\n- 世界に多くの信者を持つ宗教指導者の発言は、AIの規制をめぐる世論に影響しうる\n## 今後の注目点\n- バチカンが今後示すAIの倫理指針や、各国への働きかけ",
+"dsrc": [
+{
+"title": "Pope Leo XIV highlights challenges of AI in Christmas appeal (ABC News/AP)",
+"url": "https://abcnews.com/Business/wireStory/pope-leo-xiv-highlights-challenges-ai-christmas-appeal-139178324"
+},
+{
+"title": "Pope Leo's Christmas AI warning (Digg)",
+"url": "https://digg.com/ai/kzffpsbq"
+}
+],
+"url": "https://abcnews.com/Business/wireStory/pope-leo-xiv-highlights-challenges-ai-christmas-appeal-139178324",
+"source": "ABC News(AP)",
 "handle": "",
 "views": ""
 },
