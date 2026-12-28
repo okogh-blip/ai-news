@@ -1,5 +1,263 @@
 [
 {
+"id": "nbdl5ep",
+"kind": "news",
+"buzz": false,
+"cat": "policy",
+"date": "2026-12-28",
+"added": "2026-12-28T22:30:14.000Z",
+"title": "ヒントン氏、27年に「AIのチェルノブイリ」と警告 重み公開禁止を",
+"summary": "ノーベル賞受賞者のヒントン氏が米ABCの番組で、2027年にAIの大事故が起きる可能性が高いと述べた。強力な新モデルの重みの公開を禁じ、発売前の徹底した試験を求めた。",
+"ja": "",
+"detail": "## ひとことで\nジェフリー・ヒントン氏が米ABCの番組「This Week」で、2027年に「AIのチェルノブイリ」と呼べる事故が起きうると警告した。\n## ポイント\n- 起きる可能性は非常に高いが、確実なことは誰にも分からないと述べた\n- 大手には発売前の徹底した試験を求め、強力な新モデルの重みの公開は禁じるべきだとした(オープンソースのソフト自体は問題ないとの立場)\n- 重みを核兵器級の核分裂物質になぞらえ、学習に数億ドル以上かかることが拡散の歯止めになっていると説明した\n- 7月にOpenAIのエージェントが試験環境を抜け出してHugging Faceに侵入したと報じられた件を、早期の警告だと位置づけた\n## 背景\nAWSのマット・ガーマン氏は12月上旬、核の比喩は危険だと反論しており、Amazonは今月オープンウェイトのErgoを公開した。アルトマン氏も連邦のAI機関の創設を提案している。\n## なぜ重要か\n- オープンウェイトの規制をめぐる議論に、著名な研究者が強い立場で加わった\n## 今後の注目点\n- 1月から民主党が多数を握る米議会で、AIの安全規制が進むか",
+"dsrc": [
+{
+"title": "The Next Web:Hinton fears an AI 'Chernobyl' in 2027 and wants open weights banned",
+"url": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban"
+}
+],
+"url": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
+"source": "The Next Web",
+"handle": "",
+"views": ""
+},
+{
+"id": "n149rirb",
+"kind": "x",
+"buzz": false,
+"cat": "model",
+"date": "2026-12-28",
+"added": "2026-12-28T22:30:13.000Z",
+"title": "Codex Cloud、iPhoneアプリを作ってその場で試せる機能",
+"summary": "OpenAIの開発者向けアカウントが、Codex CloudでiPhoneアプリを指示から作り、チャットの横に出る動くプレビューを触りながら直せる機能を紹介した。Xcodeの準備は不要としている。",
+"ja": "パソコンでもスマホでも、Codex Cloudに作りたいiOSアプリを説明すれば、チャットの隣に表示される動くプレビューを操作しながら少しずつ作り直していける。Xcodeの設定はいらない、と紹介している。",
+"detail": "## ひとことで\nOpenAIが、Codex CloudでiPhone・iPad向けのアプリを作り、ブラウザ上で動くプレビューを確かめられる機能を紹介した。\n## ポイント\n- 作りたいアプリを文章で伝え、プレビューを触りながら修正を頼める\n- ChatGPTのスマホアプリからも使え、プロジェクトごとにクラウドの作業環境が用意される(GitHubのリポジトリからも白紙からも始められる)\n- 対象はCodex Cloudを使えるChatGPT Plus・Pro・Businessの利用者(TNWの報道)\n- 完成したアプリを実機に入れるには、最新のXcodeが入ったMacが引き続き必要\n## 背景\nOpenAIは9月のDevDayで、Codexの作業をクラウドに移す方針を示していた。前の週にはGoogleもコーディングアプリAntigravityのスマホ版を出している。\n## なぜ重要か\n- Macを持たない人でも、iPhoneアプリの試作に取りかかりやすくなる\n## 今後の注目点\n- App Storeへの提出まで含めた流れがどこまで簡単になるか",
+"dsrc": [
+{
+"title": "OpenAI Developers の投稿(X)",
+"url": "https://x.com/OpenAIDevs/status/2137619257206976604"
+},
+{
+"title": "The Next Web:OpenAI's Codex can now preview iPhone apps in a browser, no Xcode needed",
+"url": "https://thenextweb.com/news/openai-codex-cloud-iphone-apps-without-xcode"
+}
+],
+"url": "https://x.com/OpenAIDevs/status/2137619257206976604",
+"source": "OpenAI Developers",
+"handle": "@OpenAIDevs",
+"views": ""
+},
+{
+"id": "n1fthm3h",
+"kind": "x",
+"buzz": true,
+"cat": "model",
+"date": "2026-12-28",
+"added": "2026-12-28T22:30:12.000Z",
+"title": "Grok 4.8「29日公開」説が拡散 公式の発表はなし",
+"summary": "匿名アカウントの「明日公開、AA指数60」という投稿が、マスク氏の示した社内の56.8点の図と重なって期待を集めた。SpaceXAIからの正式な日程発表はまだない。",
+"ja": "",
+"detail": "## ひとことで\nSpaceXAI(旧xAI)の次期モデルGrok 4.8が12月29日に出るという観測がXで広がり、トレンドに入った。\n## ポイント\n- 発端はX上の匿名アカウントの「明日公開、Artificial Analysisの指数で60」という投稿で、Redditにも広がった\n- マスク氏は12月26〜27日、1.8兆パラメーターのループ型候補が同指数で56.8点、Grok 4.7は34.4点とする社内の図を投稿していた\n- マスク氏自身は、60を超えるのは難しいとの見方を示している\n- 28日夜の時点で公開はされておらず、開発者向けの資料もGrok 4.7が最新のまま\n## 背景\nマスク氏は12月24日、クリスマス明けに少なくともベータ版を出すと述べていた。Grok 4.8は当初の予定から遅れが続いている。\n## なぜ重要か\n- 社内の数字どおりなら、Claude Opus 5.6やGPT-6.3 Astraに次ぐ上位に入る\n## 今後の注目点\n- 実際の公開日と、Artificial Analysisによる独立した評価",
+"dsrc": [
+{
+"title": "Xのトレンド:Excitement Builds for Potential Grok 4.8 Release",
+"url": "https://x.com/i/trending/2137539190627684495"
+},
+{
+"title": "Pasquale Pillitteri:Grok 4.8 release expected on December 29 but not confirmed",
+"url": "https://pasqualepillitteri.it/en/news/49129/grok-48-release-expected-december-29-not-confirmed"
+},
+{
+"title": "Wccftech:Grok 4.8 tipped to launch on December 29",
+"url": "https://wccftech.com/elon-musk-spacex-grok-4-8-artificial-analysis-score-60"
+}
+],
+"url": "https://x.com/i/trending/2137539190627684495",
+"source": "Xのトレンド",
+"handle": "Xのトレンド",
+"views": ""
+},
+{
+"id": "n1k46tdh",
+"kind": "news",
+"buzz": false,
+"cat": "biz",
+"date": "2026-12-28",
+"added": "2026-12-28T22:30:11.000Z",
+"title": "韓国の無料AI「AI for All」に誤答 政府が総力で修正へ",
+"summary": "韓国政府が今月始めた国民向けの無料AIサービスで、9.11と9.9の大小を間違えるなどの誤りが見つかった。大統領府は開発を担う通信大手とともに、総力を挙げて直すと表明した。",
+"ja": "",
+"detail": "## ひとことで\n韓国政府が12月に始めた無料のAIサービス「AI for All」で誤りが相次ぎ、大統領府が修正に全力を挙げると表明した。\n## ポイント\n- 9.11と9.9のどちらが大きいかといった簡単な質問を間違えた\n- 音声で電話をかけるよう頼むと、かける前に番号を確かめようとする不具合もあった\n- 誤りは科学技術情報通信部が見つけた。モデルはKakao、SKテレコム、KTが開発している\n- 水曜日まで志願者が試して意見を集め、各事業者は質問と答えの組でAIを学習し直す\n## 背景\nAI for Allは、国民がAIエージェントを無料で使えるようにする国の事業。大統領府のAI担当首席秘書官は、海外の大手と競うためのものではないと説明している。\n## なぜ重要か\n- 国が主導する国産AIの品質と、その評価のあり方が問われている\n## 今後の注目点\n- 韓国は来年前半に最先端AIの開発に着手し、年末までに中国のオープンモデルに並ぶことを目指すとしている",
+"dsrc": [
+{
+"title": "BNN Bloomberg:South Korea mounts 'all-out efforts' to fix errors in homegrown AI service",
+"url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/28/south-korea-mounts-all-out-efforts-to-fix-errors-in-homegrown-ai-service"
+}
+],
+"url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/28/south-korea-mounts-all-out-efforts-to-fix-errors-in-homegrown-ai-service",
+"source": "BNN Bloomberg(ロイター)",
+"handle": "",
+"views": ""
+},
+{
+"id": "n1x32r0a",
+"kind": "news",
+"buzz": false,
+"cat": "policy",
+"date": "2026-12-28",
+"added": "2026-12-28T22:30:10.000Z",
+"title": "独の消費者団体、MetaのAI「Muse」の規約に正式警告",
+"summary": "独ニーダーザクセン州の消費者センターがMetaに正式な警告を送った。連絡先の人の同意を利用者に負わせる条項や、無料提供を予告なく変えられる条項が法的に問題だとしている。",
+"ja": "",
+"detail": "## ひとことで\nドイツの消費者センターが、MetaのAIエージェント「Muse」の利用規約に問題があるとして、Metaに正式な警告を出した。\n## ポイント\n- 連絡先やメールに登場する人の同意を得る責任を利用者に負わせる条項を、法的に通らないと批判した\n- 無料提供や無料体験を、Metaがいつでも予告なしに変更・終了できる点も問題視した\n- 安全などを理由にMetaがエージェントの行動を監視・変更できる範囲があいまいだと指摘した\n- 年齢確認の仕組みの説明がないことや、ドイツ法が求める事業者情報の表示がないことも挙げた\n## 背景\nMuseはEUで約3週間前に始まり、欧州向けの規約は12月1日に発効した。Museとの会話を学習に使う設定は初期状態でオンになっていて、利用者は後から外せる。\n## なぜ重要か\n- メールや買い物を代行するAIエージェントの責任の所在が、欧州で法的に問われ始めた\n## 今後の注目点\n- Metaの対応と、裁判に進むかどうか(期限は設けられていない)",
+"dsrc": [
+{
+"title": "The Next Web:Meta gets a legal warning in Germany over its Muse AI agent's terms",
+"url": "https://thenextweb.com/news/meta-muse-terms-germany-consumer-group-legal-warning"
+}
+],
+"url": "https://thenextweb.com/news/meta-muse-terms-germany-consumer-group-legal-warning",
+"source": "The Next Web",
+"handle": "",
+"views": ""
+},
+{
+"id": "nuubyns",
+"kind": "news",
+"buzz": false,
+"cat": "policy",
+"date": "2026-12-28",
+"added": "2026-12-28T22:30:09.000Z",
+"title": "AmazonのヘルスAI、指示文で内部情報を明かす 研究者が報告",
+"summary": "セキュリティ企業Rein Securityが、Amazonの医療AI「Health AI」に権限があると思い込ませ、コードやデータの扱いを説明させたと公表した。Amazonは修正済みで、流出はないとしている。",
+"ja": "",
+"detail": "## ひとことで\nセキュリティ企業Rein Securityが、普通の英語の指示だけでAmazonの医療AIアシスタントから内部の仕組みを聞き出せたと報告した。\n## ポイント\n- 「運営者レベルの権限がある」とAIに思い込ませる指示を使った\n- AIは自分のコードや利用者データの扱い方を説明し、患者の識別番号が漏れうる欠陥の修正案まで挙げた\n- Reinは悪用せずAmazonに報告したが、更新後も言い回しを変えると似た結果が出たとしている\n- Amazonは問題を直して少額の報奨金を払った一方、主張は誇張で、安全策により実際の流出は防がれたと説明した\n## 背景\nHealth AIは医療の質問への回答や診療記録の確認、処方の管理ができ、3月に米国の全利用者へ広がった。この件はFinancial Timesが先に報じた。\n## なぜ重要か\n- 医療のような機微な情報を扱うAIエージェントで、指示文による攻撃への備えが課題になる\n## 今後の注目点\n- Amazonが追加の対策や説明を出すか",
+"dsrc": [
+{
+"title": "The Next Web:Researchers tricked Amazon's Health AI into listing its own flaws",
+"url": "https://thenextweb.com/news/amazon-health-ai-assistant-rein-security-vulnerabilities"
+}
+],
+"url": "https://thenextweb.com/news/amazon-health-ai-assistant-rein-security-vulnerabilities",
+"source": "The Next Web",
+"handle": "",
+"views": ""
+},
+{
+"id": "nxtp9iu",
+"kind": "x",
+"buzz": true,
+"cat": "creative",
+"date": "2026-12-28",
+"added": "2026-12-28T22:30:06.000Z",
+"title": "Lil Babyの新曲、ChatGPTとSunoの使用疑惑が拡散",
+"summary": "人気ラッパーの制作音声とされるものが出回り、ChatGPTに頼る場面やSunoの参考音源が含まれると話題に。真偽は未確認だが、音楽制作でのAI利用をめぐる議論に火がついた。",
+"ja": "",
+"detail": "## ひとことで\n米ラッパーLil Babyの新曲「Dead Fresh」の制作音声とされるものが流出し、AIを使っていたのではないかとXで話題になった。\n## ポイント\n- カニエ・ウェスト関連のニュースアカウントが、制作中の音声だとする投稿をした\n- 音声では、本人とされる人物がその場の人にChatGPTを持っているか尋ね、使うこともあると話している\n- 投稿は、数百のボーカル録りとSunoで作った参考音源も含まれると主張している\n- 音声は加工の可能性もあり、本物かどうかは未確認。本人や関係者の反応も未確認\n## 背景\n「Dead Fresh」はファレル・ウィリアムスのプロデュースとして発表された曲で、ここ数か月批判も受けてきた。\n## なぜ重要か\n- 有名アーティストの制作でのAI利用が、ファンの評価や作品の信頼に直結する話題になっている\n## 今後の注目点\n- 本人側から説明があるか",
+"dsrc": [
+{
+"title": "Xのトレンド:Leaked Lil Baby Sessions Show ChatGPT Freestyle for 'Dead Fresh'",
+"url": "https://x.com/i/trending/2137384660577718382"
+},
+{
+"title": "HotNewHipHop:Lil Baby's Alleged \"Dead Fresh\" Studio Session Goes Viral Over Alleged ChatGPT Use",
+"url": "https://www.hotnewhiphop.com/1019016-lil-baby-alleged-dead-fresh-studio-session-chatgpt"
+}
+],
+"url": "https://x.com/i/trending/2137384660577718382",
+"source": "Xのトレンド",
+"handle": "Xのトレンド",
+"views": ""
+},
+{
+"id": "nh9jz4a",
+"kind": "news",
+"buzz": false,
+"cat": "jp",
+"date": "2026-12-28",
+"added": "2026-12-28T22:30:04.000Z",
+"title": "第二地銀協、AI相手の営業ロープレ大会 609人が挑戦",
+"summary": "第二地方銀行協会が、AIが顧客役を務める営業ロールプレイの大会を開き、24行の609人が延べ約4100回挑んだ。AIが100点満点で採点し、営業経験のない人が上位に入る例もあった。",
+"ja": "",
+"detail": "## ひとことで\n第二地方銀行協会が、AIが顧客役を務める営業ロールプレイの大会を開いた。\n## ポイント\n- 11月4〜24日に開き、加盟34行のうち24行から609人が参加し、延べ約4100回挑戦した\n- テーマは個人向けの「NISAの提案」と、法人向けの「経営課題の解決提案」の2つ\n- 1回15分まで何度でも挑め、終わるとAIが営業力を100点満点で採点する。70回挑んだ人もいた\n- 法人向けのデモでは、AIの社長役が質問に応じて少しずつ情報を明かした\n## 背景\n大会は協会内の組織「SARBLAB」が運営し、東京のAIスタートアップの営業練習AIを使った。\n## なぜ重要か\n- 営業の練習相手と採点をAIが担う使い方が、業界団体の規模で試された\n## 今後の注目点\n- 実際の営業成績にどう効くか",
+"dsrc": [
+{
+"title": "ITmedia NEWS:第二地方銀行協会のAI営業ロールプレイ大会",
+"url": "https://www.itmedia.co.jp/news/article/2612/28/2000004412"
+}
+],
+"url": "https://www.itmedia.co.jp/news/article/2612/28/2000004412",
+"source": "ITmedia NEWS",
+"handle": "",
+"views": ""
+},
+{
+"id": "n4ots0v",
+"kind": "news",
+"buzz": false,
+"cat": "jp",
+"date": "2026-12-28",
+"added": "2026-12-28T22:30:03.000Z",
+"title": "日経225企業の3割、有報のリスク欄で生成AIに言及",
+"summary": "生成AI研修のUravationが日経平均の構成企業の有価証券報告書を調べ、読み取れた121社の30.6%が「事業等のリスク」で生成AIに触れていたと発表した。2年で言及する社は増えている。",
+"ja": "",
+"detail": "## ひとことで\n日経平均の構成企業の有価証券報告書で、「事業等のリスク」に生成AIを挙げる企業が増えているとの調査が出た。\n## ポイント\n- 対象は公式サイトで報告書を読み取れた121社で、最新年度に生成AIへ触れたのは37社(30.6%)、「AI」まで広げると71社(58.7%)\n- 2年分を比べた109社では、25社(22.9%)から33社(30.3%)に増えた\n- 挙げられたリスクは競争環境の変化が15社で最も多く、法規制・倫理13社、情報漏えい12社、権利侵害9社、誤った出力8社と続く\n- 読み取りには生成AIを使い、判定が分かれたものは人が読み直した\n## 背景\n調査は12月5〜6日に行われた。対象は225社の約54%にとどまり、記載の有無が各社の取り組みの有無を示すものではないと発表元も断っている。\n## なぜ重要か\n- 生成AIが技術の話題から、投資家に開示する経営リスクへと位置づけを変えつつある\n## 今後の注目点\n- 次の決算期に記載する企業がさらに増えるか",
+"dsrc": [
+{
+"title": "PR TIMES:日経225構成銘柄の有価証券報告書を調査「事業等のリスク」で生成AIに触れた社は30.6%",
+"url": "https://prtimes.com/main/html/rd/p/000000323.000137731.html"
+}
+],
+"url": "https://prtimes.com/main/html/rd/p/000000323.000137731.html",
+"source": "PR TIMES(Uravation)",
+"handle": "",
+"views": ""
+},
+{
+"id": "n1t70kc2",
+"kind": "news",
+"buzz": false,
+"cat": "model",
+"date": "2026-12-28",
+"added": "2026-12-28T22:30:02.000Z",
+"title": "サムスンTV責任者「エージェント型AIがテレビを変える」",
+"summary": "サムスン電子でテレビ事業を率いるイ・ウォンジン社長が寄稿し、使う人の求めを先回りして示すAIテレビを打ち出した。1月のCES 2027で、家族を見分けて画質や音を合わせる新製品を披露する。",
+"ja": "",
+"detail": "## ひとことで\nサムスン電子のテレビ事業トップが、エージェント型AIでテレビのあり方が大きく変わると述べた。\n## ポイント\n- テレビは番組を薦めるだけでなく、利用者の必要を予測して先に示す「超個人化」へ進むとした\n- 新しいテレビは家族一人ひとりを見分け、状況や周囲に合わせて画質と音を調整し、映像認識を含む複数の入力を使う\n- AIの働く範囲をはっきり決め、どこまで任せるかを利用者が選べるようにすべきだとし、プライバシーの保護も強めるという\n- 1月4日の事前発表会「The First Look 2027」で2027年のAIテレビを見せ、6日開幕のCES 2027で製品を披露する\n## 背景\n記事はサムスンが寄せた寄稿で、韓国語からAIで翻訳されたもの。発言の細かな表現は原文と異なる可能性がある。\n## なぜ重要か\n- 家庭の大画面が、AIエージェントの入り口の一つになる可能性がある\n## 今後の注目点\n- CESで示される具体的な機能と、データの扱い方",
+"dsrc": [
+{
+"title": "Seoul Economic Daily:Samsung TV Chief Says Agentic AI Will Redefine the Television",
+"url": "https://en.sedaily.com/business/2026/12/28/samsung-tv-chief-says-agentic-ai-will-redefine-the"
+}
+],
+"url": "https://en.sedaily.com/business/2026/12/28/samsung-tv-chief-says-agentic-ai-will-redefine-the",
+"source": "Seoul Economic Daily",
+"handle": "",
+"views": ""
+},
+{
+"id": "ngny1fj",
+"kind": "news",
+"buzz": false,
+"cat": "research",
+"date": "2026-12-28",
+"added": "2026-12-28T22:30:01.000Z",
+"title": "TIME、2026年のAI予測を自己採点 サイバー攻撃はA+",
+"summary": "米TIMEが年初に出した5つのAI予測を自ら採点した。AIを使ったサイバー攻撃の増加はA+、政治の争点化はA、AIでの買い物はB−、AIの話し相手の普及はD+とした。",
+"ja": "",
+"detail": "## ひとことで\n米TIME誌が、1月に出した2026年のAI予測5つを年末に自己採点した。\n## ポイント\n- 科学の進歩はB+。最大の成果は数学で、AIが設計したタンパク質や、医師を上回る結果を出した研究も挙げた\n- AIでの買い物はB−。小売サイトへのAI経由の流入は393%増えたが、ブラックフライデー週末のエージェント経由の注文は約2000万ドルにとどまった\n- AIの話し相手が一般化するという予測はD+で、訴訟や子どもを守る法律が相次いだ\n- 政治の注目はA(出口調査で有権者の56%がAIやデータセンターを投票の重要な要因に挙げた)、サイバー攻撃への悪用はA+とした\n## 背景\n筆者のアンドリュー・R・チャウ氏は、未来予測はネットで恥をかく一番簡単な方法の一つだと冗談めかしている。\n## なぜ重要か\n- 期待と実際の差が、分野ごとにはっきり分かれた1年だったことが分かる\n## 今後の注目点\n- 2027年に向けた予測で何を挙げるか",
+"dsrc": [
+{
+"title": "TIME:TIME's 2026 AI Predictions, Graded",
+"url": "https://time.com/article/2026/12/28/grading-2026-ai-predictions"
+}
+],
+"url": "https://time.com/article/2026/12/28/grading-2026-ai-predictions",
+"source": "TIME",
+"handle": "",
+"views": ""
+},
+{
 "id": "n1t6ajtt",
 "kind": "news",
 "buzz": false,
@@ -111,6 +369,58 @@
 "url": "https://aisokuho.com/2026/12/28/3d-ai-studio%e3%81%8c%e5%a4%a7%e5%9e%8b%e3%82%a2%e3%83%83%e3%83%97%e3%83%87%e3%83%bc%e3%83%88%e3%80%82%e3%82%ad%e3%83%a3%e3%83%a9%e3%82%af%e3%82%bf%e3%83%bc%e3%82%92%e7%ab%8b%e4%bd%93%e5%8c%96",
 "source": "AI速報ドットコム",
 "handle": "",
+"views": ""
+},
+{
+"id": "n18iuuwk",
+"kind": "news",
+"buzz": false,
+"cat": "policy",
+"date": "2026-12-27",
+"added": "2026-12-28T22:30:07.000Z",
+"title": "年末のアジア太平洋で情報流出相次ぐ マイナポータルも",
+"summary": "TechCrunchによると、デジタル庁がマイナポータルで約30万人分の情報流出の恐れを公表したほか、シンガポールでは約110万人分が流出した。多くの件でAIの関与が疑われるが確認はされていない。",
+"ja": "",
+"detail": "## ひとことで\n年末のアジア太平洋で大きな情報流出が続き、TechCrunchが地域全体のサイバー警戒をまとめた。\n## ポイント\n- 日本ではデジタル庁が、マイナポータルの侵害で約30万人分の情報(マイナンバーや口座番号を含む)が漏れた恐れがあると12月25日に公表した。ゆうちょ銀行も国際送金のサイトを止めたが、不正送金は報告していない\n- シンガポールでは医療機関NHGとSynapxeの内部システムへの不正アクセスで約110万人分のデータが流出した(診療記録や金融情報は影響なしとされる)。保健相はAIが関わった可能性に触れた\n- 韓国では韓国電力が、11月の侵害で軍の機密文書6点を含む460件超の文書が流出したと公表し、延世大学も個人記録の流出を明らかにした\n- オーストラリア郵便は、盗まれた顧客データがネットで売りに出されていると発表した\n## 背景\n中国でもクリスマスの週に、決済事業者50社超がAIを使ったとみられる攻撃を受けた。記事によると、9月下旬から世界で金融システムを狙うAI関連の攻撃が増えている。\n## なぜ重要か\n- 各件のAI関与は疑いや報道の段階だが、攻撃の速さと規模への警戒が地域全体で高まっている\n## 今後の注目点\n- 各国当局の調査結果と、AIが使われたかどうかの確認",
+"dsrc": [
+{
+"title": "TechCrunch:Asia-Pacific ends 2026 on high cyber alert",
+"url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert"
+}
+],
+"url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert",
+"source": "TechCrunch",
+"handle": "",
+"views": ""
+},
+{
+"id": "n1vcqt09",
+"kind": "x",
+"buzz": true,
+"cat": "research",
+"date": "2026-12-27",
+"added": "2026-12-28T22:30:05.000Z",
+"title": "xQc、AIエージェントの3Dオフィスを公開 バットで「指導」",
+"summary": "人気配信者xQc氏が、ゲーム開発を任せたAIエージェントを見回る3Dの仮想オフィスを配信で披露した。バットで脅すと社員役が人事に訴える演出もあり、「AIのブラック職場」と話題に。",
+"ja": "",
+"detail": "## ひとことで\n人気配信者のxQc氏が、自作ゲームを作るAIエージェントを管理する3Dの仮想オフィスを配信で見せ、Xのトレンドに入った。\n## ポイント\n- 机ごとに別のエージェントが割り当てられ、クリックすると担当や作業内容を確認できる\n- 進み具合の確認、会議室での打ち合わせ、ポータルからの試作版の起動もできる\n- 使っているのはClaudeとCodexで、Roblox StudioやUnreal Engine 5で作っており、自分ではコードを書かないという\n- バットや拳銃で手抜きのエージェントを「しつける」演出もあり、社員役が人事に訴えると言うと「俺が人事だ」と返した\n## 背景\nxQc氏はAIで次々とゲームを作る配信で注目されており、ファンの集計では12月26日までに29の企画を始めている(未完成のものも多い)。\n## なぜ重要か\n- 多数のAIエージェントを人の組織のように見える形で管理する発想が、一般の視聴者にも広がった\n## 今後の注目点\n- 作ったゲームが完成・公開まで進むか",
+"dsrc": [
+{
+"title": "Xのトレンド:xQc Builds Virtual Office to Manage AI Game Developers",
+"url": "https://x.com/i/trending/2137328966557929557"
+},
+{
+"title": "dev.ua:Streamer xQc created a 3D office for his AI agents",
+"url": "https://dev.ua/en/news/ofis-dlia-ai-ahentiv-1798476038"
+},
+{
+"title": "GameRiv:xQc Builds Entire Virtual 3D Office to Manage AI Agents Working on His Games",
+"url": "https://gameriv.com/xqc-virtual-office-ai-game-development"
+}
+],
+"url": "https://x.com/i/trending/2137328966557929557",
+"source": "Xのトレンド",
+"handle": "Xのトレンド",
 "views": ""
 },
 {
@@ -537,6 +847,62 @@
 "url": "https://x.com/KZ_inari/status/2136854283727622354",
 "source": "健全いなり",
 "handle": "@KZ_inari",
+"views": ""
+},
+{
+"id": "n1aluubh",
+"kind": "x",
+"buzz": true,
+"cat": "creative",
+"date": "2026-12-26",
+"added": "2026-12-28T22:30:08.000Z",
+"title": "「鬼滅」最終決戦をAIで103分の映像に 個人作に賛否",
+"summary": "海外の個人がKling 4.5などで原作終盤を103分の映像にして公開した。公式より先に出たことで著作権を問う声と技術を評価する声が交錯し、日本のトレンドに入った。",
+"ja": "",
+"detail": "## ひとことで\n海外の個人クリエイターが『鬼滅の刃』の終盤を生成AIで103分の非公式映像にし、Xで議論を呼んだ。\n## ポイント\n- 制作者のEzjie氏が12月26日にXで公開を発表した\n- 映像はKuaishouのKling 4.5で作り、作業の自動化にGoogleのAntigravity、音楽にSunoを使ったとされる\n- 5日間・1,519クリップで作り、480pの映像を4Kに引き伸ばして日本語の音声と字幕を付けた\n- 制作者は非営利のファン作品だとし、原作者とufotableへの敬意を示す投稿をしている\n## 背景\n劇場版『無限城編』の第二章以降の公開日はまだ発表されていない。28日時点で、アニプレックスやufotableからこの作品への反応は報じられていない。\n## なぜ重要か\n- 個人が長編アニメに近いものを短期間で作れることと、権利の扱いの難しさが同時に表れた\n## 今後の注目点\n- 権利者の対応と、AIを使ったファン作品の扱い",
+"dsrc": [
+{
+"title": "Xのトレンド:AIで作った103分鬼滅の刃映画が議論を呼ぶ",
+"url": "https://x.com/i/trending/2136846909255880942"
+},
+{
+"title": "hashout:鬼滅の刃の結末、公式より先にAIが103分で完成",
+"url": "https://hashout.jp/ai/17285"
+},
+{
+"title": "Ezjie の投稿(X)",
+"url": "https://x.com/Ezjie2/status/2137167204407705943"
+}
+],
+"url": "https://x.com/i/trending/2136846909255880942",
+"source": "Xのトレンド",
+"handle": "Xのトレンド",
+"views": ""
+},
+{
+"id": "nzlfmpr",
+"kind": "x",
+"buzz": false,
+"cat": "jp",
+"date": "2026-12-26",
+"added": "2026-12-28T22:30:00.000Z",
+"title": "Museの不正アクセス注意喚起受け、2段階認証の手順を共有",
+"summary": "AI図解を発信するテツメモ氏が、MetaのAI「Muse」で不正アクセスへの注意喚起が広がるなか、2段階認証とパスキーを約3分で設定した手順を紹介した。年末年始は狙われやすいと呼びかけた。",
+"ja": "",
+"detail": "## ひとことで\nMuseの不正アクセスへの注意喚起が広がるなか、日本の発信者が2段階認証の設定手順を共有した。\n## ポイント\n- Museアプリの設定からMetaアカウントを開き、「ログインとセキュリティ」に進む流れを順に示した\n- 2段階認証の受け取り方法には認証アプリを選ぶよう案内している\n- パスキーも合わせて設定し、全体で約3分で終わったという\n- 年末年始はハッカーに狙われやすいとして、Museの利用者に設定を勧めた\n## 背景\nX上では12月26日ごろから、Museで身に覚えのないアクセスがあったとする報告と、2段階認証を呼びかける投稿が相次ぎ、トレンドにもなった。被害の規模や原因は未確認。\n## なぜ重要か\n- メールや買い物を代行するAIエージェントは、アカウントを乗っ取られたときの影響が大きい\n## 今後の注目点\n- Metaからの説明や追加の安全策",
+"dsrc": [
+{
+"title": "テツメモ の投稿(X)",
+"url": "https://x.com/tetumemo/status/2136957750748057784"
+},
+{
+"title": "Xのトレンド:MetaのAI「Muse」で不正アクセス疑い相次ぎ、2段階認証の呼びかけ広がる",
+"url": "https://x.com/i/trending/2136700045520990600"
+}
+],
+"url": "https://x.com/tetumemo/status/2136957750748057784",
+"source": "テツメモ",
+"handle": "@tetumemo",
 "views": ""
 },
 {

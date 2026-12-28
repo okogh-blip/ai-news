@@ -276,10 +276,10 @@
 "scores": {
 "aa": 65,
 "cost": 11.54,
-"time": 26.5
+"time": 27.5
 },
 "scoreAt": {
-"aa": "2026-12-28"
+"aa": "2026-12-29"
 },
 "src": [
 {
@@ -293,6 +293,10 @@
 {
 "title": "The Decoder:Anthropic launches Claude Opus 5.6 and Sonnet 5.6",
 "url": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/"
+},
+{
+"title": "Artificial Analysis:LLM Leaderboard",
+"url": "https://artificialanalysis.ai/leaderboards/models"
 }
 ],
 "added": "2026-12-21T22:30:00.000Z"
@@ -325,13 +329,13 @@
 ],
 "scores": {
 "aa": 62,
-"arena": 1505,
+"arena": 1504,
 "cost": 32.67,
-"time": 51.6
+"time": 51.3
 },
 "scoreAt": {
-"aa": "2026-12-28",
-"arena": "2026-12-24"
+"aa": "2026-12-29",
+"arena": "2026-12-28"
 },
 "src": [
 {
@@ -377,13 +381,13 @@
 ],
 "scores": {
 "aa": 61,
-"arena": 1552,
+"arena": 1551,
 "cost": 8.71,
-"time": 18.5
+"time": 16
 },
 "scoreAt": {
-"aa": "2026-12-28",
-"arena": "2026-12-24"
+"aa": "2026-12-29",
+"arena": "2026-12-28"
 },
 "src": [
 {
@@ -428,13 +432,13 @@
 ],
 "scores": {
 "aa": 59,
-"arena": 1518,
-"cost": 7.54,
-"time": 20.8
+"arena": 1519,
+"cost": 10.81,
+"time": 22.1
 },
 "scoreAt": {
-"aa": "2026-12-28",
-"arena": "2026-12-24"
+"aa": "2026-12-29",
+"arena": "2026-12-28"
 },
 "src": [
 {
@@ -487,7 +491,7 @@
 "time": 21.9
 },
 "scoreAt": {
-"aa": "2026-12-28"
+"aa": "2026-12-29"
 },
 "src": [
 {
@@ -497,6 +501,10 @@
 {
 "title": "The Decoder:Anthropic launches Claude Opus 5.6 and Sonnet 5.6",
 "url": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/"
+},
+{
+"title": "Artificial Analysis:LLM Leaderboard",
+"url": "https://artificialanalysis.ai/leaderboards/models"
 }
 ],
 "added": "2026-12-21T22:30:00.000Z"
@@ -524,13 +532,13 @@
 ],
 "scores": {
 "aa": 55,
-"arena": 1529,
+"arena": 1531,
 "cost": 8.75,
-"time": 28.6
+"time": 29.9
 },
 "scoreAt": {
-"aa": "2026-12-28",
-"arena": "2026-12-24"
+"aa": "2026-12-29",
+"arena": "2026-12-28"
 },
 "src": [
 {
@@ -580,7 +588,7 @@
 },
 "scoreAt": {
 "aa": "2026-12-22",
-"arena": "2026-12-24"
+"arena": "2026-12-28"
 },
 "src": [
 {
@@ -620,13 +628,13 @@
 ],
 "scores": {
 "aa": 55,
-"arena": 1497,
+"arena": 1496,
 "cost": 3.8,
-"time": 12.1
+"time": 12.7
 },
 "scoreAt": {
-"aa": "2026-12-28",
-"arena": "2026-12-24"
+"aa": "2026-12-29",
+"arena": "2026-12-28"
 },
 "src": [
 {
@@ -668,10 +676,10 @@
 "scores": {
 "aa": 54,
 "cost": 1.14,
-"time": 11.5
+"time": 9.4
 },
 "scoreAt": {
-"aa": "2026-12-28"
+"aa": "2026-12-29"
 },
 "src": [
 {
@@ -755,11 +763,13 @@
 ],
 "scores": {
 "aa": 51,
+"arena": 1498,
 "cost": 3.74,
-"time": 14.1
+"time": 15.7
 },
 "scoreAt": {
-"aa": "2026-12-28"
+"aa": "2026-12-29",
+"arena": "2026-12-28"
 },
 "src": [
 {
@@ -769,6 +779,10 @@
 {
 "title": "Yotta Labs:Gemini 4の使い分け",
 "url": "https://www.yottalabs.ai/post/gemini-4-neon-vs-hydrogen-vs-carbon-vs-argon-pricing-api"
+},
+{
+"title": "Arena:Text Leaderboard",
+"url": "https://arena.ai/leaderboard/text"
 }
 ],
 "added": "2026-12-20T00:40:00.000Z"
@@ -795,10 +809,10 @@
 "scores": {
 "aa": 47,
 "cost": 1.08,
-"time": 17
+"time": 14.8
 },
 "scoreAt": {
-"aa": "2026-12-28"
+"aa": "2026-12-29"
 },
 "src": [
 {
@@ -836,7 +850,7 @@
 "aa": 46
 },
 "scoreAt": {
-"aa": "2026-12-28"
+"aa": "2026-12-29"
 },
 "src": [
 {
@@ -877,7 +891,7 @@
 "cost": 1.64
 },
 "scoreAt": {
-"aa": "2026-12-28"
+"aa": "2026-12-29"
 },
 "src": [
 {
@@ -922,10 +936,10 @@
 "scores": {
 "aa": 43,
 "cost": 4.55,
-"time": 40.7
+"time": 38.2
 },
 "scoreAt": {
-"aa": "2026-12-28"
+"aa": "2026-12-29"
 },
 "src": [
 {
@@ -963,10 +977,10 @@
 "scores": {
 "aa": 43,
 "cost": 1.8,
-"time": 34.2
+"time": 38.3
 },
 "scoreAt": {
-"aa": "2026-12-28"
+"aa": "2026-12-29"
 },
 "src": [
 {
@@ -1012,7 +1026,7 @@
 "aa": 41
 },
 "scoreAt": {
-"aa": "2026-12-28"
+"aa": "2026-12-29"
 },
 "src": [
 {
@@ -1049,13 +1063,13 @@
 ],
 "scores": {
 "aa": 40,
-"arena": 1515,
+"arena": 1514,
 "cost": 8.32,
-"time": 11.3
+"time": 7.8
 },
 "scoreAt": {
-"aa": "2026-12-28",
-"arena": "2026-12-24"
+"aa": "2026-12-29",
+"arena": "2026-12-28"
 },
 "src": [
 {
@@ -1097,10 +1111,10 @@
 "scores": {
 "aa": 40,
 "cost": 1.17,
-"time": 22.9
+"time": 22.2
 },
 "scoreAt": {
-"aa": "2026-12-28"
+"aa": "2026-12-29"
 },
 "src": [
 {
@@ -1136,11 +1150,11 @@
 ],
 "scores": {
 "aa": 39,
-"cost": 3.65,
-"time": 24.5
+"cost": 2.38,
+"time": 24.1
 },
 "scoreAt": {
-"aa": "2026-12-28"
+"aa": "2026-12-29"
 },
 "src": [
 {
@@ -1184,10 +1198,10 @@
 "scores": {
 "aa": 38,
 "cost": 0.92,
-"time": 31.3
+"time": 33.8
 },
 "scoreAt": {
-"aa": "2026-12-28"
+"aa": "2026-12-29"
 },
 "src": [
 {
@@ -1226,11 +1240,11 @@
 ],
 "scores": {
 "aa": 37,
-"cost": 6.57,
-"time": 15.8
+"cost": 9.25,
+"time": 14.1
 },
 "scoreAt": {
-"aa": "2026-12-28"
+"aa": "2026-12-29"
 },
 "src": [
 {
@@ -1268,10 +1282,10 @@
 "scores": {
 "aa": 37,
 "cost": 0.97,
-"time": 14.6
+"time": 13.8
 },
 "scoreAt": {
-"aa": "2026-12-28"
+"aa": "2026-12-29"
 },
 "src": [
 {
@@ -1310,10 +1324,10 @@
 "scores": {
 "aa": 37,
 "cost": 0.0932,
-"time": 6.8
+"time": 6.7
 },
 "scoreAt": {
-"aa": "2026-12-28"
+"aa": "2026-12-29"
 },
 "src": [
 {
@@ -1350,10 +1364,10 @@
 "scores": {
 "aa": 37,
 "cost": 1.9,
-"time": 6.4
+"time": 6.3
 },
 "scoreAt": {
-"aa": "2026-12-28"
+"aa": "2026-12-29"
 },
 "src": [
 {
@@ -1391,10 +1405,10 @@
 "scores": {
 "aa": 35,
 "cost": 2.15,
-"time": 9.9
+"time": 10.1
 },
 "scoreAt": {
-"aa": "2026-12-28"
+"aa": "2026-12-29"
 },
 "src": [
 {
@@ -1431,10 +1445,10 @@
 "scores": {
 "aa": 34,
 "cost": 2.28,
-"time": 18.2
+"time": 18.5
 },
 "scoreAt": {
-"aa": "2026-12-28"
+"aa": "2026-12-29"
 },
 "src": [
 {
@@ -1471,10 +1485,10 @@
 "scores": {
 "aa": 34,
 "cost": 16.07,
-"time": 32.6
+"time": 32.4
 },
 "scoreAt": {
-"aa": "2026-12-28"
+"aa": "2026-12-29"
 },
 "src": [
 {
@@ -1511,10 +1525,10 @@
 "scores": {
 "aa": 34,
 "cost": 0.57,
-"time": 7.8
+"time": 7.9
 },
 "scoreAt": {
-"aa": "2026-12-28"
+"aa": "2026-12-29"
 },
 "src": [
 {
@@ -1551,10 +1565,10 @@
 "scores": {
 "aa": 31,
 "cost": 2.77,
-"time": 11.3
+"time": 6.7
 },
 "scoreAt": {
-"aa": "2026-12-28"
+"aa": "2026-12-29"
 },
 "src": [
 {
@@ -1592,10 +1606,10 @@
 "aa": 27,
 "arena": 1481,
 "cost": 0.32,
-"time": 40.2
+"time": 31.8
 },
 "scoreAt": {
-"aa": "2026-12-28",
+"aa": "2026-12-29",
 "arena": "2026-12-21"
 },
 "src": [
@@ -1633,10 +1647,10 @@
 "scores": {
 "aa": 24,
 "cost": 0.27,
-"time": 10.9
+"time": 11.2
 },
 "scoreAt": {
-"aa": "2026-12-28"
+"aa": "2026-12-29"
 },
 "src": [
 {
@@ -1673,10 +1687,10 @@
 "scores": {
 "aa": 19,
 "cost": 0.72,
-"time": 38.9
+"time": 32.3
 },
 "scoreAt": {
-"aa": "2026-12-28"
+"aa": "2026-12-29"
 },
 "src": [
 {
@@ -1715,7 +1729,7 @@
 "arena": 1523
 },
 "scoreAt": {
-"arena": "2026-12-24"
+"arena": "2026-12-28"
 },
 "src": [
 {
@@ -1750,10 +1764,10 @@
 "Muse Spark"
 ],
 "scores": {
-"arena": 1497
+"arena": 1498
 },
 "scoreAt": {
-"arena": "2026-12-24"
+"arena": "2026-12-28"
 },
 "src": [
 {
