@@ -1,5 +1,219 @@
 [
 {
+"id": "n1t6ajtt",
+"kind": "news",
+"buzz": false,
+"cat": "policy",
+"date": "2026-12-28",
+"added": "2026-12-28T09:13:38.000Z",
+"title": "トランプ氏、AI半導体の輸出規制法に署名せず 拒否権も使わず",
+"summary": "米議会が全会一致で可決したAI半導体の輸出規制法について、トランプ大統領は署名も拒否権の行使もしないと表明した。憲法の規定により、1月初めに署名なしで成立する見通し。",
+"ja": "",
+"detail": "## ひとことで\nトランプ大統領が、先端AI半導体の中国向け輸出を厳しくする法案に署名しないと表明した。拒否権も使わないため、法案は署名なしで成立する見通しだ。\n## ポイント\n- 対象は「輸出管理近代化法」(S.6088)。上院は全会一致、下院は331対0で可決した\n- 懸念国向けの先端半導体の輸出に個別の許可を求め、中国・マカオ向けの出荷量を米国内向けの50%以下に抑える\n- 民事罰の上限を30万ドルから120万ドルに引き上げる\n- 大統領は「不要で、中国との関係を大きく損なう」と批判したと伝えられる\n## 背景\n大統領は12月24日には署名する考えを示していたが、27日に方針を変えた。大統領が署名も拒否もしないまま10日(日曜を除く)が過ぎると、法案は自動的に成立する。\n## なぜ重要か\n- NVIDIAなど半導体各社の中国向け販売に直接響く\n- 議会が超党派で、大統領の対中方針に枠をはめる形になる\n## 今後の注目点\n- 成立後に商務省がどう運用するか\n- 中国の対抗措置や、米中の通商合意への影響",
+"dsrc": [
+{
+"title": "Trump \"Will Not Sign It\"…Export Controls Act S.6088 Becomes Law Unsigned(VLSI.kr)",
+"url": "https://www.vlsi.kr/en/trump-unsigned-chip-bill-s6088-flash-en"
+},
+{
+"title": "Trump Allows Chip Export Law to Take Effect Without Signature(tl;dr daily news)",
+"url": "https://tldrdailynews.com/news/nation/politics/trump-allows-chip-export-law-to-take-effect-without-signature-citing-trade-risks-xaiu8cocuo"
+}
+],
+"url": "https://www.vlsi.kr/en/trump-unsigned-chip-bill-s6088-flash-en",
+"source": "VLSI.kr",
+"handle": "",
+"views": ""
+},
+{
+"id": "nrpiwz8",
+"kind": "news",
+"buzz": false,
+"cat": "policy",
+"date": "2026-12-28",
+"added": "2026-12-28T09:13:34.000Z",
+"title": "仏Mistral、Vibeのサンドボックスに不正侵入 11月の被害を公表",
+"summary": "仏Mistral AIは、AI作業環境「Vibe」の一部のサンドボックスに11月に不正アクセスがあったと認めた。コードや会話の履歴が見られた恐れがあるが、何が持ち出されたかは確認できていない。",
+"ja": "",
+"detail": "## ひとことで\nMistral AIが、自社の「Vibe」でコードを動かすための環境に侵入者が入ったことを認めた。\n## ポイント\n- 対象は11月3〜4日に作られ、攻撃の間に動いていたサンドボックス\n- GitHubのソースコード、アップロードされたファイル、セッションの履歴が見られた恐れがある\n- 同社は、侵入を数時間で封じ込め、盗まれた認証情報を無効にし、該当する環境を止めたと説明した\n- 影響を受けた利用者の数や、侵入に気づいた日は公表しておらず未確認\n## 背景\n同社は12月24日に影響のある利用者へメールで知らせており、AFP通信が27日に同社の確認を伝えた。\n## なぜ重要か\n- AIがコードを実行する環境が、攻撃の新しい標的になっている\n- 欧州を代表するAI企業の安全管理が問われる\n## 今後の注目点\n- 実際に持ち出されたデータの特定\n- 侵入の手口と再発を防ぐ対策の説明",
+"dsrc": [
+{
+"title": "Mistral AI says an intruder got into some users' Vibe coding sandboxes(Startup Fortune)",
+"url": "https://startupfortune.com/mistral-ai-says-an-intruder-got-into-some-users-vibe-coding-sandboxes"
+}
+],
+"url": "https://startupfortune.com/mistral-ai-says-an-intruder-got-into-some-users-vibe-coding-sandboxes",
+"source": "Startup Fortune",
+"handle": "",
+"views": ""
+},
+{
+"id": "n1jf90ak",
+"kind": "news",
+"buzz": false,
+"cat": "model",
+"date": "2026-12-28",
+"added": "2026-12-28T09:13:32.000Z",
+"title": "Claude CodeのWeb版とCowork、障害でファイル消失の恐れ",
+"summary": "AnthropicのClaude CodeのWeb版とCoworkで12月27日夜に障害。日本時間19時40分〜20時30分に使ったクラウドのセッションでは、ファイルが消えたり壊れたりした恐れがある。",
+"ja": "",
+"detail": "## ひとことで\n12月27日夜の障害で、一部のクラウドセッションのファイルに問題が出た可能性があると、Anthropicが案内した。\n## ポイント\n- 日本時間20時21分ごろに一部のセッションが応答しなくなり、22時14分に復旧が告知された\n- 確認が必要なのは19時40分〜20時30分に使ったセッション\n- 障害の原因は記事に書かれておらず未確認\n- 情報が外に漏れたという報告ではない\n## 背景\nClaude CodeのWeb版やCoworkでは、AIがクラウド上の環境でファイルを作ったり直したりする。そのため障害が作業の成果物そのものに響くことがある。\n## なぜ重要か\n- AIに任せた成果物が、障害のときに失われる恐れがあることを示した\n- 元のセッションを消さずに残し、ファイルの中身を確かめることが勧められている\n## 今後の注目点\n- 原因と影響範囲の詳しい説明\n- 失われたファイルを戻す手段が示されるか",
+"dsrc": [
+{
+"title": "Claude CodeのWeb版とCoworkが復旧(AI速報ドットコム)",
+"url": "https://aisokuho.com/2026/12/28/claude-code%e3%81%aeweb%e7%89%88%e3%81%a8cowork%e3%81%8c%e5%be%a9%e6%97%a7%e3%80%82%e4%b8%80%e9%83%a8%e3%83%95%e3%82%a1%e3%82%a4%e3%83%ab%e3%81%ae%e6%b6%88%e5%a4%b1%e3%83%bb%e7%a0%b4%e6%90%8d%e3%81%ae"
+}
+],
+"url": "https://aisokuho.com/2026/12/28/claude-code%e3%81%aeweb%e7%89%88%e3%81%a8cowork%e3%81%8c%e5%be%a9%e6%97%a7%e3%80%82%e4%b8%80%e9%83%a8%e3%83%95%e3%82%a1%e3%82%a4%e3%83%ab%e3%81%ae%e6%b6%88%e5%a4%b1%e3%83%bb%e7%a0%b4%e6%90%8d%e3%81%ae",
+"source": "AI速報ドットコム",
+"handle": "",
+"views": ""
+},
+{
+"id": "nuzj7kg",
+"kind": "news",
+"buzz": false,
+"cat": "jp",
+"date": "2026-12-28",
+"added": "2026-12-28T09:13:31.000Z",
+"title": "生成AIの有料版を私用で使う人は7.7% ドコモ調査",
+"summary": "NTTドコモ モバイル社会研究所の調査で、プライベートで生成AIの有料版を使う人は7.7%と前年の5.7%から増えた。男性20代では21.4%と2割を超えた。無料版だけの利用は35.1%だった。",
+"ja": "",
+"detail": "## ひとことで\n生成AIを私的に使う人が増え、有料版の利用も少しずつ広がっている。\n## ポイント\n- 有料版の利用は5.7%(2025年2月)から7.7%(2026年2月)に増えた\n- 無料版だけを使う人は17.6%から35.1%に倍増し、使わない人は73.5%から49.2%に減った\n- 有料版の利用は男性20代が21.4%、男性30代が16.0%、女性20代が10.1%だった\n- 月額の支払い意向は「0円」が76.9%を占めた\n## 背景\n調査は全国の15〜69歳を対象に、2025年2月と2026年2月に行われた。生成AIを使っていない人も含めた全員を母数にしている。回答者の人数は記事に書かれておらず未確認。\n## なぜ重要か\n- 無料で使う人が多数派で、お金を払う人はまだ限られていることを示す\n- 若い男性が有料サービスの主な利用者になっている\n## 今後の注目点\n- 年代や性別による差が縮まるか\n- 各社の料金プランの見直しが利用にどう響くか",
+"dsrc": [
+{
+"title": "プライベートで生成AIの有料版を使う人は全体の7.7%、男性20代では2割超(AI Watch)",
+"url": "https://ai.watch.impress.co.jp/docs/news/2168577.html"
+}
+],
+"url": "https://ai.watch.impress.co.jp/docs/news/2168577.html",
+"source": "AI Watch",
+"handle": "",
+"views": ""
+},
+{
+"id": "nkv744z",
+"kind": "news",
+"buzz": false,
+"cat": "creative",
+"date": "2026-12-28",
+"added": "2026-12-28T09:13:29.000Z",
+"title": "3D AI Studio、API刷新 キャラの立体化から動きまで一括",
+"summary": "ブラウザで使える3D制作ツール「3D AI Studio」が12月27日に大型更新を公開。3Dモデルの生成、自動リギング、アニメーションの付与をAPIでまとめて扱えるようにした。",
+"ja": "",
+"detail": "## ひとことで\nキャラクターを3Dモデルにして骨組みを入れ、動きを付けるまでを、APIで続けて行えるようになった。\n## ポイント\n- バージョン7.0.0でAPIを大きく作り直した\n- Meshy 7.5やHunyuan 3.6など、複数の3D生成モデルを選べる\n- 自動リギング、アニメーションの付与、GLB・FBX形式での出力に対応した\n- 料金は1クレジット0.01ドルで、生成・リギング・動き1種類の合計は76クレジット(0.76ドル)という試算\n## 背景\n3D生成AIはゲームや映像の素材づくりで使われ始めているが、骨組みや動きを付ける作業は別のツールで行うことが多かった。開発元の会社名や国は記事に書かれておらず未確認。\n## なぜ重要か\n- 個人や小さなチームでも、動く3Dキャラクターを手早く用意できる\n- 自社のサービスや制作の流れに組み込みやすくなる\n## 今後の注目点\n- APIの生成結果は24時間で期限切れになるため、保存の手順が必要になる\n- 体型によっては動きがうまく合わない場合がある",
+"dsrc": [
+{
+"title": "3D AI Studioが大型アップデート(AI速報ドットコム)",
+"url": "https://aisokuho.com/2026/12/28/3d-ai-studio%e3%81%8c%e5%a4%a7%e5%9e%8b%e3%82%a2%e3%83%83%e3%83%97%e3%83%87%e3%83%bc%e3%83%88%e3%80%82%e3%82%ad%e3%83%a3%e3%83%a9%e3%82%af%e3%82%bf%e3%83%bc%e3%82%92%e7%ab%8b%e4%bd%93%e5%8c%96"
+}
+],
+"url": "https://aisokuho.com/2026/12/28/3d-ai-studio%e3%81%8c%e5%a4%a7%e5%9e%8b%e3%82%a2%e3%83%83%e3%83%97%e3%83%87%e3%83%bc%e3%83%88%e3%80%82%e3%82%ad%e3%83%a3%e3%83%a9%e3%82%af%e3%82%bf%e3%83%bc%e3%82%92%e7%ab%8b%e4%bd%93%e5%8c%96",
+"source": "AI速報ドットコム",
+"handle": "",
+"views": ""
+},
+{
+"id": "nlg6vaq",
+"kind": "news",
+"buzz": false,
+"cat": "research",
+"date": "2026-12-27",
+"added": "2026-12-28T09:13:37.000Z",
+"title": "OpenAI、BSD予想の「完全な公式」を証明したと主張",
+"summary": "OpenAIは社内のAIモデルが、ミレニアム懸賞問題のBSD予想について、先頭係数を含む完全な公式を証明したと主張した。論文8本とLeanの証明を公開したが、外部の検証はまだ済んでいない。",
+"ja": "",
+"detail": "## ひとことで\nOpenAIが、12月19日に発表した「階数」部分の証明に続き、BSD予想の残りの部分まで含めた証明を主張した。\n## ポイント\n- 12月25日付の論文8本をリポジトリに加え、Leanによる形式証明も付けた\n- 対象は有理数上の楕円曲線から、数体上のアーベル多様体へと広がった\n- 使ったモデルの名前や公開の予定は明らかにしていない\n- 新しい論文について、外部の研究者がLeanの証明を確かめたという報告はまだない\n## 背景\nBSD予想は、賞金100万ドルのミレニアム懸賞問題7問の1つ。前回の証明については、MITのアンドリュー・サザーランド氏が48通りの計算機チェックを行い、すべて通っていた。\n## なぜ重要か\n- 正しければ、AIが数学の最難関級の問題を解いたことになる\n- Leanによる形式証明が、AIの数学の成果を確かめる手段として使われている\n## 今後の注目点\n- 外部の数学者による検証の結果\n- クレイ数学研究所の規定では、賞の支払いは早くても2028年末以降になる",
+"dsrc": [
+{
+"title": "OpenAI says its AI proved the full BSD conjecture(Slate)",
+"url": "https://www.slate.co.il/en/news/2026-12-27-openai-says-its-ai-proved-the-full-bsd-conjecture"
+},
+{
+"title": "OpenAI Claims Full Birch and Swinnerton-Dyer Formula for Abelian Varieties(VLSI.kr)",
+"url": "https://www.vlsi.kr/en/openai-full-bsd-formula-abelian-varieties-claim-en"
+}
+],
+"url": "https://www.slate.co.il/en/news/2026-12-27-openai-says-its-ai-proved-the-full-bsd-conjecture",
+"source": "Slate",
+"handle": "",
+"views": ""
+},
+{
+"id": "nw6xxwh",
+"kind": "x",
+"buzz": true,
+"cat": "policy",
+"date": "2026-12-27",
+"added": "2026-12-28T09:13:36.000Z",
+"title": "Claude Desktopに隠れた端末チェック 「テストは停止」と説明",
+"summary": "Claude Desktopに端末を調べる隠しモジュールが見つかり「マルウェアでは」と騒ぎに。Anthropicのオスマニ氏が転売対策のテストで、会話は読まず停止したと説明。",
+"ja": "一部のClaude Desktopのアカウントで行ったテストで、アカウントを大量に作る行為や、規約で禁じたClaudeの利用権の転売を見つけるためのもの。会話の中身は読んでおらず、テストはすでに止めた。正式な仕組みにする場合は、どう動くかを説明するという趣旨。",
+"detail": "## ひとことで\nClaude Desktopに組み込まれた「Umber Finch」という端末チェックが見つかり、Anthropic側が転売対策のテストだったと説明した。\n## ポイント\n- Windows版のオフライン検証では、153回のシステム照会で136項目の報告を作ったとされる(Anthropicは数字を確認していない)\n- ユーザー名、機器の仕様、ウイルス対策ソフトの有無、ネットワーク設定などが含まれると報じられた\n- オスマニ氏は「会話は読んでいない」「テストは止めた」と投稿した\n- 何件のアカウントで試したか、集めたデータをどう扱ったかは明らかでない\n## 背景\nXの利用者がGitHubでの解析をもとに指摘し、鍵のない暗号化ファイルの存在が「トロイの木馬では」という議論を呼んだ。Hacker Newsなどでも話題になった。表示数などの数値は未確認。\n## なぜ重要か\n- AIアプリが端末の情報をどこまで集めてよいかが問われている\n- 不正利用の対策と利用者のプライバシーをどう両立させるかが課題になる\n## 今後の注目点\n- この仕組みを正式に入れるかどうか\n- Anthropicが追加の説明をするか",
+"dsrc": [
+{
+"title": "Addy Osmaniのポスト",
+"url": "https://x.com/addyosmani/status/2137276318526148657"
+},
+{
+"title": "Anthropic quietly spied on Claude Desktop accounts to hunt resellers(Digital Trends)",
+"url": "https://www.digitaltrends.com/computing/anthropic-quietly-spied-on-claude-desktop-accounts-to-hunt-resellers-and-now-its-in-damage-control-mode"
+}
+],
+"url": "https://x.com/addyosmani/status/2137276318526148657",
+"source": "Addy Osmani",
+"handle": "@addyosmani",
+"views": ""
+},
+{
+"id": "n116tvo7",
+"kind": "x",
+"buzz": true,
+"cat": "jp",
+"date": "2026-12-27",
+"added": "2026-12-28T09:13:35.000Z",
+"title": "『Elin』作者「最新AIにかなり打撃」 吐露に共感と議論",
+"summary": "長年ゲームを作ってきた『Elin』の作者が、最新AIで開発経験の壁がほぼ消えたと率直に投稿。個人開発者の不安を映す内容として、ゲームメディアも取り上げ反響が広がった。",
+"ja": "",
+"detail": "## ひとことで\nローグライクRPG『Elin』の開発者が、AIの急な進歩で受けた打撃と迷いを投稿した。\n## ポイント\n- 12月に出た最新のAIモデルで、開発経験のない人でも数日でAAA級に見える画面を作れると感じたという\n- この1年で、ゲーム開発の時間や経験の壁がほぼなくなったと述べた\n- 手作りのElinと、AIで素早く作るElinのどちらがプレイヤーのためになるか考えていると明かした\n- アップデートの遅れをわび、年内に再開する予定を示した\n## 背景\nElinはフリーゲーム『Elona』の後継作で、2024年11月からSteamで早期アクセス版が出ている。投稿はゲームメディアにも記事として取り上げられた。表示数などの数値は未確認。\n## なぜ重要か\n- 個人開発の強みだった経験の積み重ねが、AIで揺らいでいることを示す\n- 作り手がAIとどう向き合うかという問いを広く投げかけた\n## 今後の注目点\n- Elinの開発の進め方がどう変わるか\n- 他の個人開発者の反応",
+"dsrc": [
+{
+"title": "noa(lafrontier)のポスト",
+"url": "https://x.com/elocat/status/2137173180976377935"
+},
+{
+"title": "『Elin』開発者が「かなり打撃を受けました」と吐露(インサイド)",
+"url": "https://www.inside-games.jp/article/2026/12/28/193447.html"
+}
+],
+"url": "https://x.com/elocat/status/2137173180976377935",
+"source": "noa(lafrontier)",
+"handle": "@elocat",
+"views": ""
+},
+{
+"id": "nu8fb9z",
+"kind": "news",
+"buzz": false,
+"cat": "biz",
+"date": "2026-12-27",
+"added": "2026-12-28T09:13:33.000Z",
+"title": "アジアのAI株が急落 韓国株は6月の高値から4割安",
+"summary": "AP通信によると、AIブームで上がったアジアの株式市場が下げに転じ、韓国のKOSPIは6月の高値から40%超下落した。米国の半導体規制の強化も重しとなり、投資家は2027年の波乱に備えている。",
+"ja": "",
+"detail": "## ひとことで\nAI需要への期待で上がってきた韓国と台湾の株価が、大きく下げている。\n## ポイント\n- KOSPIは6月の高値から40%超下げ、サムスン電子は約5割、SKハイニックスは約6割下落した\n- 台湾の加権指数は10月から20%超下げ、TSMC株も2割近く下落した\n- それでも韓国・台湾・日本の株価は、年初と比べると2割以上高い\n- 韓国と台湾は株価の安定化基金を動かしたが、下げは止まっていない\n## 背景\n米議会では先端半導体の輸出規制を強める法律が可決され、中国への先端半導体の流れをさらに絞る動きが出ている。ゴールドマン・サックスは、世界のAI設備投資が2026年の1.1兆ドルから来年は1.8兆ドルに増えると見込む。\n## なぜ重要か\n- AI半導体に偏った市場は、需要や規制の変化で大きく揺れる\n- 個人投資家の損失も広がっている\n## 今後の注目点\n- 米国の輸出規制の運用\n- AIへの投資が来年も続くかどうか",
+"dsrc": [
+{
+"title": "Investors brace for a wild 2027 as US curbs and tumbling stocks deflate Asia's AI bubble(ABC News/AP)",
+"url": "https://abcnews.com/Technology/wireStory/investors-brace-wild-2027-us-curbs-tumbling-stocks-139203524"
+}
+],
+"url": "https://abcnews.com/Technology/wireStory/investors-brace-wild-2027-us-curbs-tumbling-stocks-139203524",
+"source": "ABC News(AP通信)",
+"handle": "",
+"views": ""
+},
+{
 "id": "nnb0b7f",
 "kind": "news",
 "buzz": false,
@@ -323,6 +537,32 @@
 "url": "https://x.com/KZ_inari/status/2136854283727622354",
 "source": "健全いなり",
 "handle": "@KZ_inari",
+"views": ""
+},
+{
+"id": "no78250",
+"kind": "x",
+"buzz": false,
+"cat": "creative",
+"date": "2026-12-26",
+"added": "2026-12-28T09:13:30.000Z",
+"title": "聖飢魔II、全編生成AIで作ったMV「押忍 -Os-」を公開",
+"summary": "ヘヴィメタルバンドの聖飢魔IIが、新曲「押忍 -Os-」のミュージックビデオを全編で生成AIを使って作ったと公式アカウントで公開した。実写風の生成映像にドット絵の演出を組み合わせている。",
+"ja": "",
+"detail": "## ひとことで\nベテランのメタルバンドが、MVを丸ごと生成AIで作ったと公表した。\n## ポイント\n- 曲は『ストリートファイター6』のエドモンド本田の新衣装「メカ本田」のテーマとして書き下ろされた\n- 重厚で実写的な生成映像に、8bit・16bit風のドット絵の演出を混ぜた\n- 日本コロムビアグループが12月26日に公開した\n- 使った生成AIツールの名前は公表されておらず未確認\n## 背景\n企画・脚本は日本コロムビアグループのCCOが担当し、映像の生成は複数のクリエイターが手がけた。音楽や映像の分野では、生成AIの使い方をめぐる議論が続いている。\n## なぜ重要か\n- 知名度の高いアーティストが、全編AI制作を前面に出した例になる\n- 大手レーベルが映像制作に生成AIを取り入れている\n## 今後の注目点\n- ファンや業界の受け止め方\n- 他のアーティストやレーベルに広がるか",
+"dsrc": [
+{
+"title": "聖飢魔Ⅱ公式のポスト",
+"url": "https://x.com/seikima_ii40th/status/2136748869430215054"
+},
+{
+"title": "聖飢魔II、「スト6」コラボ楽曲「押忍-Os-」全編生成AI活用MVを公開(AI Watch)",
+"url": "https://ai.watch.impress.co.jp/docs/news/2168460.html"
+}
+],
+"url": "https://x.com/seikima_ii40th/status/2136748869430215054",
+"source": "聖飢魔Ⅱ",
+"handle": "@seikima_ii40th",
 "views": ""
 },
 {
