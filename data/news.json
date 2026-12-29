@@ -1,5 +1,153 @@
 [
 {
+"id": "n1dl5b8i",
+"kind": "news",
+"buzz": false,
+"cat": "biz",
+"date": "2026-12-28",
+"added": "2026-12-29T09:22:09.000Z",
+"title": "OpenAI、1兆ドル上場に暗雲 成長停滞と費用増とFT報道",
+"summary": "FTの報道によると、OpenAIの年換算売上は約500億ドルでほぼ横ばいとなり、直近四半期の費用は135億ドルに上った。1兆ドル超の評価額での上場を疑う投資家の声が出ている。",
+"ja": "",
+"detail": "## ひとことで\nOpenAIの売上の伸びが止まり、費用が膨らんでいることから、1兆ドル規模の上場計画に投資家が疑問を持ち始めていると英FTが伝えた。\n## ポイント\n- 年換算の売上は、9月から11月まで約500億ドルでほぼ横ばいだったとされる(WSJの12月の報道)\n- FTによると直近四半期の費用は135億ドルで、年に直すと売上を上回る計算になる\n- 11月の資金調達での評価額は1.25兆ドルで、目標の1.4兆ドルに届かなかった\n- 上場の目標は2027年上半期とされるが、それも難しいと見る投資家がいる\n## 背景\nOpenAIは2026年6月に上場の書類を出し、年内の上場を目指していた。ライバルのAnthropicは先に株式市場に上場している。社長のブロックマン氏は社員向けの文書で、売上を最も重要な指標と位置づけたという。\n## なぜ重要か\n- 最大手のAI企業の稼ぐ力が問われており、AI関連の投資全体の空気に影響しうる\n## 今後の注目点\n- 広告事業の拡大や企業向けの販売強化で、売上の伸びを取り戻せるか\n- 上場の時期と評価額がどう見直されるか",
+"dsrc": [
+{
+"title": "SiliconANGLE:Stalled growth and soaring costs reportedly threaten OpenAI's $1T IPO plan",
+"url": "https://siliconangle.com/2026/12/28/stalled-growth-and-soaring-costs-reportedly-threaten-openais-1t-ipo-plan"
+}
+],
+"url": "https://siliconangle.com/2026/12/28/stalled-growth-and-soaring-costs-reportedly-threaten-openais-1t-ipo-plan",
+"source": "SiliconANGLE",
+"handle": "",
+"views": ""
+},
+{
+"id": "n1j154zj",
+"kind": "news",
+"buzz": false,
+"cat": "policy",
+"date": "2026-12-28",
+"added": "2026-12-29T09:22:08.000Z",
+"title": "米国の州AI法、1月1日に相次ぎ施行 開発者に安全計画",
+"summary": "2027年1月1日から、イリノイ州やニューヨーク州で先端AIの開発者に安全の枠組みの公表を求める法律が施行される。コロラド州などでは、自動判断ツールやチャットボットへの義務も始まる。",
+"ja": "",
+"detail": "## ひとことで\n2027年1月1日、米国のいくつかの州でAIに関する新しい法律が一斉に効力を持つ。\n## ポイント\n- イリノイ州(SB 315)とニューヨーク州(RAISE法)は、先端モデルの開発者に壊滅的リスクへの安全の枠組みの公表を求める。イリノイ州は毎年の独立監査も求める\n- ニューヨーク州では、重大な安全上の事故を72時間以内に州の金融サービス局へ報告する義務がある\n- コロラド州は、雇用や融資などの重要な判断に使う自動化ツールについて、利用の通知や不利な結果の説明、人による審査を求める\n- カリフォルニア州は大企業の顧客対応ボットにAIであることの開示と人への引き継ぎを求め、ワシントン州はコンパニオン型チャットボットに相手が人間でないことを定期的に伝えさせる\n## 背景\n業界団体CCIAの集計では、2026年に41州で255件のAI関連の措置が可決された。AI Affairsは、AP通信の報道として、カリフォルニア州でチャットボットを載せた玩具の販売が4年間禁じられるとも伝えている。\n## なぜ重要か\n- AI企業は州ごとに異なる義務への対応を迫られ、手間とコストが増える\n## 今後の注目点\n- 監査や事故報告の義務が実際にどう運用されるか",
+"dsrc": [
+{
+"title": "The Boston Report:New State AI Laws Taking Effect Jan. 1, 2027",
+"url": "https://thebostonreport.com/2026/12/28/state-ai-laws-january-1-2027"
+},
+{
+"title": "AI Affairs:Four US states bring AI rules into force on 1 January",
+"url": "https://www.aiaffairs.com/government/four-us-states-ai-laws-january-2027"
+}
+],
+"url": "https://thebostonreport.com/2026/12/28/state-ai-laws-january-1-2027",
+"source": "The Boston Report",
+"handle": "",
+"views": ""
+},
+{
+"id": "n1kc4aso",
+"kind": "x",
+"buzz": false,
+"cat": "policy",
+"date": "2026-12-28",
+"added": "2026-12-29T09:22:06.000Z",
+"title": "シンガポール、Nvidia製サーバーの転売疑惑でMegaspeedを起訴",
+"summary": "米当局がNvidiaの先端チップを中国へ流した疑いを持つクラウド企業Megaspeedを、シンガポールが刑事訴追したとCNNが伝えた。犯罪収益の扱いに関する法律にもとづく2件の罪に問われている。",
+"ja": "シンガポールが、クラウド事業者のMegaspeedを刑事訴追したと伝える投稿。同社は、米国の輸出禁止に反してNvidiaの高性能チップを中国へ流した疑いを米当局から持たれている企業だと説明している。",
+"detail": "## ひとことで\nNvidiaのチップ横流し疑惑の中心にいたシンガポール企業が、初めて刑事訴追された。\n## ポイント\n- 12月28日に起訴され、罪状は犯罪収益の扱いに関する2件。2024年前半のサーバー取引が対象\n- Dell製サーバー512台(約1億4280万ドル)とAsus製64台(約1904万ドル)で、いずれもNvidiaのH800を搭載していた\n- 同じシンガポールのAperiaと共謀し、サーバーを第三者へ移したとされる。起訴の根拠はシンガポールの国内法で、米国の輸出規制違反そのものではない\n- Megaspeedは不正を否定しており、次の出廷は2月22日\n## 背景\n米国は11月にMegaspeedを取引禁止の対象に加え、12月には同社の中国人幹部を米国で起訴した。シンガポールでは2025年から捜査が続き、この事件で起訴された会社は7社目になる。\n## なぜ重要か\n- AIチップが規制をすり抜けて流れたとされる問題に、第三国の司法が踏み込んだ\n## 今後の注目点\n- シンガポールでの裁判の行方と、米国側の捜査の広がり",
+"dsrc": [
+{
+"title": "CNN の投稿(X)",
+"url": "https://x.com/CNN/status/2137435631428976721"
+},
+{
+"title": "The Next Web:Megaspeed faces its first criminal charges as Singapore sets a court date",
+"url": "https://thenextweb.com/news/singapore-megaspeed-criminal-charges-proceeds-nvidia"
+}
+],
+"url": "https://x.com/CNN/status/2137435631428976721",
+"source": "CNN",
+"handle": "@CNN",
+"views": ""
+},
+{
+"id": "n1brjw9d",
+"kind": "news",
+"buzz": false,
+"cat": "jp",
+"date": "2026-12-28",
+"added": "2026-12-29T09:22:05.000Z",
+"title": "デジタル庁、源内で使う国産AIモデルの使用権を公募",
+"summary": "デジタル庁は、政府職員向けの生成AI基盤「源内」で2027年度に使う国産基盤モデルの使用権を購入する公募を始めた。申込期限は1月27日17時で、評価テストを経て複数社と契約する想定。",
+"ja": "",
+"detail": "## ひとことで\n政府のAI基盤「源内」で国産AIモデルを有償で使うための調達手続きが、正式に始まった。\n## ポイント\n- 対象は2027年度に源内で使う国産基盤モデルの使用権で、名目は「AIソブリンティ(AIの自律性)の確保」\n- デジタル庁が独自の評価テストを行い、その結果をふまえて事業者と随意契約を結ぶ。複数社との契約を想定している\n- 契約期間は契約日から2028年3月31日まで。申込期限は2027年1月27日17時\n- 5月に予告していた内容から、件名と応募要件の一部が変わった\n## 背景\n源内では2026年に国産LLMを試用する公募があり、複数のモデルが選ばれた。5月には有償の政府調達に向けた再公募の方針と、評価テストの問題数を増やすことが示されていた。\n## なぜ重要か\n- 政府が国産モデルの買い手になることで、国内のAI開発企業に安定した需要が生まれる\n## 今後の注目点\n- どの企業のモデルが評価テストを通り、契約に至るか\n- 予算規模や契約金額(現時点では未確認)",
+"dsrc": [
+{
+"title": "ビジネス+IT:デジタル庁、源内で使う国産基盤モデルの使用権を公募",
+"url": "https://www.sbbit.jp/article/cont1/189749"
+},
+{
+"title": "デジタル庁:ガバメントAI 源内におけるAIソブリンティ確保のための基盤モデルの使用権の購入に係る公募について",
+"url": "https://www.digital.go.jp/policies/genai/cf9e35b6-77e5-4379-ba20-adcdba5bbb5b"
+},
+{
+"title": "ITmedia AI+:デジタル庁、AI「源内」向け国産LLM再公募 有償の政府調達へ",
+"url": "https://www.itmedia.co.jp/aiplus/article/2605/29/2000000036"
+}
+],
+"url": "https://www.sbbit.jp/article/cont1/189749",
+"source": "ビジネス+IT",
+"handle": "",
+"views": ""
+},
+{
+"id": "nloe8tn",
+"kind": "news",
+"buzz": false,
+"cat": "research",
+"date": "2026-12-28",
+"added": "2026-12-29T09:22:02.000Z",
+"title": "AIで若手エンジニアの採用減、27年は脆弱性対応が急務に",
+"summary": "TechCrunchは年末の分析で、AIの影響で若手プログラマーの採用が減った一方、AIで見つかる脆弱性が急増し、修正が追いつかない状況が2027年の大きな課題になると指摘した。",
+"ja": "",
+"detail": "## ひとことで\nAIは仕事を一気に奪ってはいないが、若手の採用を細らせ、セキュリティの修正作業を大きく増やしている、という分析記事。\n## ポイント\n- 2026年1〜11月に米テック企業が発表した人員削減は17万8450人で前年比16%増(Challenger, Gray & Christmas)。ただし、すべてがAIによるものではない\n- AIツールを使う企業では若手プログラマーの採用が大きく減った一方、経験者の採用は保たれたとされる\n- 米国の脆弱性データベースには1〜11月に10万7000件超が登録され、2025年通年の2倍以上になった\n- 攻撃側もAIで素早く動くため、どれを先に直すかの判断が追いつかない「パッチ疲れ」が起きている\n## 背景\nEpoch AIによると、12月だけで約1万9000件の脆弱性が見つかり、前年同時期の約5400件から大きく増えた(WSJ経由)。\n## なぜ重要か\n- 入り口が狭まる若手と、人手が足りないセキュリティ分野という、労働市場の偏りがはっきりしてきた\n## 今後の注目点\n- 米労働統計局は情報セキュリティアナリストの雇用が10年で21%増えると予測しており、人材がそちらへ移るか",
+"dsrc": [
+{
+"title": "TechCrunch:AI's gift to workers in 2027 could be more security holes to patch",
+"url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch"
+}
+],
+"url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch",
+"source": "TechCrunch",
+"handle": "",
+"views": ""
+},
+{
+"id": "nh9k1l9",
+"kind": "news",
+"buzz": false,
+"cat": "creative",
+"date": "2026-12-28",
+"added": "2026-12-29T09:22:00.000Z",
+"title": "AIで作曲できる時代に人の手のBGMが伸びる OpenTracks",
+"summary": "旧DOVA-SYNDROMEのフリーBGMサイト「OpenTracks」は、AI生成曲も制作補助へのAI利用も禁じている。権利のはっきりした人の作品を求める声が根強く、利用が伸びているという。",
+"ja": "",
+"detail": "## ひとことで\n音楽もAIで作れるようになったなか、人が作った曲だけを集める国内のフリーBGMサイトが支持を広げている。\n## ポイント\n- 2009年に個人運営で始まった「DOVA-SYNDROME」を、2026年3月に株式会社TRACKSが引き継ぎ、9月に今の名前へ変えた\n- 公開曲は約1万9000曲。使われたYouTubeとTikTokの動画は計4000万件以上で、その視聴は月約100億回とされる\n- 規約で作曲者が自分の手で作った曲に限り、AI生成曲や合成技術を使った曲、制作補助へのAI利用も認めていない\n- 理由は、作り手を知ってもらう場であることと、AIが学習した音源の権利関係が不透明なこと\n## 背景\n主な利用者はYouTuberやVTuber、ゲーム開発者で、商用利用もできる。12月には広告非表示などの有料会員制度を始めたが、曲の利用は引き続き無料。\n## なぜ重要か\n- 生成AIの普及で、権利のはっきりした「人が作った作品」であること自体が価値になりつつある\n## 今後の注目点\n- AI作曲ツールやAI曲のライブラリと並ぶなかで、作曲者への還元や利用の伸びが続くか",
+"dsrc": [
+{
+"title": "ITmedia NEWS:AIで曲を作れる時代に、フリーBGMサイト「OpenTracks」が伸び続けるワケ",
+"url": "https://www.itmedia.co.jp/news/article/2612/28/2000004374"
+}
+],
+"url": "https://www.itmedia.co.jp/news/article/2612/28/2000004374",
+"source": "ITmedia NEWS",
+"handle": "",
+"views": ""
+},
+{
 "id": "nbdl5ep",
 "kind": "news",
 "buzz": false,
@@ -368,6 +516,128 @@
 ],
 "url": "https://aisokuho.com/2026/12/28/3d-ai-studio%e3%81%8c%e5%a4%a7%e5%9e%8b%e3%82%a2%e3%83%83%e3%83%97%e3%83%87%e3%83%bc%e3%83%88%e3%80%82%e3%82%ad%e3%83%a3%e3%83%a9%e3%82%af%e3%82%bf%e3%83%bc%e3%82%92%e7%ab%8b%e4%bd%93%e5%8c%96",
 "source": "AI速報ドットコム",
+"handle": "",
+"views": ""
+},
+{
+"id": "n1il9dcu",
+"kind": "x",
+"buzz": true,
+"cat": "creative",
+"date": "2026-12-27",
+"added": "2026-12-29T09:22:07.000Z",
+"title": "AI製「鬼滅」ファン映画、著作権の申し立てで削除",
+"summary": "Xで1700万回以上再生された103分のAI製ファン映画が、著作権者の申し立てで見られなくなった。人気作をAIで長編化する二次創作の是非をめぐり議論が広がっている。",
+"ja": "ソニー側がAI製の『鬼滅の刃』ファン映画を削除させたというXのトレンド。原作の最終章を描いた103分の作品はXで大きな反響を呼んでいたが、著作権侵害を理由に公開できなくなったとまとめている。",
+"detail": "## ひとことで\n個人がAIで作った『鬼滅の刃』の長編ファン映画が、公開から数日で著作権者の申し立てにより削除され、海外で大きな話題になった。\n## ポイント\n- 作者のEzjieさんが12月26日にXへ投稿した103分の作品で、まだアニメ化されていない原作の最終章を描いていた\n- 再生は1700万回以上、いいねは2.1万。動画は「著作権者からの報告」を受けて無効化された\n- 制作は約5日、生成した映像は約1519本。動画にKling 4.5、音楽にSunoなどを使った\n- 申し立てた会社名は表示されていない。Sony Music Entertainment Japanは取材に答えず、Sony Picturesはコメントを控えた(TheWrap)\n## 背景\n作者は、他人の作品世界を借りた責任は自分にあると認め、今後は自分のオリジナル作品を作ると述べている。公開直後から、出来ばえへの称賛と無断の二次創作への批判が入り混じっていた。\n## なぜ重要か\n- 動画生成AIで個人が長編を作れるようになり、人気作品の権利者がどう対応するかを示す例になった\n## 今後の注目点\n- ほかのAI製ファン作品にも削除の動きが広がるか",
+"dsrc": [
+{
+"title": "Xのトレンド:Sony Takes Down AI-Generated Demon Slayer Fan Film",
+"url": "https://x.com/i/trending/2137071167718465820"
+},
+{
+"title": "TheWrap:AI-Generated 'Demon Slayer' Movie Taken Down for Copyright Infringement by Sony",
+"url": "https://www.thewrap.com/creative-content/movies/ai-generated-demon-slayer-movie-sony-copyright-takedown"
+},
+{
+"title": "Variety の投稿(X)",
+"url": "https://x.com/Variety/status/2137638992346558718"
+}
+],
+"url": "https://x.com/i/trending/2137071167718465820",
+"source": "Xのトレンド",
+"handle": "Xのトレンド",
+"views": "元動画の再生1700万回超"
+},
+{
+"id": "nxjxltq",
+"kind": "news",
+"buzz": false,
+"cat": "policy",
+"date": "2026-12-27",
+"added": "2026-12-29T09:22:04.000Z",
+"title": "PlayStationの規約、個人データをAI学習に使える内容に",
+"summary": "ソニーのPlayStationのプライバシーポリシーに、個人情報をAIなど新技術の開発や学習に使う可能性があるという文言が加わった。拒否するための設定項目は見当たらないと報じられている。",
+"ja": "",
+"detail": "## ひとことで\nPlayStationの利用者データがAIの学習に使われうることが、更新されたプライバシーポリシーから分かり、海外で話題になっている。\n## ポイント\n- 「サービス改善」の項目に、個人情報を新しい技術に使う可能性があるという文言が加わり、AIや機械学習モデルの開発・学習が含まれると説明されている\n- 改定は9月29日に施行済みで、利用者への知らせのメールは12月ごろに届いた\n- ポリシー上の個人情報には、プレイ画面の録画、ストアでの購入履歴、ほかのプレイヤーとのメッセージなどが含まれる。実際にどのデータを学習に使うかは明らかにされていない\n- 選択肢の一覧にAI学習を拒否する項目はなく、子どものアカウントにも特別な扱いはない。英国や欧州では法律にもとづいて異議を申し立てられる\n## 背景\n3月時点の米国版ポリシーにはAIへの言及がなかったと、ゲーム系メディアのInven Globalが伝えている。\n## なぜ重要か\n- 多数のゲーム利用者のデータがAI開発に使われうるため、同意のあり方が問われる\n## 今後の注目点\n- ソニーが具体的な利用範囲や拒否の方法を示すか",
+"dsrc": [
+{
+"title": "TechSpot:Sony's new privacy policy lets it train AI on PlayStation data",
+"url": "https://techspot.com/news/115119-sony-new-privacy-policy-train-ai-playstation-data.html"
+},
+{
+"title": "Inven Global:PlayStation privacy policy says personal data may train AI",
+"url": "https://www.invenglobal.com/articles/30477/ai-powered-tools-and-capabilities-playstation-privacy-policy-says-personal-data-may-train-ai"
+}
+],
+"url": "https://techspot.com/news/115119-sony-new-privacy-policy-train-ai-playstation-data.html",
+"source": "TechSpot",
+"handle": "",
+"views": ""
+},
+{
+"id": "n19nz41a",
+"kind": "news",
+"buzz": false,
+"cat": "biz",
+"date": "2026-12-27",
+"added": "2026-12-29T09:22:03.000Z",
+"title": "中国のAIトークン利用が1日1200兆超 5カ月で2倍以上",
+"summary": "中国の国家データ局によると、国内のAIの1日あたりトークン利用量が11月末に1200兆を超えた。6月の約500兆から5カ月ほどで2倍以上に増え、2024年初めの約1000億から急拡大している。",
+"ja": "",
+"detail": "## ひとことで\n中国でAIが処理する文字量(トークン)が急増していることを、政府のデータ担当機関が明らかにした。\n## ポイント\n- 国家データ局の劉烈宏局長が、北京で開かれた全国データ業務会議で示した\n- 1日あたりの利用量は2024年初めの約1000億から、2026年6月に約500兆、11月末には1200兆超へ増えた\n- 2027年は、トークンに関わる経済活動の育成、データ市場の統一、産業別の高品質データセット作りなどを進める方針\n## 背景\n中国は第15次五カ年計画(2026〜2030年)のもとで「デジタル中国」の大型事業を進めており、2026年には国有の国家データグループの設立などもあった。\n## なぜ重要か\n- AIがどれだけ使われているかを示す数字で、計算資源や電力の需要を考える材料になる\n## 今後の注目点\n- 2027年も同じペースで伸びが続くか",
+"dsrc": [
+{
+"title": "CGTN:China's daily token usage tops 1.2 quadrillion",
+"url": "https://news.cgtn.com/news/2026-12-27/China-s-daily-token-usage-tops-1-2-quadrillion-1Tdvzwvkw92/p.html"
+}
+],
+"url": "https://news.cgtn.com/news/2026-12-27/China-s-daily-token-usage-tops-1-2-quadrillion-1Tdvzwvkw92/p.html",
+"source": "CGTN",
+"handle": "",
+"views": ""
+},
+{
+"id": "nx45slh",
+"kind": "news",
+"buzz": false,
+"cat": "biz",
+"date": "2026-12-27",
+"added": "2026-12-29T09:22:01.000Z",
+"title": "米国のAI計算能力、2028年までに5倍超へ アポロ予測",
+"summary": "米投資会社アポロのチーフエコノミストが、Epoch AIのデータをもとに、米国の大規模AIデータセンターが生み出す計算量は2026年から2028年に約5.7倍に増えるとの見通しを示した。",
+"ja": "",
+"detail": "## ひとことで\n米国のAI向け計算能力が、この2年で大きく膨らむという予測が示された。\n## ポイント\n- 筆者はアポロのパートナーでチーフエコノミストのトーステン・スロック氏\n- 提供される計算量は、H100換算で2026年の約1300万「H100年」から2028年に約7400万へ増える\n- 設置済みの能力はH100換算で約1700万台分から5800万台分へ、3倍以上になる見込み\n- データはEpoch AIの「AI Data Center Timelines」(12月14日時点)で、2027〜28年の値は稼働時期の予測にもとづく\n## 背景\nEpoch AIはAIデータセンターの稼働時期を追跡するデータを公開しており、アポロはそれを使って米国分の伸びを示した。\n## なぜ重要か\n- 計算資源の急増はモデルの性能向上を後押しする一方、投資に見合う収益が得られるかという問いも大きくする\n## 今後の注目点\n- 計画どおりにデータセンターが稼働するか\n- 増えた計算資源に見合う需要が生まれるか",
+"dsrc": [
+{
+"title": "Apollo The Daily Spark:US AI Compute to More Than Quintuple by 2028",
+"url": "https://apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028"
+}
+],
+"url": "https://apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
+"source": "Apollo",
+"handle": "",
+"views": ""
+},
+{
+"id": "naeg8nv",
+"kind": "news",
+"buzz": false,
+"cat": "creative",
+"date": "2026-12-27",
+"added": "2026-12-29T09:21:59.000Z",
+"title": "配信で人気の「Marbles on Stream」、AI使用の開示で低評価が殺到",
+"summary": "Twitch配信で使われるゲーム「Marbles on Stream」の開発元が、季節の絵や宣伝画像に生成AIを使ったとSteamで開示した。直後から低評価が相次ぎ、利用をやめる配信者も出ている。",
+"ja": "",
+"detail": "## ひとことで\n配信者向けの人気ゲームが生成AIの使用を明らかにしたところ、配信者のボイコットとSteamでの低評価が一気に広がった。\n## ポイント\n- 開発元のPixel by Pixel Studiosは、季節ごとのアート、ロード画面、宣伝用の画像にAIを使ったとストアページで開示した\n- 開示後約35時間の新規レビュー21件のうち20件が否定的で、いずれもAIに触れていた。直近30日の評価は87件中好評17%の「非常に不評」に下がった\n- 開発元は、アーティストは今もモデルや質感、マップなどを作っており、AIで職を失った人はいないと説明。AIで長年のクラッシュを直せたとも述べた\n- 配信者のMurphyObv氏は今後AIを配信で使わないと表明し、ほかの配信者にも代わりの手段を探すよう呼びかけた\n## 背景\nSteamでは生成AIを使ったゲームに開示が求められており、その開示をきっかけに反発が起きる例が続いている。\n## なぜ重要か\n- 開示は透明性を高める一方で評価に直結するため、開発者や配信者がAIの扱いに慎重になっている\n## 今後の注目点\n- 開発元が素材の差し替えなどの対応をとるか",
+"dsrc": [
+{
+"title": "Dexerto:Marbles on Stream review bombed as streamers quit over AI disclosure",
+"url": "https://www.dexerto.com/uncategorized/marbles-on-stream-review-bombed-as-streamers-quit-over-ai-disclosure-3439510"
+}
+],
+"url": "https://www.dexerto.com/uncategorized/marbles-on-stream-review-bombed-as-streamers-quit-over-ai-disclosure-3439510",
+"source": "Dexerto",
 "handle": "",
 "views": ""
 },
