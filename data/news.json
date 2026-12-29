@@ -1,5 +1,275 @@
 [
 {
+"id": "netrxpw",
+"kind": "news",
+"buzz": false,
+"cat": "research",
+"date": "2026-12-30",
+"added": "2026-12-29T22:27:32.000Z",
+"title": "匿名の人物、AI支援でラングランズ相互律の証明を公開",
+"summary": "数学の大統一理論とも呼ばれるラングランズ・プログラムの中心部分を、AIの助けで証明したとする約1800万行のLeanコードがGitHubに公開された。検証は途中で、正しいかはまだ確定していない。",
+"ja": "",
+"detail": "## ひとことで\n名前を明かさない人物が、AIの助けを借りてラングランズ相互律(数体上の一般線形群の場合)を証明したとする形式証明をGitHubに公開した。\n## ポイント\n- 証明は、数学の証明をコンピューターで1歩ずつ確かめられる言語Leanで書かれ、約1800万行、書き出すと100GB近くになる\n- 添えられた文書は、リーマン予想も結果に含まれるとしている\n- MITのアンドリュー・サザーランド氏がClaude Codeを使って独立に検査し、英国時間29日午後の時点で8つの検査のうち5つが通り、不合格はなかった\n- どのAIモデルや研究所が関わったかは明らかにされていない\n## 背景\n検査がすべて通っても、Leanの標準的な前提のもとで論理に矛盾がないと分かるだけで、定理が本来の意味どおりに書かれているかは専門家が定義を確かめる必要がある。読みにくいAI製の証明には、数学者から反発も出ている。\n## なぜ重要か\n- 本物なら、数学の最難関級の問題にAIが深く関わった例になる\n## 今後の注目点\n- 残りの検査の結果と、専門家による定義の確認",
+"dsrc": [
+{
+"title": "Startup Fortune:An anonymous AI proof claims a huge piece of the Langlands program",
+"url": "https://startupfortune.com/an-anonymous-ai-proof-claims-a-huge-piece-of-the-langlands-program"
+}
+],
+"url": "https://startupfortune.com/an-anonymous-ai-proof-claims-a-huge-piece-of-the-langlands-program",
+"source": "Startup Fortune",
+"handle": "",
+"views": ""
+},
+{
+"id": "n13nbrry",
+"kind": "x",
+"buzz": true,
+"cat": "policy",
+"date": "2026-12-29",
+"added": "2026-12-29T22:27:34.000Z",
+"title": "Gemini 4のコード流出 Googleが侵入被害を公表",
+"summary": "Googleが、テスト環境への侵入でGemini 4の2モデルのコードを盗まれたと公表。大手AI企業のモデルが外部に盗まれた例として注目され、重みまで渡ったかが焦点になっている。",
+"ja": "Googleが、クリスマスの攻撃でGemini 4のHydrogenとCarbonのコードを盗まれたと認めたというXのトレンド。社員の認証情報に関わる弱点を突かれたが、顧客のデータには触れられていないとまとめている。",
+"detail": "## ひとことで\nGoogleが、Geminiを動かすテスト環境に侵入され、2つのモデルのコードの写しを持ち出されたと公表した。\n## ポイント\n- 侵入は12月24〜25日。社員の認証情報に関わる弱点が使われた\n- 対象はGemini 4 HydrogenとCarbonで、Googleは「コードの写し」と説明している。重み(学習済みの数値)も盗まれたかは明らかにしていない\n- モデルの改ざん、内部の関与、顧客・利用者・学習データへのアクセスの形跡はないとしている\n- 親会社のAlphabetは、米証券取引委員会(SEC)にも重大なサイバー事案として届け出た\n## 背景\nGoogleは、自社や他社のモデルを写し取ったり蒸留したりしようとする試みがこれまでにも何度もあったと述べている。攻撃者は特定されておらず、捜査当局と協力している。\n## なぜ重要か\n- 最先端モデルの開発元が、モデルそのものを狙う攻撃の標的になっていることがはっきりした\n## 今後の注目点\n- 盗まれたものに重みが含まれていたかどうかと、攻撃者の特定",
+"dsrc": [
+{
+"title": "Xのトレンド:Google Hacker Steals Gemini AI Model Code in Christmas Breach",
+"url": "https://x.com/i/trending/2137924070259953941"
+},
+{
+"title": "The Next Web:Google says a hacker stole Gemini 4 Carbon and Hydrogen code",
+"url": "https://thenextweb.com/news/google-gemini-4-code-stolen-hydrogen-carbon-breach"
+}
+],
+"url": "https://x.com/i/trending/2137924070259953941",
+"source": "Xのトレンド",
+"handle": "Xのトレンド",
+"views": ""
+},
+{
+"id": "n19zspl8",
+"kind": "news",
+"buzz": false,
+"cat": "policy",
+"date": "2026-12-29",
+"added": "2026-12-29T22:27:33.000Z",
+"title": "米下院、AI大手5社のCEOを2月9日の公聴会に",
+"summary": "米下院エネルギー・商業委員会が、マスク、アルトマン、アモデイ、ザッカーバーグ、ピチャイの5氏を招き、AIの安全性を問う公聴会を開く。5人とも召喚状なしで証言に応じた。",
+"ja": "",
+"detail": "## ひとことで\n米下院のエネルギー・商業委員会が、AIの安全性をテーマに主要5社のトップをそろって呼ぶ公聴会を2月9日に開く。\n## ポイント\n- 対象はSpaceXのマスク氏、OpenAIのアルトマン氏、Anthropicのアモデイ氏、Metaのザッカーバーグ氏、Alphabetのピチャイ氏\n- 委員会の広報によると、5人とも召喚状なしで証言に同意した\n- 次期委員長のパローン議員は、AIに守らせる強制力のあるルールが必要だと主張している\n- 民主党は、どのAIも確実に止められるようにすることなどを含む10項目の計画を掲げている\n## 背景\nAIが脆弱性の悪用など攻撃に使われる例が続き、議会で規制を求める声が強まっている。マスク氏とアルトマン氏はOpenAIの組織改編をめぐって法廷で争ってきた。\n## なぜ重要か\n- 最先端AIを開発する企業のトップが、一度に議会で証言する異例の場になる\n## 今後の注目点\n- 安全対策の義務化など、具体的な法案につながるか",
+"dsrc": [
+{
+"title": "The Spokesman-Review:Musk, Altman, Zuckerberg, Amodei to testify at House AI hearing",
+"url": "https://www.spokesman.com/stories/2026/dec/29/musk-altman-zuckerberg-amodei-to-testify-at-house-"
+}
+],
+"url": "https://www.spokesman.com/stories/2026/dec/29/musk-altman-zuckerberg-amodei-to-testify-at-house-",
+"source": "The Spokesman-Review(Bloomberg)",
+"handle": "",
+"views": ""
+},
+{
+"id": "nxk40by",
+"kind": "news",
+"buzz": false,
+"cat": "biz",
+"date": "2026-12-29",
+"added": "2026-12-29T22:27:31.000Z",
+"title": "AWS、最新AIチップの新規予約を大口割引の対象外に",
+"summary": "AWSが、Nvidiaの最新チップVera Rubinを期間予約するサービスなどを大口顧客の割引の対象から外した。12月1日以降に始まった提供が対象で、契約上の扱いに疑問の声も出ている。",
+"ja": "",
+"detail": "## ひとことで\nAWSが、最新のAIチップを借りる新しい予約の提供に、大口契約で約束した割引を使えないようにした。\n## ポイント\n- 「割引の対象外サービス」の一覧に、Capacity BlocksとFlexible Training Plansの2項目を加えた\n- 対象は12月1日以降に始まった提供で、同じ日に貸し出しを始めたNvidiaのVera Rubinが含まれる\n- 72チップの最大構成は1時間約2083ドル、1週間で約35万ドルかかる\n- クラウド料金に詳しいコーリー・クイン氏は、15%割引の顧客なら1台あたり週約5万ドルの負担増になると試算し、悪い前例だと批判した\n## 背景\nAWSは2026年1月にGPUの料金を約15%、7月にさらに約20%上げている。古い提供分は引き続き割引の対象になる。\n## なぜ重要か\n- AIの開発や運用にかかる費用が、大口契約の割引でも抑えにくくなってきた\n## 今後の注目点\n- ほかのクラウド各社も同じような扱いに動くか",
+"dsrc": [
+{
+"title": "The Next Web:AWS ends discounts on new AI chip bookings, The Register reports",
+"url": "https://thenextweb.com/news/aws-discounts-new-ai-chip-bookings-capacity-blocks"
+}
+],
+"url": "https://thenextweb.com/news/aws-discounts-new-ai-chip-bookings-capacity-blocks",
+"source": "The Next Web",
+"handle": "",
+"views": ""
+},
+{
+"id": "n1ju2hsq",
+"kind": "news",
+"buzz": false,
+"cat": "biz",
+"date": "2026-12-29",
+"added": "2026-12-29T22:27:30.000Z",
+"title": "アント系ロボットAIのRobbyant、約8.4億ドルを調達",
+"summary": "アント・グループが設立したロボット向けAI企業Robbyantが、シリーズAで60億元(約8億4000万ドル)を集めた。ロボットのための基盤モデルの開発と実用化を急ぐ。",
+"ja": "",
+"detail": "## ひとことで\n中国のアント・グループが2024年12月に設立したRobbyantが、ロボット向けAIの開発資金として大型の資金調達を発表した。\n## ポイント\n- シリーズAで60億元(約8億4000万ドル)を調達し、20社以上の戦略・金融投資家が加わった\n- 資金は主に、ロボットの体を前提に作る「身体性ネイティブ」の基盤モデルの開発と商用化に使う\n- 空間の精密な把握、変わる環境とのやり取り、さまざまな物を器用に扱う力を強みに挙げている\n- 企業価値と投資家の名前は公表されていない\n## 背景\n同社はロボットのための汎用的な知能を作り、業界の協力相手とともに開かれた仕組みを広げるとしている。\n## なぜ重要か\n- ロボットの「頭脳」となるAIの分野で、中国勢への資金の流れが一段と大きくなっている\n## 今後の注目点\n- 基盤モデルを公開する時期と、実際の導入先",
+"dsrc": [
+{
+"title": "Business Recorder:Ant Group-founded AI firm Robbyant raises $840 million in funding round",
+"url": "https://www.brecorder.com/news/40455794/ant-group-founded-ai-firm-robbyant-raises-840-million-in-funding-round"
+}
+],
+"url": "https://www.brecorder.com/news/40455794/ant-group-founded-ai-firm-robbyant-raises-840-million-in-funding-round",
+"source": "Business Recorder(Reuters)",
+"handle": "",
+"views": ""
+},
+{
+"id": "n1wbxhql",
+"kind": "news",
+"buzz": false,
+"cat": "jp",
+"date": "2026-12-29",
+"added": "2026-12-29T22:27:28.000Z",
+"title": "デジタル庁、マイナカードの耐量子暗号移行へ作業部会",
+"summary": "デジタル庁が12月25日、暗号の安全性と耐量子暗号への移行を扱う作業部会を設けた。最先端AIの進歩などを理由に、政府システムとマイナンバーカードの対策を急ぐ。",
+"ja": "",
+"detail": "## ひとことで\nデジタル庁が、政府のシステムとマイナンバーカードの暗号を、量子コンピューターでも破られにくい方式(耐量子暗号)へ移す準備を本格的に始めた。\n## ポイント\n- 12月25日に「暗号安全性・PQC移行タスクフォース」を設け、同じ日に初会合を開いた。デジタル監が座長を務める\n- 設けた理由として、最先端AIの進歩と、将来の量子コンピューターがRSAなど今の公開鍵暗号を破るおそれを挙げている\n- マイナンバーカードは10月から専門家の検討会で議論しており、2027年3月ごろに取りまとめる予定\n- 同じ日に高市首相は、優先度の高い政府システムを2031年までに移すよう指示した(政府全体の目標は2035年)\n## 背景\nAI企業が既存の暗号の弱点を見つけたことを受け、移行を前倒しする動きが出ている。政府全体の移行計画は2026年度中に決める予定。\n## なぜ重要か\n- 多くの国民が持つマイナンバーカードの安全性に直結する\n## 今後の注目点\n- 2026年度中に決まる政府の移行計画と、カードの具体的な日程",
+"dsrc": [
+{
+"title": "Ledge.ai:AI企業による暗号技術の弱点発見を受け、日本政府も耐量子暗号への移行を加速",
+"url": "https://ledge.ai/articles/digital_agency_mynumber_pqc"
+},
+{
+"title": "JAPANSecuritySummit Update:デジタル庁、PQC移行に向けたタスクフォースを設置",
+"url": "https://japansecuritysummit.org/2026/12/15582"
+},
+{
+"title": "NOVAIST:政府、耐量子計算機暗号への移行を加速",
+"url": "https://novaist.jp/articles/japan-post-quantum-migration"
+}
+],
+"url": "https://ledge.ai/articles/digital_agency_mynumber_pqc",
+"source": "Ledge.ai",
+"handle": "",
+"views": ""
+},
+{
+"id": "n1ufiyko",
+"kind": "x",
+"buzz": false,
+"cat": "model",
+"date": "2026-12-29",
+"added": "2026-12-29T22:27:27.000Z",
+"title": "マスク氏「Grok 4.8は社内と提携先でベータ試験中」",
+"summary": "次のGrokが火曜に出るという予測に対し、マスク氏はSpaceXやTesla、信頼できる提携先の中でベータ試験をしている段階だと答えた。一般公開の日程は示していない。",
+"ja": "次のGrokが火曜に出る確率を90%とした予測市場の投稿に、マスク氏が「今はSpaceXとTesla、信頼できる提携先の中でベータ試験をしているだけ」と返信し、まだ一般向けの公開ではないことを示した。",
+"detail": "## ひとことで\nSpaceXAIの次期モデルGrok 4.8について、マスク氏が一般公開ではなく、限られた範囲でベータ試験をしていると説明した。\n## ポイント\n- 予測市場Polymarketが「火曜に次のGrokが出る確率90%」と投稿したことへの返信だった\n- 試験の場はSpaceX、Tesla、名前を明かさない提携先。ほかの人がいつ使えるようになるかは示していない\n- 別の投稿では、Grok 4.8には従来のコーディング評価が簡単すぎたため、新しいCodebench v5を作ったと述べた(点数は未公表)\n- 以前に示した社内の図では、Artificial Analysisの指数で56.8点としていた(独立した評価は未確認)\n## 背景\nマスク氏は12月24日、クリスマス明けに少なくともベータ版を出すと述べていた。11月の時点では、Grok Botの利用者に限って先に出す計画だった。\n## なぜ重要か\n- 一般の利用者やAPIで使えるようになるのは、まだ先になる見込み\n## 今後の注目点\n- 一般公開の時期と、APIでの提供や料金",
+"dsrc": [
+{
+"title": "Elon Musk の投稿(X)",
+"url": "https://x.com/elonmusk/status/2137710054447194571"
+},
+{
+"title": "Tesla North:Grok 4.8 Beta: Who Gets It First and When You Can Try It",
+"url": "https://teslanorth.com/2026/12/28/musk-grok-4-8-beta-limited-spacex-tesla-partners"
+}
+],
+"url": "https://x.com/elonmusk/status/2137710054447194571",
+"source": "Elon Musk",
+"handle": "@elonmusk",
+"views": ""
+},
+{
+"id": "naa8pha",
+"kind": "news",
+"buzz": false,
+"cat": "biz",
+"date": "2026-12-29",
+"added": "2026-12-29T22:27:25.000Z",
+"title": "Apple削除のAI会話アプリTipsy Chat、評価額10億ドル超",
+"summary": "Appleのストアから10月に削除された中国系のAIコンパニオンアプリTipsy Chatが、約3000万ドルの調達で企業価値10億ドル超と評価された。前回の評価の2倍になる。",
+"ja": "",
+"detail": "## ひとことで\n性的な内容への懸念からAppleのストアを外されたAIキャラクターとの会話アプリが、それでも投資家から高い評価を受けた。\n## ポイント\n- 約3000万ドルの資金調達を終え、企業価値は10億ドル超と前回の2倍になった。5Y Capitalが主導し、Makers Fundも加わった\n- 10月に米国など主要市場のApp Storeから削除されたが、Androidとウェブでは使える\n- 削除前の9月は月に約260万人がスマホで使い、主な市場はメキシコ、米国、チリ\n- 7〜9月の利用者の支出は月平均1240万ドル超と推計され、Character.AIなど競合の2倍以上\n## 背景\n北京と上海に数百人のチームを持つが、中国本土ではサービスをしていない。以前の出資者にはアリババや百度などが名を連ねる。\n## なぜ重要か\n- AIキャラクターと会話するアプリが、大きな収益を生む市場になっていることを示す\n## 今後の注目点\n- アプリストアの審査や表現の規制が、こうしたアプリにどこまで及ぶか",
+"dsrc": [
+{
+"title": "Free Malaysia Today:Chinese AI companion app barred by Apple hits US$1bil valuation",
+"url": "https://www.freemalaysiatoday.com/category/business/2026/12/29/chinese-ai-companion-app-barred-by-apple-hits-us-1bil-valuation"
+}
+],
+"url": "https://www.freemalaysiatoday.com/category/business/2026/12/29/chinese-ai-companion-app-barred-by-apple-hits-us-1bil-valuation",
+"source": "Free Malaysia Today(Bloomberg)",
+"handle": "",
+"views": ""
+},
+{
+"id": "n1tsg5a",
+"kind": "news",
+"buzz": false,
+"cat": "model",
+"date": "2026-12-29",
+"added": "2026-12-29T22:27:24.000Z",
+"title": "中国Moore Threads、96GB搭載のGPU「MTT S180」",
+"summary": "中国のGPUメーカーMoore Threadsが、96GBのメモリーを積むゲーム・ローカルAI向けのGPU「MTT S180」を発表した。RTX 5080より速いと主張するが、価格や発売時期は未公表。",
+"ja": "",
+"detail": "## ひとことで\n中国のMoore Threadsが、手元のPCで大きなAIモデルを動かすことも狙った大容量メモリーのGPUを発表した。\n## ポイント\n- メモリーは96GBで、帯域は毎秒920GB。AIの演算性能はFP4で920TFLOPSとしている\n- DeepSeek V4-Flashの入力処理でRTX 5080の最大7倍、文章の生成で最大2.9倍速いと同社は主張している\n- 用途はゲーム、映像制作、ローカルでのAI推論など\n- 価格と発売時期は未公表。12月29日の開示では、主要顧客と要件や受注を話し合っている段階で、新製品の売上はまだないとしている\n## 背景\n北京で開いた開発者会議で発表した。業務向けには、192GBのメモリーを積む「MTT X500」も示した。\n## なぜ重要か\n- 大きなモデルを手元で動かしたい個人や企業にとって、選択肢が増える可能性がある\n## 今後の注目点\n- 実際の価格と、第三者による性能の評価",
+"dsrc": [
+{
+"title": "Analytics India Magazine:China's Moore Threads Takes On NVIDIA With 96 GB GPU for Gaming, Local AI",
+"url": "https://analyticsindiamag.com/ai-news/moore-threads-takes-aim-at-nvidia-with-new-mtt-s180-gpu"
+}
+],
+"url": "https://analyticsindiamag.com/ai-news/moore-threads-takes-aim-at-nvidia-with-new-mtt-s180-gpu",
+"source": "Analytics India Magazine",
+"handle": "",
+"views": ""
+},
+{
+"id": "nlblm2d",
+"kind": "x",
+"buzz": true,
+"cat": "jp",
+"date": "2026-12-28",
+"added": "2026-12-29T22:27:26.000Z",
+"title": "安野貴博氏「AI時代の7つの戦い」 全勝が必要と提言",
+"summary": "安野貴博氏が、今後10年で人類が全部勝たなければならない7つの課題をnoteで示し、Xのトレンドに入った。課題どうしのつながりや具体的な対策案まで示した点が反響を呼んだ。",
+"ja": "",
+"detail": "## ひとことで\n安野貴博氏がnoteで、AI時代に人類が負けられない7つの課題とその対策案をまとめたエッセイを公開し、Xで話題になった。\n## ポイント\n- 7つは、悪意ある人によるAIの悪用、富と権力の一部企業への集中、大国間の対立の暴走、持ち主のいない「野良AI」、意図を確かめられない超知能、AIの電力消費と環境、そして「自分自身」(AIが何でもする世界での生きがい)\n- 6勝1敗でも大きな被害になりうるとして、全勝が必要だと主張している\n- 課題どうしはつながっており、悪用を防ぐための監視の強化が監視社会につながるように、ひとつの対策が別の課題を悪化させうると指摘した\n- 対策案として、AIを検証する国際原子力機関(IAEA)のような組織や、誰もが役割を持てる「ユニバーサル・ベーシック・ロール」などを挙げた\n## 背景\nエッセイは12月28日夜にnoteで公開された。年末にかけて、AIの急速な進歩とリスクをめぐる議論が国内外で増えている。\n## なぜ重要か\n- AIのリスクを、技術・経済・安全保障・個人の生き方まで1枚の地図で整理した提言として読まれている\n## 今後の注目点\n- 提言が政策の議論にどう生かされるか",
+"dsrc": [
+{
+"title": "Xのトレンド:安野貴博氏がAI時代の7つの戦いを提言",
+"url": "https://x.com/i/trending/2137579265768259751"
+},
+{
+"title": "安野貴博(note):これから10年で人類が全勝しなければならないAI時代の7つの戦い",
+"url": "https://note.com/takahiroanno/n/n3e38ba985fbb"
+}
+],
+"url": "https://x.com/i/trending/2137579265768259751",
+"source": "Xのトレンド",
+"handle": "Xのトレンド",
+"views": ""
+},
+{
+"id": "nu2mms5",
+"kind": "news",
+"buzz": false,
+"cat": "creative",
+"date": "2026-12-28",
+"added": "2026-12-29T22:27:23.000Z",
+"title": "「Dr.STONE」コラボカフェ、生成AIで告知画像を誤改変し謝罪",
+"summary": "コラボカフェの告知画像の文字を直そうと生成AIの編集機能を使ったところ、キャラクターの絵やロゴまで変わってしまった。運営会社は謝罪し、全4会場の予約金を返金する。",
+"ja": "",
+"detail": "## ひとことで\nアニメ『Dr.STONE』のコラボカフェで、告知画像を生成AIで編集した結果、公式に認められたものと違う絵になり、運営会社が謝罪した。\n## ポイント\n- 問題の画像は12月17日に東京会場の予約枠の追加を知らせたもの。文字を直すためにAIの画像編集機能を使い、意図せずイラストやロゴも変わった\n- 運営のX CAFEは27日に公式Xで、原作者や製作委員会、ファンに謝罪し、画像を取り下げた\n- 東京・京都・広島・福岡の全4会場で、予約金1600円(税込)を希望者に全額返す。それまでは返金を受け付けていなかった\n- 対象はこの告知画像で、カフェのすべてのイラストや商品ではないと説明している\n## 背景\n東京と京都の会場は12月18日から1月24日まで、広島と福岡は1月15日から31日まで開かれる。返金は来店前日の20時までに問い合わせフォームから申し出る形をとる。\n## なぜ重要か\n- 文字の修正のような軽い作業でも、AIの編集が絵そのものを変えてしまう危うさが表れた\n## 今後の注目点\n- 版権のある画像を扱う企業が、AI編集の確認の手順をどう整えるか",
+"dsrc": [
+{
+"title": "スポニチアネックス(Yahoo!ニュース):「Dr.STONE」コラボカフェ 告知を「生成AIで編集」しキャラやロゴを誤改変 謝罪",
+"url": "https://news.yahoo.co.jp/articles/feac298a4c0a5df7c9467a359d561dd637cb3e06"
+},
+{
+"title": "ひまなねこのひまつぶし:Dr.STONEコラボカフェが告知画像の誤改変を謝罪",
+"url": "https://himanekoblog.hatenablog.com/entry/2026/12/28/181624"
+},
+{
+"title": "X CAFE の投稿(X)",
+"url": "https://x.com/XCafe_O/status/2137144604617273641"
+}
+],
+"url": "https://news.yahoo.co.jp/articles/feac298a4c0a5df7c9467a359d561dd637cb3e06",
+"source": "スポニチアネックス(Yahoo!ニュース)",
+"handle": "",
+"views": ""
+},
+{
 "id": "n1dl5b8i",
 "kind": "news",
 "buzz": false,
