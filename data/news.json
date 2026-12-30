@@ -22,6 +22,210 @@
 "views": ""
 },
 {
+"id": "n15cyyc1",
+"kind": "news",
+"buzz": false,
+"cat": "biz",
+"date": "2026-12-29",
+"added": "2026-12-30T09:15:36.000Z",
+"title": "MetaのAI責任者ワン氏、非公開の場で「大手が経済を空洞化」",
+"summary": "MetaのAI責任者アレクサンダー・ワン氏が、夏の非公開イベントで、AIは事業づくりで人を上回り大手が経済を空洞化させうると語っていたと米紙が報道。同氏は侮辱的な言葉を謝罪した。",
+"ja": "",
+"detail": "## ひとことで\nMetaの最高AI責任者アレクサンダー・ワン氏が、起業家向けの非公開の場で、会社の公式な説明とは違う厳しいAIの見通しを語っていたことが分かった。\n## ポイント\n- 録音はニューヨーク・タイムズが入手した。場は投資会社Greenoaksが今夏に開いたイベント\n- ワン氏は、AIは事業づくりで人より優れるようになり、Metaのような大手が経済を空洞化させうると話した\n- AIが生む富は政府が再分配し、世界は「ノルウェーのよう」になるかもしれないとも述べた\n- ワン氏はXで、人を侮辱する言葉を使ったことを謝罪する一方、報道の抜粋は文脈を欠くと反論した\n## 背景\nザッカーバーグCEOは、AIは働く人を置き換えるのではなく力づけるものだと公に説明してきた。主催者側は、議論を促すために意図して挑発的に問いかけたと説明している。\n## なぜ重要か\n- AI大手の幹部の本音と公式の説明のずれが、雇用への不安を強めうる\n## 今後の注目点\n- Metaの社内外の反応と、AIと雇用をめぐる議論への影響",
+"dsrc": [
+{
+"title": "TechCrunch:Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+"url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture"
+}
+],
+"url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture",
+"source": "TechCrunch",
+"handle": "",
+"views": ""
+},
+{
+"id": "nemwl0s",
+"kind": "news",
+"buzz": false,
+"cat": "biz",
+"date": "2026-12-29",
+"added": "2026-12-30T09:15:35.000Z",
+"title": "Claude解約を呼びかける「DeClaude」 HNで2000点超",
+"summary": "AnthropicのClaudeの解約と乗り換えを呼びかけるサイト「DeClaude」が登場し、Hacker Newsで2000点を超えた。既定モデルの切り替えや断りの増加への不満が背景にある。",
+"ja": "",
+"detail": "## ひとことで\nClaudeの利用をやめて別のAIへ移るよう呼びかけるサイト「DeClaude」が開設され、開発者の間で大きな話題になった。\n## ポイント\n- サイトは不満の報告、乗り換えの助言、移行の手順をまとめて随時更新している。個々の報告は検証されていない\n- Hacker Newsでは紹介スレッドが2026点、コメント517件を集めた\n- 不満の一つは、12月21日のClaude Code 2.1.354で、多くの利用者の選択モデルが5.6系に切り替わったこと\n- 暗号解読や事前学習の制限に当たるとして、トークナイザーの作業や数学の課題などを断られた例も挙がっている\n## 背景\nAnthropicは12月、新しいClaudeをAIの事前学習に使うことを制限すると発表し、研究者から反発が出ていた。直近では、Claude Desktopの端末情報の収集も批判を浴びた。\n## なぜ重要か\n- 有料利用者の離反の動きとして、Anthropicの事業に影響しうる\n## 今後の注目点\n- 解約が実際にどこまで広がるか、Anthropicが方針を見直すか",
+"dsrc": [
+{
+"title": "The Factum:Community Campaign Urges Claude Cancellations After Claude Code 2.1.354 Defaults",
+"url": "https://thefactum.ai/articles/7d04da5b-002e-477d-8409-513ad58f6671"
+},
+{
+"title": "GitHub:Hacker News AI Digest 2026-12-30(agents-radar #4956)",
+"url": "https://github.com/duanyytop/agents-radar/issues/4956"
+},
+{
+"title": "Business Insider Japan:「さらば、Claude」…アンソロピックの方針転換にAI研究者が猛反発",
+"url": "https://www.businessinsider.jp/article/2612-anthropic-claude-boycott-subscription-cancel"
+}
+],
+"url": "https://thefactum.ai/articles/7d04da5b-002e-477d-8409-513ad58f6671",
+"source": "The Factum",
+"handle": "",
+"views": "Hacker Newsで2026点"
+},
+{
+"id": "nydnzqb",
+"kind": "x",
+"buzz": false,
+"cat": "model",
+"date": "2026-12-29",
+"added": "2026-12-30T09:15:34.000Z",
+"title": "1X、家庭用人型ロボ「NEO」の初出荷を開始",
+"summary": "1Xが家庭用の人型ロボット「NEO」の出荷を始めた。まずはサンフランシスコ周辺で、予約していた社員の知人や家族に届ける。人が遠隔で操る「Expert Mode」は製品から外した。",
+"ja": "家庭用の人型ロボット「NEO」の納品が始まったことを、届ける様子の動画で伝えた。最初の届け先は社員の知人や家族に限り、本体で動くAIによる自律的な動作へ進めていくとしている。",
+"detail": "## ひとことで\nOpenAIも出資する1Xが、家庭用の人型ロボット「NEO」の最初の出荷を12月に始めた。\n## ポイント\n- 最初の届け先はサンフランシスコ湾岸地域の、予約していた社員の知人や家族。届けた台数は明らかにしていない\n- 開発者向けは2027年に届け、ほかの予約者への時期は今後示すとしている\n- 人が遠隔で操る「Expert Mode」は製品から外し、自社の世界モデルによる自律動作に頼る\n- 価格は2万ドルか月499ドル。予約は受付から5日間で1万件を超えた\n## 背景\n1Xは10月の時点では、開発者に12月に届けるとしていた。結果として、一般の予約者より先に身内から届ける形になった。\n## なぜ重要か\n- 人型ロボットが実際の家庭に入る最初期の例になる\n## 今後の注目点\n- 家庭での自律動作の出来と、一般の予約者への出荷時期",
+"dsrc": [
+{
+"title": "1X(@1x_tech)のX投稿",
+"url": "https://x.com/1x_tech/status/2137967623778582989"
+},
+{
+"title": "Humanoids Daily:1X Starts NEO Deliveries With Friends and Family, Pushes Developers to 2027",
+"url": "https://www.humanoidsdaily.com/news/1x-neo-deliveries-start-friends-family-developers-2027"
+}
+],
+"url": "https://x.com/1x_tech/status/2137967623778582989",
+"source": "1X",
+"handle": "@1x_tech",
+"views": ""
+},
+{
+"id": "n12pwo4i",
+"kind": "x",
+"buzz": true,
+"cat": "creative",
+"date": "2026-12-29",
+"added": "2026-12-30T09:15:33.000Z",
+"title": "Speridlabs「Mundus」公開 家庭用GPUで3D世界を生成",
+"summary": "家庭用GPU1枚で動くオープンな3D世界モデルとして発表し、表示は約186万に達した。文章や写真から歩き回れる3D空間を作り、ゲームエンジンに持ち込める点が注目された。",
+"ja": "家庭用GPU1枚で動く、世界初のオープンソースの3D大規模世界モデル「Mundus」を公開したと発表。同等のモデルより2倍速く、解像度は2倍、費用は半分だとし、最初に依頼があった1000件の世界は無料で作るとした。",
+"detail": "## ひとことで\n空間AIの新興企業Speridlabsが、文章や写真から歩き回れる3D空間を作るモデル「Mundus」を発表した。\n## ポイント\n- 公開版の「Mundus Dev」は、Linuxと24GBのNVIDIA製GPU(RTX 4090など)があれば手元で動く\n- 速い版は約1分、隠れた部分まで作る版は11〜15分で生成する\n- 出力はPLY形式などで、Unreal Engine、Unity、Blenderに読み込める。当たり判定はなく、場面は静止している\n- 独自ライセンスで、年間売上500万ドル未満なら生成した場面を商用利用できるが、サービスとして提供するには別の契約が要る\n## 背景\n上位版の「Mundus Pro」は別の仕組みで作られ、同社のサービス上でだけ使える。\n## なぜ重要か\n- ゲームや映像の背景づくりを、個人のPCで試せるようになる\n## 今後の注目点\n- 生成した空間の品質への評価と、ライセンス条件への反応",
+"dsrc": [
+{
+"title": "Speridlabs(@speridlabs)のX投稿",
+"url": "https://x.com/speridlabs/status/2137957621554364627"
+},
+{
+"title": "Launch Video:Speridlabs Mundus launch on X",
+"url": "https://www.launchvideo.com/directory/speridlabs"
+},
+{
+"title": "Inven Global:SperidLabs' Mundus builds 3D worlds on one consumer GPU",
+"url": "https://www.invenglobal.com/articles/30615/ready-to-drop-into-unity-unreal-or-blender-speridlabs-mundus-builds-3d-worlds-on-one-consumer-gpu"
+}
+],
+"url": "https://x.com/speridlabs/status/2137957621554364627",
+"source": "Speridlabs",
+"handle": "@speridlabs",
+"views": "表示186万"
+},
+{
+"id": "n1holvoi",
+"kind": "news",
+"buzz": false,
+"cat": "biz",
+"date": "2026-12-29",
+"added": "2026-12-30T09:15:32.000Z",
+"title": "Nvidia、26年のスタートアップ投資139件 前年の2倍超",
+"summary": "米TechCrunchがPitchBookのデータをもとに、Nvidiaの2026年のスタートアップ投資が139件と前年の67件から倍増したとまとめた。OpenAIへの300億ドルの出資などが並ぶ。",
+"ja": "",
+"detail": "## ひとことで\nAI半導体大手のNvidiaが、AI開発企業からロボットまで出資先を大きく広げていることを、米TechCrunchが整理した。\n## ポイント\n- PitchBookによると2026年の投資は139件で、25年の67件、24年の54件から増えた(投資部門NVenturesの分は含まない)\n- OpenAIには、3月の1220億ドルの資金調達で300億ドルを出資した\n- Groqとの約200億ドルのライセンス契約は同社史上最大とされ、9月にはHugging Faceを129億3000万ドルで買収した\n- 出資先にはAnthropic、Mistral AI、Thinking Machines Lab、Figure AIなどが並ぶ\n## 背景\nNvidiaの時価総額は約3.4兆ドルを保っているが、株価は10月の高値から約4割下がっている。\n## なぜ重要か\n- 自社の半導体の買い手でもある企業への出資が増え、資金の流れに注目が集まる\n## 今後の注目点\n- 株価が下がる中で、27年も出資のペースを保つか",
+"dsrc": [
+{
+"title": "TechCrunch:Nvidia's biggest startup bets since 2023, from AI labs to robots",
+"url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments"
+}
+],
+"url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments",
+"source": "TechCrunch",
+"handle": "",
+"views": ""
+},
+{
+"id": "n59ztul",
+"kind": "x",
+"buzz": false,
+"cat": "model",
+"date": "2026-12-29",
+"added": "2026-12-30T09:15:28.000Z",
+"title": "OpenBMB、MiniCPM-o 5.5の重みとコードを公開",
+"summary": "中国のOpenBMBとModelBestが、聞きながら話せる全二重のマルチモーダルモデル「MiniCPM-o 5.5」の重みをApache-2.0で公開した。推論エンジンにも初日から対応した。",
+"ja": "MiniCPM-o 5.5の重みとコードを、商用でも使いやすいApache-2.0ライセンスで公開したと発表。推論エンジンのvLLMとSGLangでも公開初日から動かせるとし、Hugging Faceから入手できるとしている。",
+"detail": "## ひとことで\n12月に発表された「MiniCPM-o 5.5」の重みとコードが、Apache-2.0ライセンスで公開された。\n## ポイント\n- 総パラメーター35B、動作時は約3BのMoE構成\n- 音声・映像・画像・文章を扱い、ライブの音声・映像のやり取りの途中でも道具を呼び出せる\n- 推論エンジンのvLLMとSGLangで公開初日から動かせる\n- メモリ使用量を82%減らしたと紹介されている\n## 背景\nModelBestは12月23日にこのモデルを発表しており、今回はその重みの公開にあたる。\n## なぜ重要か\n- 聞きながら話せる高機能な音声AIを、手元の環境で動かせる選択肢になる\n## 今後の注目点\n- 日本語を含む多言語での実力と、各種サービスへの組み込み",
+"dsrc": [
+{
+"title": "OpenBMB(@OpenBMB)のX投稿",
+"url": "https://x.com/OpenBMB/status/2137930266375340216"
+},
+{
+"title": "AI Model Releases December 2026 — Verified Release Log",
+"url": "https://newaimodels.org/releases/2026-12"
+},
+{
+"title": "Qiita:Google、Gemini 4 のコード窃取を SEC に開示など、12/30 の AI ニュース",
+"url": "https://qiita.com/xdaily/items/cb6e08a1600d44f21607"
+}
+],
+"url": "https://x.com/OpenBMB/status/2137930266375340216",
+"source": "OpenBMB",
+"handle": "@OpenBMB",
+"views": ""
+},
+{
+"id": "n1k4l3mr",
+"kind": "news",
+"buzz": false,
+"cat": "biz",
+"date": "2026-12-29",
+"added": "2026-12-30T09:15:26.000Z",
+"title": "AIは27年「使うのは安く、作るのは高く」 TechCrunch予測",
+"summary": "米TechCrunchが投資家らへの取材をもとに、2027年はオープンウェイトの普及でAIの利用コストが下がる一方、GPUの貸出料の上昇などで開発コストは上がると予測した。",
+"ja": "",
+"detail": "## ひとことで\n2027年のAIは、使う側の費用が下がり、作る側の費用が上がるという見通しを米TechCrunchがまとめた。\n## ポイント\n- 夏以降、トークンの消費量は89%増えたが、トークンへの支出総額はほぼ横ばいだという\n- 投資家のトマシュ・タングズ氏は、27年にGPUの貸出料が2倍になり、米国の新しいデータセンターの許可はゼロになると予想した\n- オープンウェイトのモデルが広がり、最先端の非公開モデルへの支出は減っていくとの見方が出ている\n- 新興のGPUクラウド事業者の淘汰や、企業が自前の環境でAIを動かす動きも挙げた\n## 背景\n11月の調査では、経営幹部の58%が生産性の向上を、42%がコスト削減を実感したと答えている。\n## なぜ重要か\n- 1トークンあたりの価格は下がっても、計算資源の取り合いは続くという構図\n## 今後の注目点\n- GPUの貸出料と電力の制約が、27年のAI開発にどう響くか",
+"dsrc": [
+{
+"title": "TechCrunch:AI will get cheaper to use, and pricier to build, in 2027",
+"url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027"
+}
+],
+"url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027",
+"source": "TechCrunch",
+"handle": "",
+"views": ""
+},
+{
+"id": "nw75w45",
+"kind": "x",
+"buzz": false,
+"cat": "jp",
+"date": "2026-12-29",
+"added": "2026-12-30T09:15:23.000Z",
+"title": "テツメモ氏、AIラジオの年末回のメモを共有",
+"summary": "AI情報を図解で発信するテツメモ氏が、12月28日配信の「ながらAIラジオ」の要点メモを公開。Opus 5.6の登場や年末年始の使用量緩和、安全面の規制強化などを振り返った。",
+"ja": "",
+"detail": "## ひとことで\nAIの話題を図解で発信するテツメモ氏が、1週間のAIニュースを語るラジオ番組の年末回の要点をXで共有した。\n## ポイント\n- 対象は12月28日の「ながらAIラジオ」で、収録は12月25日\n- AIコンサルタントのウスタク氏とAI推進の早川ゴミ氏が、1週間のAIニュースと2026年を振り返る番組\n- Claude Opus 5.6の登場と、年末年始に使用量の上限が2倍に緩和されたことに触れている\n- 安全面の規制が厳しくなり、未解読の古文書を分析させる指示が暗号解読の扱いになった例も挙げている(詳細は未確認)\n## 背景\n年末に入り、日本語でAI情報を発信するアカウントが、1年の流れをまとめる投稿を相次いで出している。\n## なぜ重要か\n- 2026年のAIの動きを、日本語で短く追い直せる\n## 今後の注目点\n- 年末年始の使用量緩和が終わった後の、各社の利用上限",
+"dsrc": [
+{
+"title": "テツメモ(@tetumemo)のX投稿",
+"url": "https://x.com/tetumemo/status/2137674558006292552"
+}
+],
+"url": "https://x.com/tetumemo/status/2137674558006292552",
+"source": "テツメモ｜AI図解×検証｜Newsletter",
+"handle": "@tetumemo",
+"views": ""
+},
+{
 "id": "n13nbrry",
 "kind": "x",
 "buzz": true,
@@ -210,6 +414,176 @@
 ],
 "url": "https://analyticsindiamag.com/ai-news/moore-threads-takes-aim-at-nvidia-with-new-mtt-s180-gpu",
 "source": "Analytics India Magazine",
+"handle": "",
+"views": ""
+},
+{
+"id": "n1sr88ok",
+"kind": "news",
+"buzz": false,
+"cat": "policy",
+"date": "2026-12-28",
+"added": "2026-12-30T09:15:31.000Z",
+"title": "韓国、AIエージェントの個人情報で指針 責任は事業者",
+"summary": "韓国の個人情報保護委員会が、予約や買い物を代行するAIエージェント向けの個人情報保護の指針を公表した。保護の責任は原則事業者が負い、決済などの前には人の承認を求める。",
+"ja": "",
+"detail": "## ひとことで\n韓国の個人情報保護委員会(PIPC)が、外部のサービスを使って作業を代行するAIエージェントについて、個人情報保護の指針を出した。\n## ポイント\n- 対象は予約や買い物などを代わりに行うAIで、韓国の利用者に提供するMetaやOpenAIなどの海外企業も含む\n- データ保護の責任は原則として提供事業者が負う。利用者がわざと違法な処理を指示した場合は責任が移りうる\n- 決済など取り消せない操作の前には、人の承認を得るよう求める\n- AIが覚えて使う個人情報を利用者に示し、閲覧・修正・削除できるようにする\n## 背景\nAIエージェントが日常の手続きを代行する場面が増え、誰が個人情報を守るのかが課題になっている。\n## なぜ重要か\n- AIエージェントの責任の所在を具体的に示した例として、他国の議論にも影響しうる\n## 今後の注目点\n- 日本を含む各国が、同じような指針を出すか",
+"dsrc": [
+{
+"title": "Korea JoongAng Daily:Korea issues AI agent data privacy guidelines for companies",
+"url": "https://www.koreajoongangdaily.com/korea/korea-issues-ai-agent-data-privacy-guidelines-for-companies/13043509"
+}
+],
+"url": "https://www.koreajoongangdaily.com/korea/korea-issues-ai-agent-data-privacy-guidelines-for-companies/13043509",
+"source": "Korea JoongAng Daily",
+"handle": "",
+"views": ""
+},
+{
+"id": "nt92k0a",
+"kind": "news",
+"buzz": false,
+"cat": "policy",
+"date": "2026-12-28",
+"added": "2026-12-30T09:15:30.000Z",
+"title": "LiteLLMの管理鍵が盗まれ、上限100万ドルの鍵を作成",
+"summary": "セキュリティ企業Lupovisの調査で、トルコ企業のWebサイトの欠陥を足がかりに、複数のAIをまとめて使う中継ツールLiteLLMの管理鍵が盗まれ、利用上限100万ドルの鍵が作られていた。",
+"ja": "",
+"detail": "## ひとことで\nWebサイトの欠陥を入口に、AIの利用を中継するツール「LiteLLM」の管理鍵が盗まれた事例を、セキュリティ企業Lupovisが報告した。\n## ポイント\n- 入口はReactとNext.jsの重大な欠陥「React2Shell」(CVE-2025-55182)\n- 攻撃者はLiteLLMの管理鍵を読み取り、どのモデルにも使える上限100万ドル・30日有効の鍵を作った。実際に使われた金額は未確認\n- Anthropic、OpenAI、Geminiなど5社分、計9本のAPIキーが有効な状態で見つかった\n- 被害企業の資金の動きを調べるスクリプトもあり、恐喝や詐欺の下調べとみられる\n## 背景\nLiteLLMは複数のAIのAPIを1か所で管理する中継ツールで、管理鍵を握られると、つながった各社の鍵も悪用される。別のグループによる別の欠陥の悪用も確認されている。\n## なぜ重要か\n- AIの利用鍵をまとめる仕組みは、破られたときの被害が大きい\n## 今後の注目点\n- 各社の鍵の失効や、中継ツールを外部に公開しない運用が広がるか",
+"dsrc": [
+{
+"title": "Pasquale Pillitteri:LiteLLM, master key stolen via React2Shell",
+"url": "https://pasqualepillitteri.it/en/news/49141/litellm-react2shell-master-key-stolen"
+}
+],
+"url": "https://pasqualepillitteri.it/en/news/49141/litellm-react2shell-master-key-stolen",
+"source": "Pasquale Pillitteri",
+"handle": "",
+"views": ""
+},
+{
+"id": "nz6quq",
+"kind": "x",
+"buzz": true,
+"cat": "model",
+"date": "2026-12-28",
+"added": "2026-12-30T09:15:29.000Z",
+"title": "「Claudeと話すには弁護士が要る気分」 投稿に共感",
+"summary": "開発者のデニス・アイビー氏が、Claudeとの会話に弁護士の同席が要る気がすると皮肉った投稿が拡散。Hacker Newsで900点を超え、Claudeへの不満が集まった。",
+"ja": "最近はClaudeと話すときに弁護士に同席してもらう必要がある気がしてきた、という投稿。Claudeの受け答えが規則や責任を気にしすぎて、法律文書のように堅くなっていることを皮肉っている。",
+"detail": "## ひとことで\nClaudeの受け答えが法律家のように堅くなったと皮肉る投稿が、開発者の間で大きな共感を呼んだ。\n## ポイント\n- 投稿を紹介したHacker Newsのスレッドは911点、コメント408件を集めた\n- Claudeの口調が法律文書のようになってきたという不満として受け止められた\n- 同じ時期、Opus 5.6が頼まれていない規則を作るといった報告も相次いでいる\n## 背景\n年末にかけて、Claudeの端末情報の収集や断りの増加などをめぐり、Anthropic関連の批判的な話題がHacker Newsの上位に並んでいた。\n## なぜ重要か\n- 安全への配慮が、使い勝手への不満として表に出てきている\n## 今後の注目点\n- Anthropicが応答の慎重さをどう調整するか",
+"dsrc": [
+{
+"title": "Dennis Ivy(@dennisivy11)のX投稿",
+"url": "https://x.com/dennisivy11/status/2137618379943084101"
+},
+{
+"title": "GitHub:Hacker News AI Digest 2026-12-30(agents-radar #4956)",
+"url": "https://github.com/duanyytop/agents-radar/issues/4956"
+},
+{
+"title": "The Next Web:Claude Opus 5.6 invents rules that nobody asked for, users say",
+"url": "https://thenextweb.com/news/claude-opus-5-6-invents-rules-anthropic-report"
+}
+],
+"url": "https://x.com/dennisivy11/status/2137618379943084101",
+"source": "Dennis Ivy",
+"handle": "@dennisivy11",
+"views": "Hacker Newsで911点"
+},
+{
+"id": "n1e61kkb",
+"kind": "x",
+"buzz": false,
+"cat": "creative",
+"date": "2026-12-28",
+"added": "2026-12-30T09:15:27.000Z",
+"title": "Higgsfield、Sand AIの動画生成「MAGI-2.5」を独占提供",
+"summary": "動画生成サービスのHiggsfieldが、中国Sand AIの新しい動画生成モデル「MAGI-2.5」の提供を始めた。最大1080p・30秒の音声付き動画を作れ、無料プランでも試せる。",
+"ja": "",
+"detail": "## ひとことで\nHiggsfieldが、Sand AIが開発した動画生成AI「MAGI-2.5」を自社サービスで独占提供し始めた。\n## ポイント\n- 文章からの生成に加え、複数の画像・動画・音声を手本にして1本の動画を作れる\n- 最大1080p、長さは4〜30秒で、会話や音楽、効果音などの音声も同時に作れる\n- 文章の指示で背景や色を変える編集や、続きを描く延長にも対応する\n- 無料プランにも載り、ClaudeやChatGPTからHiggsfieldのMCP経由でも使える\n## 背景\n前のモデルMAGI-2は重みが公開されたが、2.5はHiggsfield上だけで使える形で提供されている。\n## なぜ重要か\n- 音声付きの長めの動画を手軽に作れる選択肢が増える\n## 今後の注目点\n- 動画生成の比較サイトでの評価と、料金",
+"dsrc": [
+{
+"title": "Higgsfield(@higgsfield)のX投稿",
+"url": "https://x.com/higgsfield/status/2137579325780271563"
+},
+{
+"title": "Higgsfield:MAGI-2.5: AI Video Generator",
+"url": "https://higgsfield.ai/magi/2-5"
+},
+{
+"title": "AI Model Releases December 2026 — Verified Release Log",
+"url": "https://newaimodels.org/releases/2026-12"
+}
+],
+"url": "https://x.com/higgsfield/status/2137579325780271563",
+"source": "Higgsfield",
+"handle": "@higgsfield",
+"views": ""
+},
+{
+"id": "nyhec42",
+"kind": "x",
+"buzz": true,
+"cat": "jp",
+"date": "2026-12-28",
+"added": "2026-12-30T09:15:25.000Z",
+"title": "ChatGPTに1年を手紙で振り返ってもらう使い方が話題",
+"summary": "年末にChatGPTに手紙の形で1年を振り返ってもらい、読んで涙が出たという声がXで広がった。年の瀬ならではのAIの使い方として共感を集めた。",
+"ja": "",
+"detail": "## ひとことで\nChatGPTに1年を振り返る手紙を書いてもらい、その内容に涙したという投稿が相次ぎ、Xのトレンドになった。\n## ポイント\n- Xのトレンドで「年末のChatGPT活用、手紙で振り返り涙の声広がる」としてまとめられた\n- 中国語圏の掲示板にも「GPTからの手紙」を題材にした投稿が出ている\n- 使われた指示文や、投稿の反響の数値は未確認\n## 背景\n年末に生成AIで1年を振り返る使い方は以前からあり、2025年末にも振り返り用の指示文を共有する投稿が出ていた。\n## なぜ重要か\n- AIが仕事の道具にとどまらず、気持ちの整理にも使われている例\n## 今後の注目点\n- 記憶機能で積み重なった会話を、利用者がどう受け止めるか",
+"dsrc": [
+{
+"title": "Xのトレンド:年末のChatGPT活用、手紙で振り返り涙の声広がる",
+"url": "https://x.com/i/trending/2137508095651942566"
+}
+],
+"url": "https://x.com/i/trending/2137508095651942566",
+"source": "Xのトレンド",
+"handle": "Xのトレンド",
+"views": ""
+},
+{
+"id": "n1bbj3ai",
+"kind": "news",
+"buzz": false,
+"cat": "biz",
+"date": "2026-12-28",
+"added": "2026-12-30T09:15:24.000Z",
+"title": "Otter CEO「職場のAIはいずれ常時録音に」 訴訟の最中に",
+"summary": "AI議事録サービスOtter.aiのサム・リャンCEOが、職場のAIはいずれ常に会話を聞いて記録するようになると述べた。同社は会議の無断録音をめぐる訴訟を抱えている。",
+"ja": "",
+"detail": "## ひとことで\n会議の文字起こしAI「Otter.ai」のCEOが、職場のAIは将来いつも会話を聞いて記録するようになるとの見方を示した。\n## ポイント\n- リャンCEOが米Fortuneの取材に語り、上司が録音を検索できるようになるとも述べた\n- 人々はネットバンキングのように慣れていくとし、記録すべきでない話はAIが取り除けると説明した\n- 録音した数千件の会議をつなぎ、社内のAIエージェントが検索できるようにする構想を持つ\n- 米国では7人が、会議を無断で録音しAIの学習に使ったとして同社を訴えており、8月に主な請求の審理継続が決まった\n## 背景\nOtterは10月に3億2000万ドルを調達し、利用者は4000万人を超えるとしている。カリフォルニア州など米国の11州は、私的な会話の録音に参加者全員の同意を求めている。\n## なぜ重要か\n- 職場でのAIによる常時記録は、効率化とプライバシーの線引きを問う\n## 今後の注目点\n- 訴訟の行方と、録音の同意をどう取る仕組みにするか",
+"dsrc": [
+{
+"title": "The Next Web:Otter CEO expects always-on AI at work while his firm faces a privacy suit",
+"url": "https://thenextweb.com/news/otter-ceo-sam-liang-always-on-ai-work-recording-privacy-lawsuit"
+}
+],
+"url": "https://thenextweb.com/news/otter-ceo-sam-liang-always-on-ai-work-recording-privacy-lawsuit",
+"source": "The Next Web",
+"handle": "",
+"views": ""
+},
+{
+"id": "nthjbr5",
+"kind": "news",
+"buzz": false,
+"cat": "creative",
+"date": "2026-12-28",
+"added": "2026-12-30T09:15:22.000Z",
+"title": "AIの「作れないケーキ」画像に各国の菓子職人が困惑",
+"summary": "生成AIで作った実現できないケーキの画像を注文の見本に持ち込む客が増え、各国の菓子職人が対応に追われている。メルボルンの店では届く見本の9割がAI製だという。",
+"ja": "",
+"detail": "## ひとことで\n客がAIで描いた「作れないケーキ」の画像を見本にして注文する例が増え、各国の菓子職人が困っている。\n## ポイント\n- 豪メルボルンの菓子店主は、客から届く見本画像の9割がAI製で、その多くは現実には作れないと話す\n- 米オハイオ州の店には、部品が十数個あり照明まで付いたオルゴール型ケーキの見本が、予算75ドルで届いた\n- ロンドンの店は「内側から光るケーキ」を求められた\n- ニューヨークの店は「AI画像と実物」を並べた写真を発信し、客の期待をそろえる工夫をしている\n## 背景\n画像生成AIで誰でも理想のデザインを手軽に描けるようになり、注文の見本として使われる場面が増えた。英ガーディアン紙が各国の例を報じ、話題が広がった。\n## なぜ重要か\n- 生成画像が、実物を作る職人の現場に新しい負担を生んでいる例\n## 今後の注目点\n- 店側が見本の扱いや、手間に見合う料金の説明をどう見直すか",
+"dsrc": [
+{
+"title": "Archyde:Bakers Worldwide Report AI Cake Design Stress With Impossible Briefs",
+"url": "https://www.archyde.com/bakers-worldwide-report-cake-design-stress-impossible-briefs"
+}
+],
+"url": "https://www.archyde.com/bakers-worldwide-report-cake-design-stress-impossible-briefs",
+"source": "Archyde",
 "handle": "",
 "views": ""
 },
