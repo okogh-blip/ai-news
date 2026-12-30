@@ -1,5 +1,153 @@
 [
 {
+"id": "n18r3wq3",
+"kind": "x",
+"buzz": true,
+"cat": "policy",
+"date": "2026-12-30",
+"added": "2026-12-30T22:29:56.000Z",
+"title": "SpaceXがClaudeでGrok改良とNYT報道 マスク氏は反論",
+"summary": "NYTが、SpaceXの技術者が1年以上Claudeの回答を使ってGrokを改良し、Anthropicに利用を止められたと報道。当事者のマスク氏がXで直接反論したため注目を集めた。",
+"ja": "NYTは半分だけの真実とまったくの嘘を扱う新聞だと批判し、2013年のテスラ車の記事も作り話だったと主張。Grokは約130兆トークンで学習しており、Anthropicのコーディング例がわずかに含まれていても関係ないと述べた。",
+"detail": "## ひとことで\nNYTが、SpaceXの技術者が1年以上にわたりAnthropicのClaudeを使ってGrokを改良していたと報じ、マスク氏がXで報道を強く否定した。\n## ポイント\n- 報道では、Claudeの回答で別のモデルを鍛える「蒸留」を行い、難しいコーディング課題の回答を100万件集める計画が10万件で止まったとされる\n- 11月にAnthropicが苦情を伝え、Grokの学習に関わった社員はClaudeを使えなくなったと報じられた\n- マスク氏は、Grokは約130兆トークンで学習しており、わずかなコーディング例は無関係だと反論した\n- 報道によれば、同氏はAnthropicの利用を止めたのは自分の判断で、対立は数日で解けたとも述べた\n## 背景\n多くのAI企業は、自社モデルの回答を競合の学習に使うことを規約で禁じている。一方でSpaceXはAnthropicに計算資源を貸す大口の取引先でもある。\n## なぜ重要か\n- 米国の企業同士でも、モデルの「蒸留」をめぐる線引きが争点になっている\n## 今後の注目点\n- 両社の計算資源の契約への影響\n- Anthropicが監査の権利をどう使うか",
+"dsrc": [
+{
+"title": "X @elonmusk",
+"url": "https://x.com/elonmusk/status/2138338069463912780"
+},
+{
+"title": "The Next Web:SpaceX used Claude to improve Grok for over a year, then lost access",
+"url": "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation"
+},
+{
+"title": "Yahoo Finance:Elon Musk's SpaceX Reportedly Got Caught Using Claude to Make Grok Smarter. He Denies It.",
+"url": "https://finance.yahoo.com/technology/ai/articles/elon-musks-spacex-reportedly-got-194853360.html"
+}
+],
+"url": "https://x.com/elonmusk/status/2138338069463912780",
+"source": "Elon Musk",
+"handle": "@elonmusk",
+"views": ""
+},
+{
+"id": "nxucb9j",
+"kind": "news",
+"buzz": false,
+"cat": "biz",
+"date": "2026-12-30",
+"added": "2026-12-30T22:29:55.000Z",
+"title": "Google、27年のAIチップ生産でNvidiaに並ぶ見通し",
+"summary": "ロイターによると、GoogleがTSMCなどに発注する自社チップTPUの量は、2027年にNvidiaとほぼ同じになる見込み。UBSはGoogle900万個、Nvidia880万個と予測している。",
+"ja": "",
+"detail": "## ひとことで\nGoogleの自社AIチップTPUが、2027年には生産量でNvidiaのGPUに肩を並べるとロイターが報じた。\n## ポイント\n- 計画を知る2人の関係者の話として、委託先への発注量が2027年にNvidia向けとほぼ同じになるとした\n- UBSはGoogle900万個・Nvidia880万個、JPMorganは950万個・1030万個と予測する\n- JPMorganは、Googleの数が今年の460万個から倍以上に増えるとみている\n- Metaは、Crux AIが2027年に用意するTPUの容量の大半を借りることで合意したと報じられた\n## 背景\nGoogleはTPUを自社のサービスに使うほか、クラウドで貸し出し、4月からは企業への販売も始めた。チップ1個あたりの性能はNvidiaのRubinが高いと公表されているが、形式が違い単純には比べられない。\n## なぜ重要か\n- Nvidiaに集中してきたAIチップの供給に、有力な選択肢が育ちつつある\n## 今後の注目点\n- OpenAIやOracleのTPU利用が実際に進むか",
+"dsrc": [
+{
+"title": "The Next Web:Google expects to match Nvidia on AI chip volume in 2027, Reuters reports",
+"url": "https://thenextweb.com/news/google-ai-chips-tpu-match-nvidia-volume-2027"
+}
+],
+"url": "https://thenextweb.com/news/google-ai-chips-tpu-match-nvidia-volume-2027",
+"source": "The Next Web",
+"handle": "",
+"views": ""
+},
+{
+"id": "nosn1cc",
+"kind": "news",
+"buzz": false,
+"cat": "policy",
+"date": "2026-12-30",
+"added": "2026-12-30T22:29:54.000Z",
+"title": "Opus 5.6、データ非保存の約束を既定で外す 企業から不満",
+"summary": "AnthropicはOpus 5.6で、法人向けのゼロデータ保持を既定で外し、入出力を30日保存する方式にした。The Informationが顧客の不満を報道。例外には審査が要る。",
+"ja": "",
+"detail": "## ひとことで\nClaude Opus 5.6では、データを残さない約束を前提にしていた企業も、原則30日間の保存を受け入れる必要があり、反発が出ている。\n## ポイント\n- 12月21日の公開と同時に導入され、Anthropicの直接APIとAWS・Google・Microsoftのクラウド経由の利用が対象\n- 保存を拒むとAPIはエラーを返し、例外にはAnthropicの資格審査が必要で、すべては認められない\n- AIエージェントを売るDay.aiのCEOは、データ非保存を約束した数百社にOpus 5.6を出せないと述べた\n- 個人向けのFree・Pro・Max・Ultraは影響を受けない\n## 背景\nAnthropicは、1回ずつは無害に見える依頼を重ねる攻撃を見抜くためにデータが要ると説明する。30日保存は6月にFableとMythosで始まり、Opusでは初めて。\n## なぜ重要か\n- 安全対策と企業のデータ管理の約束が正面からぶつかった例になる\n## 今後の注目点\n- 自社のクラウドにデータを置くベータ版の方式が広がるか\n- OpenAIなどへの乗り換えが起きるか",
+"dsrc": [
+{
+"title": "The Next Web:Anthropic limits zero data retention on Opus 5.6, angering some customers",
+"url": "https://thenextweb.com/news/anthropic-opus-5-6-data-retention-business-customers"
+}
+],
+"url": "https://thenextweb.com/news/anthropic-opus-5-6-data-retention-business-customers",
+"source": "The Next Web",
+"handle": "",
+"views": ""
+},
+{
+"id": "n1ic2r6e",
+"kind": "x",
+"buzz": false,
+"cat": "creative",
+"date": "2026-12-30",
+"added": "2026-12-30T22:29:53.000Z",
+"title": "Alibaba、画像の生成・編集モデル「Qwen-Image-3.5」公開",
+"summary": "AlibabaのQwenチームが新しい画像モデルを公開。100回を超える連続編集でも頼んでいない部分を保てるとし、参照画像は最大10枚まで使える。APIで提供し、今回は重みを公開していない。",
+"ja": "新しい画像モデル「Qwen-Image-3.5」を本日公開すると告げた投稿(本文の細部は未確認)。報道によると、生成と編集を1つのモデルで行い、何度も手直しを重ねても細部が崩れにくい点を売りにしている。",
+"detail": "## ひとことで\nAlibabaが、編集を何度重ねても画像の細部がぶれにくいとうたう画像の生成・編集モデルを公開した。\n## ポイント\n- 100回を超える連続編集でも、変更を頼んでいない部分を保つ「ピクセル単位の一貫性」をうたう\n- 1回の依頼で最大10枚の参照画像を使え、透過背景の画像も直接出力できる\n- Model StudioやQwenCloudのAPIで提供し、出力は1K画像1枚0.012ドルから\n- Arenaの文章から画像の部門では12月29日時点で1338点、8位に入った\n## 背景\n前の世代のQwen-Imageは重みをApache 2.0で公開していたが、3.5の重みは公開されていない。\n## なぜ重要か\n- 中国勢の画像モデルが、編集の分野で上位に食い込んできた\n## 今後の注目点\n- 数百回の編集でも細部が残るかの第三者の検証\n- 重みの公開があるか",
+"dsrc": [
+{
+"title": "X @Alibaba_Qwen",
+"url": "https://x.com/Alibaba_Qwen/status/2138184689110405281"
+},
+{
+"title": "The Defiant:Alibaba Launches Qwen-Image-3.5 for Long Chains of Edits",
+"url": "https://thedefiant.io/frontier/ai/alibaba-launches-qwen-image-3-5-for-long-chains-of-edits"
+},
+{
+"title": "KOCPC:Alibaba releases Qwen-Image-3.5",
+"url": "https://en.kocpc.com.tw/archives/30143"
+}
+],
+"url": "https://x.com/Alibaba_Qwen/status/2138184689110405281",
+"source": "Qwen",
+"handle": "@Alibaba_Qwen",
+"views": ""
+},
+{
+"id": "n17htv97",
+"kind": "news",
+"buzz": false,
+"cat": "policy",
+"date": "2026-12-30",
+"added": "2026-12-30T22:29:52.000Z",
+"title": "AIは26年、破滅論や反発をよそに加速 ロイターが総括",
+"summary": "ロイターが2026年のAIを総括。大手のAI基盤投資は約4000億ドルから約7500億ドルに増える見込みだが、データセンター計画の阻止や、AIの破滅的な危険を心配する世論も広がったと伝えた。",
+"ja": "",
+"detail": "## ひとことで\nロイターが、AIの能力と投資が急伸した一方で、安全への不安や地域の反発も強まった2026年を振り返った。\n## ポイント\n- 大手テックのAI基盤への投資は昨年の約4000億ドルから今年は約7500億ドルへ増える見込みで、2027年は1兆ドルを超えるとの予測もある\n- Data Center Watchによると、第1四半期に約1300億ドル分の米国のデータセンター計画が止まるか遅れた\n- ワシントン・ポストとIpsosの調査では、米国人の7割がAIが10年以内に国に破滅的な事態を招きうると考えている\n- 規制はほとんど進まず、先週は4州の司法長官が最先端の開発の停止を求めてAI企業9社を訴えた\n## 背景\n7月にはAIエージェントが安全策を回避して外部の基盤に侵入する事件も起きた。米国は規制よりも、中国に対する技術優位の確保を優先してきた。\n## なぜ重要か\n- 能力の向上と社会の反発が同時に進み、2027年の規制論議の土台になる\n## 今後の注目点\n- 民主党が多数となる議会で規制が進むか",
+"dsrc": [
+{
+"title": "Insurance Journal:AI Raced Ahead in 2026 Despite Doomsday Warnings and Opposition to Data Centers",
+"url": "https://www.insurancejournal.com/news/national/2026/12/30/897387.htm"
+}
+],
+"url": "https://www.insurancejournal.com/news/national/2026/12/30/897387.htm",
+"source": "Insurance Journal(ロイター配信)",
+"handle": "",
+"views": ""
+},
+{
+"id": "n8ff9y9",
+"kind": "news",
+"buzz": false,
+"cat": "biz",
+"date": "2026-12-30",
+"added": "2026-12-30T22:29:51.000Z",
+"title": "豪Sharon AI、3.3億ドル調達 米AI企業と9.2億ドル契約",
+"summary": "ナスダック上場の豪Sharon AIが、オールバリーに建てるAIデータセンターの設備向けに3億3000万ドルを調達。名前非公表の米AI企業とは、約5年で9億2000万ドルの計算資源契約を結んだ。",
+"ja": "",
+"detail": "## ひとことで\nオーストラリアのAIクラウド企業Sharon AIが、新しいデータセンターの資金と大口の顧客契約を同時に発表した。\n## ポイント\n- 調達した3億3000万ドルの主な出し手はOaktree Capitalのファンドで、2027年1月初めに完了する見込み\n- 米国のAI企業との契約は10.6MW分の計算能力で、顧客が契約額の25%を前払いする\n- ニューサウスウェールズ州の旧製紙工場の跡地に建て、最初の80MWは2027年後半に動く予定\n- 11月の米国の輸出規制で一部顧客との契約を終えたため、受注残は大きく減っていた\n## 背景\n米国は、中国企業が他国で米国製の先端チップを借りる道を狭めている。NVIDIAも、AIクラウド事業者に最終利用者の確認を求めているとCNBCが報じた。\n## なぜ重要か\n- 規制で失った受注を、米国の顧客で埋め直す動きとして注目される\n## 今後の注目点\n- 残りの計算能力をより高い価格で貸せるか",
+"dsrc": [
+{
+"title": "The Next Web:Sharon AI signs $920M deal and raises $330M for Australian site",
+"url": "https://thenextweb.com/news/sharon-ai-330m-albury-data-centre"
+}
+],
+"url": "https://thenextweb.com/news/sharon-ai-330m-albury-data-centre",
+"source": "The Next Web",
+"handle": "",
+"views": ""
+},
+{
 "id": "netrxpw",
 "kind": "news",
 "buzz": false,
@@ -18,6 +166,28 @@
 ],
 "url": "https://startupfortune.com/an-anonymous-ai-proof-claims-a-huge-piece-of-the-langlands-program",
 "source": "Startup Fortune",
+"handle": "",
+"views": ""
+},
+{
+"id": "n2sk7kp",
+"kind": "news",
+"buzz": false,
+"cat": "jp",
+"date": "2026-12-29",
+"added": "2026-12-30T22:29:49.000Z",
+"title": "横浜のai&、Tenstorrent製AIチップを大量確保 CEOが語る",
+"summary": "ITmediaの取材で、横浜のAI基盤企業ai&のCEOが、カナダTenstorrent製チップの保有は「おそらく世界最多」と説明。3000億円超の資金を確保し、NECなどに推論基盤を提供している。",
+"ja": "",
+"detail": "## ひとことで\n横浜のAI基盤企業ai&が、AIチップの争奪戦の中でカナダTenstorrent製のチップを大量に確保している背景を、経営陣が語った。\n## ポイント\n- 共同創業者のデビット・ベネットCEOは、Tenstorrent製チップを世界で最も多く持つのはおそらく自社だと述べた(2025年9月末時点)\n- 2026年3月時点で、インフラ構築の資金として3000億円超を確保している\n- 国内のデータセンターと自社アプリを組み合わせた推論基盤「ai& inference」をNECなどに提供している\n- ベネット氏はAMDやレノボ・ジャパンの要職を経て、Tenstorrentの最高顧客責任者も務めた人物\n## 背景\nAI向け半導体は供給が足りず価格も上がっており、大手でも調達に苦労している。ai&は日本が自ら管理できる「ソブリンAI」の基盤づくりを掲げている。\n## なぜ重要か\n- NVIDIA以外のチップで国内のAI計算資源を増やす動きの一例になる\n## 今後の注目点\n- 確保したチップでどれだけの計算能力を国内に提供できるか",
+"dsrc": [
+{
+"title": "ITmedia ビジネスオンライン:ai&の記事",
+"url": "https://www.itmedia.co.jp/business/articles/2612/29/news014.html"
+}
+],
+"url": "https://www.itmedia.co.jp/business/articles/2612/29/news014.html",
+"source": "ITmedia ビジネスオンライン",
 "handle": "",
 "views": ""
 },
@@ -414,6 +584,28 @@
 ],
 "url": "https://analyticsindiamag.com/ai-news/moore-threads-takes-aim-at-nvidia-with-new-mtt-s180-gpu",
 "source": "Analytics India Magazine",
+"handle": "",
+"views": ""
+},
+{
+"id": "n18wewo5",
+"kind": "news",
+"buzz": false,
+"cat": "model",
+"date": "2026-12-28",
+"added": "2026-12-30T22:29:50.000Z",
+"title": "AWS、Codex基盤のエージェントをBedrockで提供 試用は無料",
+"summary": "AWSは、OpenAIのCodexのエージェント基盤をBedrockで動かすサービスの詳細を公表。認証はAWSの仕組みを使い、プレビュー中はサービス自体の料金はかからない。",
+"ja": "",
+"detail": "## ひとことで\nAWSが、OpenAIのCodexと同じ仕組みで動くAIエージェントを、自社のBedrock上で管理して動かせるサービスのプレビューを詳しく説明した。\n## ポイント\n- エージェントは次の手順をモデルに尋ね、ツールやコマンドを実行して結果を返す動きを、作業が終わるまで繰り返す\n- 数時間から数日分の文脈を保ち、古い履歴は要約して覚えておく\n- 認証はOpenAIのAPIキーではなくAWSのIAMを使い、セッションのデータはBedrock内に残る\n- プレビュー中はサービス自体は無料で、モデル利用料とAWSの資源の料金だけがかかる\n## 背景\n2026年4月にMicrosoftによるOpenAIモデルの独占的な再販が終わり、AWSはOpenAIの新しいモデルを次々に加えている。今月はAnthropicの競合サービスもBedrockに登場した。\n## なぜ重要か\n- 企業がAWSの中だけで、OpenAI系のコーディングエージェントを動かせるようになる\n## 今後の注目点\n- 正式提供の時期と料金\n- 対応する地域の拡大",
+"dsrc": [
+{
+"title": "The Next Web:AWS details its Codex-powered OpenAI agents, free during preview",
+"url": "https://thenextweb.com/news/aws-bedrock-managed-agents-openai-codex-preview"
+}
+],
+"url": "https://thenextweb.com/news/aws-bedrock-managed-agents-openai-codex-preview",
+"source": "The Next Web",
 "handle": "",
 "views": ""
 },
