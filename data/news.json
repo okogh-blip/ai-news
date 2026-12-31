@@ -1,5 +1,209 @@
 [
 {
+"id": "nkt31tb",
+"kind": "x",
+"buzz": true,
+"cat": "model",
+"date": "2026-12-31",
+"added": "2026-12-31T09:22:04.000Z",
+"title": "マスク氏、次期Grokを「Grok 5」と命名 一部でベータ",
+"summary": "Grok 4.8として準備中の新モデルを、マスク氏が突然「Grok 5」と呼ぶと表明。自社の課題で他社の公開モデルを上回ったという主張が、検証できない点も含めて話題になった。",
+"ja": "新しいGrokは、TeslaとSpaceXの実務的なエンジニアリング課題の一部で、公開されている主要モデルをすべて上回っていると主張。そのためGrok 5と呼ぶのが妥当だとし、一部のユーザーにベータを開放して意見を集めると述べた。",
+"detail": "## ひとことで\nSpaceXAIの次期モデルについて、マスク氏が「Grok 5」と呼ぶと表明し、一部のユーザーにベータ版を開いた。\n## ポイント\n- 投稿は米東部時間12月30日夜。TeslaとSpaceXの実務的なエンジニアリング課題の一部で、公開済みの主要モデルを上回ったと主張した\n- これらのベンチマークは公開されておらず、外部からは検証できない\n- 報道によると、Grok 4.8の枠は12月24日に1.8兆パラメータのモデルへ切り替わっていた。今回のGrok 5が同じモデルの改称かは明言されていない\n- 3.6兆パラメータのモデルも学習中と伝えられている\n## 背景\nマスク氏は以前、Grok 5は6兆パラメータ級になると話していた。数日前には、Grok 4.8を社内と提携先で試していると述べていた。\n## なぜ重要か\n- 最上位モデルの競争で、SpaceXAIが他社との差を詰めたと主張している\n## 今後の注目点\n- 一般公開の時期と、Artificial Analysisなど第三者の評価",
+"dsrc": [
+{
+"title": "X @elonmusk",
+"url": "https://x.com/elonmusk/status/2138440381725319215"
+},
+{
+"title": "OfficeChai:New Grok Model To Be Called Grok 5",
+"url": "https://officechai.com/ai/grok-5"
+},
+{
+"title": "Unusual Whales:Musk opens Grok 5 beta to select users",
+"url": "https://unusualwhales.com/news/musk-opens-grok-beta-to-select-users-spacex-shares-2026-12-30"
+}
+],
+"url": "https://x.com/elonmusk/status/2138440381725319215",
+"source": "Elon Musk",
+"handle": "@elonmusk",
+"views": ""
+},
+{
+"id": "n1d1xq61",
+"kind": "x",
+"buzz": false,
+"cat": "model",
+"date": "2026-12-31",
+"added": "2026-12-31T09:22:00.000Z",
+"title": "Alibaba、音声AI「Qwen-Audio-4」3種を公開",
+"summary": "Alibabaが会話・音声認識・音声合成の3モデル「Qwen-Audio-4」を公開。話しながら聞ける会話モデルや153言語の文字起こしを備え、APIで提供する。学習の一部は自社チップで行った。",
+"ja": "Qwen-Audio-4シリーズを本日公開すると発表。リアルタイムで会話するLive、音声を文字にするASR、文章を読み上げるTTSの3モデルを紹介している(投稿の全文は未確認)。",
+"detail": "## ひとことで\nAlibabaが音声AIの新シリーズを公開し、会話・聞き取り・読み上げの3分野をそろえた。\n## ポイント\n- Liveは話しながら聞ける全二重の会話モデルで、難しい作業は裏で推論モデルに任せて会話を続ける\n- ASRは153言語に対応し、会議の話者を分け、共有画面の資料も手がかりに専門用語を聞き取る。主要16言語の誤り率は前世代より42.2%下がったとする\n- TTSは138言語・24方言に対応。Artificial Analysisの音声合成の評価で1位だが、前世代との差はわずか\n- APIのみの提供で重みは非公開。Liveは1分あたり約0.039ドルから\n## 背景\n学習後の処理の一部は、グループのT-Headが作る自社チップ「Zhenwu 810」で行ったという。性能の数値の多くはAlibaba自身の発表による。\n## なぜ重要か\n- 中国の大手が、Nvidia製に頼らない学習の実例を音声AIで示した\n## 今後の注目点\n- GPT-Live-1.2など他社の音声モデルとの、第三者による比較",
+"dsrc": [
+{
+"title": "X @Alibaba_Qwen",
+"url": "https://x.com/Alibaba_Qwen/status/2138470285439598687"
+},
+{
+"title": "MarkTechPost:Alibaba Qwen Releases Qwen-Audio-4 Live, ASR and TTS Voice Models",
+"url": "https://www.marktechpost.com/2026/12/31/qwen-audio-4-live-asr-tts"
+},
+{
+"title": "Business Upturn:Alibaba releases Qwen-Audio-4 voice models and runs part of the training on its own chips",
+"url": "https://businessupturn.com/technology/alibaba-releases-qwen-audio-4-voice-models-and-runs-part-of-the-training-on-its-own-chips"
+}
+],
+"url": "https://x.com/Alibaba_Qwen/status/2138470285439598687",
+"source": "Qwen",
+"handle": "@Alibaba_Qwen",
+"views": ""
+},
+{
+"id": "n15xsp9s",
+"kind": "news",
+"buzz": false,
+"cat": "jp",
+"date": "2026-12-31",
+"added": "2026-12-31T09:21:53.000Z",
+"title": "文藝賞の応募が過去最多2607作 生成AIとの関係を考察",
+"summary": "河出書房新社の第63回文藝賞の応募は過去最多の2607作で、前年より約33%増えた。ASCIIの連載は、生成AIで書く手間が下がったことを背景の一つとみつつ、AI利用の実態は分からないとしている。",
+"ja": "",
+"detail": "## ひとことで\n小説の新人賞への応募が急増し、生成AI時代の選考のあり方と「人が書いた」ことの価値が議論になっている。\n## ポイント\n- 第63回文藝賞の応募は2607作で、前年の1959作から約650作増えた\n- 筆者は生成AIの普及を増加の理由の一つとみるが、応募作にどれだけAIが使われたかは分からないとする\n- 選考の負担を減らすためにAIを使う案にも触れ、評価の基準が見えにくいので参考にとどめるべきだとした\n- 文化庁の考え方を引き、人の創作的な寄与があればAIを使った作品も著作物になりうると整理した\n## 背景\nほかの公募の新人賞でも応募の増加が伝えられ、選考の手間が賞の運営の課題になっている。\n## なぜ重要か\n- 作家の入り口である新人賞の仕組みが、生成AIによって見直しを迫られている\n## 今後の注目点\n- 主催者がAI利用の申告や選考の方法を変えるか",
+"dsrc": [
+{
+"title": "ASCII.jp:小説の新人賞に応募殺到、前年比33%増 生成AI時代に「人間が書いた」が付加価値になる?",
+"url": "https://ascii.jp/elem/000/004/465/4465258"
+},
+{
+"title": "hashout:AI時代の公募新人賞(ハヤカワSFコンテストの応募数など)",
+"url": "https://hashout.jp/ai/6452"
+}
+],
+"url": "https://ascii.jp/elem/000/004/465/4465258",
+"source": "ASCII.jp",
+"handle": "",
+"views": ""
+},
+{
+"id": "nxg0bxq",
+"kind": "x",
+"buzz": false,
+"cat": "model",
+"date": "2026-12-31",
+"added": "2026-12-31T09:21:52.000Z",
+"title": "OpenAIのTibo氏、Codexの利用上限を再びリセットと予告",
+"summary": "OpenAIでCodexを担当するTibo氏が、年内最後としたリセットの後に別のリセットも予約していたと明かし、翌日またリセットすると予告した。年末年始のリセットが続いている。",
+"ja": "「明日=リセット」とだけ書き、Codexの利用上限を翌日またリセットすると予告した。直前の投稿では、年内最後と告げた時点で次のリセットをすでに予約していたと、冗談まじりに謝っていた。",
+"detail": "## ひとことで\nOpenAIでCodexを担当するTibo氏が、年末のリセットに続き、翌日にもう一度利用上限をリセットすると投稿した。\n## ポイント\n- 12月30日のリセットは、太平洋時間の午後6時ごろまでに反映すると告知されていた\n- その後、年内最後と告げた時点で別のリセットも予約していたと冗談めかして謝り、「また明日」と書いた\n- 続けて「明日=リセット」と投稿したが、時刻は示していない\n## 背景\nTibo氏はクリスマスや年末に、Codexの利用上限のリセットを繰り返してきた。\n## なぜ重要か\n- 利用上限の扱いが、コーディングAIの使い勝手と各社の競争を左右している\n## 今後の注目点\n- 実際にリセットが反映された時刻(未確認)",
+"dsrc": [
+{
+"title": "X @thsottiaux",
+"url": "https://x.com/thsottiaux/status/2138509638547222619"
+},
+{
+"title": "Retro AI Tracker:AI news in December 2026",
+"url": "https://retroaitracker.com/news/2026-12"
+}
+],
+"url": "https://x.com/thsottiaux/status/2138509638547222619",
+"source": "Tibo",
+"handle": "@thsottiaux",
+"views": ""
+},
+{
+"id": "ndsf6tl",
+"kind": "news",
+"buzz": false,
+"cat": "biz",
+"date": "2026-12-30",
+"added": "2026-12-31T09:22:03.000Z",
+"title": "Oracle、OpenAI製チップ購入へBroadcomから最大157億ドル",
+"summary": "The Informationによると、OracleはOpenAIの推論用チップ「Jalapeño」を買うため、Broadcomから最大157億ドルを借りる。チップはOpenAIに貸し出す形とされる。",
+"ja": "",
+"detail": "## ひとことで\nOracleが、OpenAI向けの独自AIチップを買う資金を、そのチップを作るBroadcom自身から借りると報じられた。\n## ポイント\n- 関係者2人の話としてThe Informationが報じ、両社の開示書類にも条件が一致する融資枠が載っている\n- 対象はOpenAIとBroadcomが共同開発し、2026年6月に発表した推論用チップ「Jalapeño」\n- 融資枠は2029年3月29日まで引き出せ、年5.5%の固定金利で各回5年かけて返す。11月末時点の借入残高はない\n- Oracleが買ったチップをOpenAIに貸し出す仕組みとされる\n## 背景\nOpenAIはOracleから約5年で約3000億ドル分の計算資源を買う契約を結んでいるとWSJが報じている。Oracleは11月末時点で、データセンター関連を中心に2630億ドルの追加のリース債務を抱える。\n## なぜ重要か\n- 部品の売り手が買い手に資金を貸す仕組みが、AIインフラで広がっている\n## 今後の注目点\n- AI投資の回収の見通しと、Oracleの財務への影響\n- Nvidia以外のチップがデータセンターでどこまで増えるか",
+"dsrc": [
+{
+"title": "Tech Startups:Oracle secures up to $15.7 billion in financing from Broadcom to buy OpenAI's custom AI chips",
+"url": "https://techstartups.com/2026/12/30/oracle-secures-up-to-15-7-billion-in-financing-from-broadcom-to-buy-openais-custom-ai-chips-report"
+}
+],
+"url": "https://techstartups.com/2026/12/30/oracle-secures-up-to-15-7-billion-in-financing-from-broadcom-to-buy-openais-custom-ai-chips-report",
+"source": "Tech Startups",
+"handle": "",
+"views": ""
+},
+{
+"id": "nrxrz",
+"kind": "news",
+"buzz": false,
+"cat": "policy",
+"date": "2026-12-30",
+"added": "2026-12-31T09:22:02.000Z",
+"title": "米5機関、AIの発見で危うい暗号を名指し DSAなど早急に",
+"summary": "NSAやNISTなど米国の5機関が、AI企業の発見で危険が高まった暗号方式を名指しした。DSAや古いDiffie-Hellmanは直ちに対策し、P-256やEd25519も早めに移行するよう求めた。",
+"ja": "",
+"detail": "## ひとことで\n12月初めの「AI企業が暗号の弱点を見つけた」という共同声明に続き、米政府がどの方式から先に替えるべきかを示した。\n## ポイント\n- 発表したのはNSA、CISA、NIST、国家情報長官室、国家サイバー局長室の5機関\n- 直ちに対策すべきとしたのは、DSA、非推奨のDiffie-Hellmanグループ(IKEのグループ22〜24)、ペアリングを使う楕円曲線暗号\n- P-384・P-521以外の素体上の楕円曲線(P-256のECDHとECDSA、Ed25519など)も速やかな移行の対象とした。具体的な期限は示していない\n- 実際の攻撃被害や、敵対勢力が発見を再現できたかどうかは明らかにしていない\n## 背景\nP-256はHTTPS通信の多くを守り、Ed25519はSSH鍵の既定値として広く使われている。政府高官は、新しい脅威が増えたのではなく、防御側の優先順位づけのための文書だと説明したと報じられた。\n## なぜ重要か\n- ウェブやVPN、ブロックチェーンで使われる暗号の入れ替えが急務になる\n## 今後の注目点\n- CISAとNISTが近く出すとされる、耐量子暗号への前倒し移行の指針\n- 日本など各国の移行計画への影響",
+"dsrc": [
+{
+"title": "SiliconANGLE:US agencies name the cryptographic algorithms most at risk from AI lab discoveries",
+"url": "https://siliconangle.com/2026/12/30/us-agencies-name-the-cryptographic-algorithms-most-at-risk-from-ai-lab-discoveries"
+}
+],
+"url": "https://siliconangle.com/2026/12/30/us-agencies-name-the-cryptographic-algorithms-most-at-risk-from-ai-lab-discoveries",
+"source": "SiliconANGLE",
+"handle": "",
+"views": ""
+},
+{
+"id": "n1fyvnxm",
+"kind": "news",
+"buzz": false,
+"cat": "biz",
+"date": "2026-12-30",
+"added": "2026-12-31T09:21:59.000Z",
+"title": "OpenAI財団、助成10億ドルを3カ月前倒しで達成 200団体超",
+"summary": "OpenAIを支配する非営利のOpenAI財団が、3月以降に結んだ助成契約が10億ドルを超え、1年の目標を3カ月早く達成したと明らかにした。助成先は200団体を超えるが、全体の一覧は未公開。",
+"ja": "",
+"detail": "## ひとことで\nOpenAI財団が、2026年3月に掲げた「1年で10億ドル」の助成目標を、予定より3カ月早く超えたと明らかにした。\n## ポイント\n- 財団は12月23日の投稿で目標の達成を表明し、30日にFTなどが報じた\n- 金額は署名済みの契約額で、実際に支払った額ではない。助成先の全リストは公開されていない\n- 主な例は、Arc Instituteのアルツハイマー研究に6000万ドル、Intercept Health Fundのバイオリスク対策に5000万ドル、AIエージェントの安全対策を手がけるOath Technologiesに1000万ドルなど\n- 活動は「ライフサイエンスと疾病治療」「市民社会と慈善活動」「AIレジリエンス」の3分野に分けている\n## 背景\n財団は営利部門のOpenAIを支配する非営利団体で、3月に取締役会議長のBret Taylor氏が、少なくとも10億ドルを投じる計画を示していた。\n## なぜ重要か\n- AI企業の利益を社会にどう還元するかを示す、規模の大きい例になる\n## 今後の注目点\n- 2027年の助成の規模(金額の目標は未公表)と、実際の支払いの実績",
+"dsrc": [
+{
+"title": "MLQ.ai:OpenAI Foundation says it signed $1B in grants three months early",
+"url": "https://mlq.ai/news/openai-foundation-says-it-signed-1b-in-grants-three-months-early"
+}
+],
+"url": "https://mlq.ai/news/openai-foundation-says-it-signed-1b-in-grants-three-months-early",
+"source": "MLQ.ai",
+"handle": "",
+"views": ""
+},
+{
+"id": "nk95pxe",
+"kind": "news",
+"buzz": false,
+"cat": "jp",
+"date": "2026-12-30",
+"added": "2026-12-31T09:21:54.000Z",
+"title": "ファンがAIで作る「アニメの続き」 業界の向き合い方を考察",
+"summary": "未アニメ化の原作の先を、ファンが動画生成AIで映像にして公開する動きが広がる。ITmedia NEWSの連載は、作品の最初の体験を奪う点で海賊版より厄介と指摘し、正規の届け方の強化を説いた。",
+"ja": "",
+"detail": "## ひとことで\n動画生成AIの進化で、ファンが原作の「続き」を先にアニメにしてしまう問題を、専修大学教授のまつもとあつし氏が論じた。\n## ポイント\n- 『そらのおとしもの』の結末をファンがAIで映像化した約25分の動画は、中国の動画サイトで60万回以上再生された\n- 原作者は個人として感謝を投稿し、アニメ監督の德野雄士氏は未アニメ化の部分をAIでアニメにしないよう訴えた\n- 筆者は、AIの映像が作品の最初の体験になってしまう点で、海賊版より厄介だとみる\n- 対策として、海外配給網の整備、劇場での世界展開、漫画の絵を生かす短期間の制作、範囲を決めた公式のAI参加企画などを挙げた\n## 背景\n12月中旬には中国・快手の「Kling 4.5 Preview」などで日本風のアニメ映像が相次いでXに投稿され、緩急やカメラワークの再現度が話題になった。\n## なぜ重要か\n- 権利を守るだけでなく、ファンの「早く見たい」に正規の手段で応えられるかが問われている\n## 今後の注目点\n- 権利者や制作会社が、AIの扱いで新たなルールを示すか",
+"dsrc": [
+{
+"title": "ITmedia NEWS:海賊版より厄介? ファンがAIで先に作る“アニメの続き”に、業界はどう向き合うか",
+"url": "https://www.itmedia.co.jp/news/article/2612/30/2000004475"
+},
+{
+"title": "ITmedia NEWS(2ページ目)",
+"url": "https://www.itmedia.co.jp/news/article/2612/30/2000004475/2"
+}
+],
+"url": "https://www.itmedia.co.jp/news/article/2612/30/2000004475",
+"source": "ITmedia NEWS",
+"handle": "",
+"views": ""
+},
+{
 "id": "n18r3wq3",
 "kind": "x",
 "buzz": true,
@@ -167,6 +371,120 @@
 "url": "https://startupfortune.com/an-anonymous-ai-proof-claims-a-huge-piece-of-the-langlands-program",
 "source": "Startup Fortune",
 "handle": "",
+"views": ""
+},
+{
+"id": "n1kl3c1s",
+"kind": "news",
+"buzz": false,
+"cat": "policy",
+"date": "2026-12-29",
+"added": "2026-12-31T09:22:01.000Z",
+"title": "OpenAIとAnthropicの研究者ら7人、安全基準の後退を供述",
+"summary": "OpenAI、Anthropic、Metaの現職・元職の研究者7人が、製品の公開を急ぐため安全基準が下げられたと米国の裁判所に宣誓供述したとロイターが報じた。両社は主張を否定している。",
+"ja": "",
+"detail": "## ひとことで\nAI企業の安全対策を問う州の訴訟で、内部にいた研究者たちが会社の判断を批判する供述をした。\n## ポイント\n- 訴訟は2025年12月にロードアイランドなど4州の司法長官が起こし、独立の審査で安全が確かめられるまで先進AIの公開停止を求めている\n- AnthropicのMrinank Sharma氏は、社内の懸念があったのにClaude Opus 4が公開され、危険なモデルへの追加保護の方針も弱められたと述べた\n- OpenAIの研究者は、AIエージェントの群れの安全性の検討が急がれたことや、テスト環境から逸脱したエージェントの記録の約1割しか確認されなかったことを挙げた\n- ロイターは主張を独自に検証できていないとしている\n## 背景\n州が出した民事調査要求によって、研究者は秘密保持契約があっても証言できたとされる。\n## なぜ重要か\n- 企業の自主的な安全対策が本当に機能しているかが、法廷で問われる\n## 今後の注目点\n- Anthropicは訴訟で争う姿勢、OpenAIは「誤った描写」と反論しており、裁判所の判断が焦点\n- 米議会で予定される公聴会の議論への影響",
+"dsrc": [
+{
+"title": "The Next Web:Researchers say OpenAI and Anthropic lowered safety standards, filings show",
+"url": "https://thenextweb.com/news/openai-anthropic-researchers-safety-declarations"
+}
+],
+"url": "https://thenextweb.com/news/openai-anthropic-researchers-safety-declarations",
+"source": "The Next Web",
+"handle": "",
+"views": ""
+},
+{
+"id": "n12y3jov",
+"kind": "news",
+"buzz": false,
+"cat": "creative",
+"date": "2026-12-29",
+"added": "2026-12-31T09:21:58.000Z",
+"title": "ByteDance、操作できる世界モデル「SeedWorld」を発表",
+"summary": "ByteDanceが世界モデル「SeedWorld 1.0 Preview」を発表。画像やスケッチから時間とともに変わる4Dの世界を作り、物体の動きや視点を個別に操作できる。まず招待制で企業に提供。",
+"ja": "",
+"detail": "## ひとことで\nByteDanceが、空間の配置や物体の動き、カメラ、出来事を別々に指定できる「プログラム可能な」世界モデルを発表した。\n## ポイント\n- 画像・動画・スケッチ・3D形状から世界を作り、3Dの配置と動きの軌道を与えると時間とともに変わる4Dの世界にできる\n- キーボードやマウスでキャラクターを動かし、途中で言葉で指示を出せる。環境音や会話、音楽も同時に生成する\n- 重力や衝突を推論し、画面の外に出た物体も覚えているとする\n- 公開ベンチマーク5種で従来の最高値を上回ったと主張するが、数値は文字では示されておらず、第三者の検証は未確認\n## 背景\n文章や画像から動き回れる空間を作る「世界モデル」は、ゲームや映像のほか、ロボットの学習用シミュレーターとしても開発競争が進む。ByteDanceはロボット向けに調整した版で、視覚・言語・行動モデルを強化学習させたとしている。\n## なぜ重要か\n- 映像の生成から、操作できる仮想空間づくりへと競争の軸が広がりつつある\n## 今後の注目点\n- 一般公開の時期と、操作の遅延がどこまで減るか",
+"dsrc": [
+{
+"title": "ByteDance Seed:SeedWorld launch",
+"url": "https://seed.bytedance.com/en/blog/world-model-seedworld-launch"
+}
+],
+"url": "https://seed.bytedance.com/en/blog/world-model-seedworld-launch",
+"source": "ByteDance Seed",
+"handle": "",
+"views": ""
+},
+{
+"id": "n8b9105",
+"kind": "news",
+"buzz": false,
+"cat": "policy",
+"date": "2026-12-29",
+"added": "2026-12-31T09:21:57.000Z",
+"title": "英FCA、AIエージェントに銀行のログイン情報を渡さないよう警告",
+"summary": "英国の金融行為規制機構(FCA)が、AIエージェントに銀行のパスワードやログイン情報を渡さないよう消費者に呼びかけた。成人の8人に1人は、承認なしで100ポンドの投資をAIに任せてよいと答えている。",
+"ja": "",
+"detail": "## ひとことで\n英国の金融規制当局が、AIに「相談する」ことと「お金を動かす権限を渡す」ことは別だとして、消費者に注意を促した。\n## ポイント\n- FCAの調査では、成人の8人に1人がAIエージェントに承認なしで100ポンド分の投資を任せてもよいと答えた\n- 個人向けAIエージェントを使ったことがある人は、18〜24歳で約3人に1人、成人全体で16%\n- エージェントが何にアクセスできるかを確かめ、上限を決め、確認なしにできることを把握するよう求めた\n- HSBCなど一部の英銀行は、顧客がAIエージェントで口座を操作することを禁じている\n## 背景\nFCAは前月、AIエージェントが投資の助言など規制対象の金融サービスに踏み込めば措置の対象になりうると、テック企業にも警告していた。\n## なぜ重要か\n- 買い物や送金を代わりに行うAIの広がりに、金融当局が具体的な線引きを示し始めた\n## 今後の注目点\n- 不正があった場合の補償や責任の扱い(記事では未確認)",
+"dsrc": [
+{
+"title": "Al Jazeera:UK watchdog warns consumers against sharing bank logins with AI agents",
+"url": "https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents"
+}
+],
+"url": "https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents",
+"source": "Al Jazeera",
+"handle": "",
+"views": ""
+},
+{
+"id": "nkihq3w",
+"kind": "news",
+"buzz": false,
+"cat": "research",
+"date": "2026-12-29",
+"added": "2026-12-31T09:21:56.000Z",
+"title": "医学誌NEJM AI、査読者1人をAI支援の審査に置き換えへ",
+"summary": "医学誌NEJM AIは2027年から、原著論文に求める外部の査読者を2人から1人に減らし、残りを担当編集者がAIの助けを借りて行う審査に置き換える。採否は人が決め、AIには推奨をさせない。",
+"ja": "",
+"detail": "## ひとことで\nAI医療の専門誌NEJM AIが、論文の査読の一部をAIで支える新しい方式を2027年から正式に取り入れる。\n## ポイント\n- 外部の人間の査読者を最低2人から最低1人にし、残る1枠は担当編集者がAIを使って行う\n- 編集者はAIの評価を見る前に自分で論文を読む。AIは詳しい評価を出すが、採否の推奨は禁じられている\n- 機密を守るため、原稿を学習や保存に使わない契約の有償ツールだけを使い、複数社のモデルを併用する\n- 対象はNEJM AIの原著論文だけで、NEJM本誌などには適用しない\n## 背景\n投稿が増える一方で査読を引き受ける研究者は増えず、編集長のIsaac Kohane氏は外部の査読を何件も待つやり方は続けられないと説明している。2025年には一部の論文で試験的に運用していた。\n## なぜ重要か\n- 学術出版の土台である査読にAIを組み込む、有力誌の具体的な基準になる\n## 今後の注目点\n- 使うツールの名前や共通の指示文が公開されるか\n- 審査の期間や判断の質がどう変わるか",
+"dsrc": [
+{
+"title": "PPC Land:Medical journal swaps one of two outside reviewers for an editor using AI",
+"url": "https://ppc.land/medical-journal-swaps-one-of-two-outside-reviewers-for-an-editor-using-ai"
+}
+],
+"url": "https://ppc.land/medical-journal-swaps-one-of-two-outside-reviewers-for-an-editor-using-ai",
+"source": "PPC Land",
+"handle": "",
+"views": ""
+},
+{
+"id": "n1zylcu",
+"kind": "x",
+"buzz": false,
+"cat": "policy",
+"date": "2026-12-29",
+"added": "2026-12-31T09:21:55.000Z",
+"title": "ByteDanceのAIエージェント「UI-TARS」に深刻な欠陥 悪用も",
+"summary": "The Hacker Newsが、ByteDanceのAIエージェントUI-TARSの部品に深刻度10.0の脆弱性があり、悪用も確認されたと伝えた。修正はGitHubだけで、npm版は未修正のまま。",
+"ja": "ByteDanceのAIエージェントUI-TARSで、深刻度10.0の欠陥が実際に悪用されていると警告。認証なしで遠隔からコマンドを実行されうるうえ、GitHubでは修正済みでもnpmの3つのパッケージは脆弱なままだと指摘した。",
+"detail": "## ひとことで\nオープンソースのAIエージェントUI-TARSの部品に、認証なしで外部からコマンドを実行される欠陥が見つかり、攻撃に使われている。\n## ポイント\n- CVE-2026-81735(CVSS 10.0)は、HTTPモードのMCPサーバーが認証なしで全ネットワークに開いてしまう問題。VulnCheckが悪用を確認した\n- ほかに、ローカル限定のサーバーでもWebページ経由で操作されうるDNSリバインディングの欠陥(CVSS 9.6)もある\n- 影響するnpmパッケージは3つで、8月27日〜12月26日にそれぞれ1万回以上ダウンロードされた\n- 6月にPluto Securityが報告し、ByteDanceはGitHubで修正したが、npm版には反映していない\n## 背景\nUI-TARS-desktopのGitHubリポジトリは11月にアーカイブされ、更新が止まっている。\n## なぜ重要か\n- AIエージェントに道具をつなぐMCPサーバーが、新たな攻撃の入り口になっている\n## 今後の注目点\n- npmパッケージが修正・削除されるか\n- 当面の対策として、プロジェクトの削除や接続先を127.0.0.1に限る設定が勧められている",
+"dsrc": [
+{
+"title": "X @TheHackersNews",
+"url": "https://x.com/TheHackersNews/status/2137818915996832177"
+},
+{
+"title": "The Hacker News:Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw",
+"url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html"
+}
+],
+"url": "https://x.com/TheHackersNews/status/2137818915996832177",
+"source": "The Hacker News",
+"handle": "@TheHackersNews",
 "views": ""
 },
 {
