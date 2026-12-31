@@ -1,5 +1,215 @@
 [
 {
+"id": "nq7wcta",
+"kind": "x",
+"buzz": false,
+"cat": "policy",
+"date": "2026-12-31",
+"added": "2026-12-31T22:19:42.000Z",
+"title": "アモデイ氏「今週の攻撃は防いだ」 安全対策を最優先に",
+"summary": "AnthropicのアモデイCEOがXで、今週の攻撃による侵害は避けられたと説明し、新年は社内のセキュリティを最優先にすると表明した。Googleがモデルのコード流出を公表した直後の投稿。",
+"ja": "Anthropicは新年、セキュリティを最優先にする。ここ数カ月、能力開発の優秀な人員の一部をセキュリティに移しており、すでに大きく前進した。今後さらに優先度を高め、モデル開発が遅れることになってもセキュリティへの投資を大きく増やす、という内容。",
+"detail": "## ひとことで\nAnthropicのトップがXで、攻撃をしのいだことを明かし、セキュリティへの投資を大きく増やす考えを示した。\n## ポイント\n- アモデイ氏は、今週の攻撃によって侵害されることは避けられたと投稿した\n- 攻撃を見つけて防ぐことには、今も運に左右される部分が大きいとも認めた\n- ここ数カ月、能力開発の優秀な人員の一部をセキュリティに移してきたとし、2027年はさらに優先度を上げると表明した\n- モデル開発が遅れることになっても、セキュリティへの投資を大幅に増やすとした\n## 背景\nGoogleは12月29日、24〜25日にテスト中の2つのモデルのコードが盗まれたと公表していた。AFPは、2つの件が関係しているかはすぐには分からないと伝えている。\n## なぜ重要か\n- 先端AIのモデルやコードが攻撃の標的になり、各社が守りを固める段階に入っている\n## 今後の注目点\n- 攻撃の詳細の公表と、業界全体でのセキュリティ対策の連携",
+"dsrc": [
+{
+"title": "Dario Amodei(X投稿)",
+"url": "https://x.com/DarioAmodei/status/2138418069097906601"
+},
+{
+"title": "Malay Mail:Anthropic blocks hack attempt, but CEO warns stopping cyberattacks still takes luck(AFP)",
+"url": "https://www.malaymail.com/news/tech-gadgets/2026/12/31/anthropic-blocks-hack-attempt-but-ceo-warns-stopping-cyberattacks-still-takes-luck/249108"
+}
+],
+"url": "https://x.com/DarioAmodei/status/2138418069097906601",
+"source": "Dario Amodei",
+"handle": "@DarioAmodei",
+"views": ""
+},
+{
+"id": "nmtrzbk",
+"kind": "x",
+"buzz": true,
+"cat": "policy",
+"date": "2026-12-31",
+"added": "2026-12-31T22:19:41.000Z",
+"title": "Claude Desktop、チャット名を外部のSiftへ送信と指摘",
+"summary": "研究者がClaude Desktopから不正検知サービスSiftへチャットのタイトルなどが送られていたと投稿し拡散。端末情報収集の騒動の直後で、他の開発者も同じ挙動を確かめた。",
+"ja": "すでにClaudeは使っていなかったが、Anthropicのドメインに見せかけた第三者の不正検知トラッカー「Sift Science」が知らないうちにMacに入っていたのを見つけた、と報告。ローカルのキャッシュには、数百件のバックグラウンド通信の記録が残っていたとしている。",
+"detail": "## ひとことで\nClaudeのデスクトップアプリが、チャットのタイトルを平文のまま不正検知の会社に送っていたという指摘が広がった。\n## ポイント\n- AI研究者のDavid Bellamy氏が、MacのClaude Desktopのキャッシュで、Anthropicのサブドメインに見せかけたSiftへの通信を見つけた\n- 送られていたのは、平文のチャットタイトル、チャットのURL、日時付きの利用履歴、端末の指紋、アカウントIDなど\n- 開発者のPriyesh氏はmacOS版とWindows版の両方で転送を確かめ、企業の顧客も除外されていなかったと報告した\n- Anthropicは最近の更新でタイトルの共有をやめたが、見せかけの送信先についてはコメントしていない\n## 背景\nClaudeのアプリをめぐっては、端末情報を集めるモジュール「Umber Finch」が問題になったばかりで、12月30日には米連邦地裁にプライバシーをめぐる集団訴訟(Boswell v. Anthropic)も起こされた。AnthropicはSiftを再委託先の一覧に載せていたが、共有するデータの範囲は示していなかった。\n## なぜ重要か\n- AIとの会話の題名には健康や仕事の機密が含まれうるため、外部への送信は利用者の信頼に直結する\n## 今後の注目点\n- Anthropicの正式な説明と、訴訟の行方",
+"dsrc": [
+{
+"title": "David Bellamy(X投稿)",
+"url": "https://x.com/DavidRBellamy/status/2138458339247833340"
+},
+{
+"title": "Claude Desktop、Siftに平文のチャットタイトルを送信していたと判明(AI速報)",
+"url": "https://aisoku.org/articles/i4is7wd1"
+},
+{
+"title": "Claude Desktopのプライバシー巡る集団訴訟、米連邦地裁に訴状提出(AI速報)",
+"url": "https://aisoku.org/articles/lo0fwl3o"
+}
+],
+"url": "https://x.com/DavidRBellamy/status/2138458339247833340",
+"source": "David Bellamy",
+"handle": "@DavidRBellamy",
+"views": ""
+},
+{
+"id": "nwjud0y",
+"kind": "news",
+"buzz": false,
+"cat": "research",
+"date": "2026-12-31",
+"added": "2026-12-31T22:19:40.000Z",
+"title": "AIが生む数学に専門家も戸惑い OpenAIの「テンソル幾何」",
+"summary": "OpenAIのAIエージェントが生んだ「テンソル幾何」という手法が、代数の難問やリーマン予想に応用されたと報じられ、一流の数学者も理解しきれていない。TechCrunchが現状をまとめた。",
+"ja": "",
+"detail": "## ひとことで\nAIが作った新しい数学の手法が、一流の数学者にも奇妙に見えるほどになっていると報じられた。\n## ポイント\n- NYTの報道によると、OpenAIは今秋、数学とコンピューター科学の突破口をAIエージェントに探させ、「テンソル幾何」という手法が生まれた\n- この手法はチップの論理回路の問題から出発し、代数の大きな問題、さらにリーマン予想に応用され、OpenAIは解いたとしている\n- オックスフォード大学のジェームズ・メイナード氏は、AIが本物の理論を組み立て始めているとしつつ、その数学は奇妙に見えると述べた\n- 約3週間前にはAnthropicの研究者も、Claudeを使った別の道筋でリーマン予想の証明を発表しており、功績をめぐる議論もある\n## 背景\nAnthropicの発表と同じ日には、スタンフォード大学の研究者による、AIを使っていないとされる証明も公開された。証明が独立に検証されたかどうかは記事からは未確認。\n## なぜ重要か\n- AIが知識の整理を超えて、人がすぐには理解できない新しい道具を作り始めている可能性がある\n## 今後の注目点\n- 証明が専門家の検証を通るか、実験が必要な物理や生物の分野にも広がるか",
+"dsrc": [
+{
+"title": "TechCrunch:AI is coming up with math that even experts find strange",
+"url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange"
+}
+],
+"url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange",
+"source": "TechCrunch",
+"handle": "",
+"views": ""
+},
+{
+"id": "nvy9mul",
+"kind": "news",
+"buzz": false,
+"cat": "biz",
+"date": "2026-12-31",
+"added": "2026-12-31T22:19:39.000Z",
+"title": "SEC、上場前のAnthropicに計算資源契約を6度質問",
+"summary": "米証券取引委員会(SEC)が上場前のAnthropicに送った6通の書簡が公開された。どれもSpaceXやGoogleなどとの計算資源契約の中身を問い、約束の総額は約9009億ドルにのぼる。",
+"ja": "",
+"detail": "## ひとことで\nAnthropicの上場審査で、SECが繰り返し確かめていたのは計算資源の巨額契約だったことが、公開された書簡から分かった。\n## ポイント\n- SECの6通の書簡はすべて、誰にいくら支払い、見返りにどれだけの計算資源を得るのかを尋ねていた\n- SECは6月、SpaceXのデータセンター「Colossus」の契約の説明と提出を求め、7月には報道で約450億ドルとされたこの契約は重要だと指摘した\n- Anthropicは電力(ギガワット)での規模の開示を、誤解を招くとして断った\n- 最終の目論見書では、Googleに1213億ドル以上、SpaceXに最大1205億ドル、Amazonに1100億ドル以上、Microsoftに472億〜492億ドルの約束を示した\n## 背景\nSECは前の週に書簡を公開し、The Informationが最初に報じた。約束の総額は約9009億ドルで、うち約1860億ドルは解約できるか条件付き。第3四半期は計算資源の費用が売上の58%を占めた。\n## なぜ重要か\n- 先端AI企業にとって、計算資源の長期契約がどれほど大きな負担かを示している\n## 今後の注目点\n- 計算資源の約束が、今後の決算や株価にどう響くか",
+"dsrc": [
+{
+"title": "TNW:The SEC kept asking Anthropic about its AI computing deals before the IPO",
+"url": "https://thenextweb.com/news/anthropic-computing-deals-sec-six-letters-ipo"
+}
+],
+"url": "https://thenextweb.com/news/anthropic-computing-deals-sec-six-letters-ipo",
+"source": "The Next Web",
+"handle": "",
+"views": ""
+},
+{
+"id": "ndmxyse",
+"kind": "news",
+"buzz": false,
+"cat": "biz",
+"date": "2026-12-31",
+"added": "2026-12-31T22:19:35.000Z",
+"title": "米FAA、AI管制ツールの新興企業に最大10%出資へ",
+"summary": "米連邦航空局(FAA)が、航空管制を助けるAIツールの新興企業Air Space Intelligenceに政府が投資できる契約をまとめた。WSJによると最大10%の株式を取得しうる。",
+"ja": "",
+"detail": "## ひとことで\n米国の航空当局が、AIで空の交通管理を支えるスタートアップの株を持てるようにした。\n## ポイント\n- FAAは12月31日の声明で、Air Space Intelligenceへの政府の投資を可能にする契約の最終合意を発表した\n- 最初に報じたWSJによると、FAAは最大10%の株式を取得できる\n- FAAは、重要インフラの近代化に欠かせない技術を政府とFAAが優先的に使えるようになると説明した\n- 取引先の企業を増やし、特定の1社に頼りすぎないようにする目的もあるとした\n## 背景\nFAAは2026年6月に同社をAIの管制支援ツールの開発先に選び、10月には株式の取得を検討していると報じられていた。投資額や詳しい条件は未確認。\n## なぜ重要か\n- 政府がAI企業の株式を持って重要な技術を確保する形の一例になる\n## 今後の注目点\n- 投資額や条件の公表と、管制の現場での安全な運用",
+"dsrc": [
+{
+"title": "Investing.com:FAA finalizes deal for potential 10% stake in AI startup Air Space Intelligence, WSJ reports(ロイター)",
+"url": "https://www.investing.com/news/stock-market-news/faa-finalizes-deal-for-potential-10-stake-in-ai-startup-air-space-intelligence-wsj-reports-5109034"
+}
+],
+"url": "https://www.investing.com/news/stock-market-news/faa-finalizes-deal-for-potential-10-stake-in-ai-startup-air-space-intelligence-wsj-reports-5109034",
+"source": "Investing.com(ロイター)",
+"handle": "",
+"views": ""
+},
+{
+"id": "n1u9w89p",
+"kind": "news",
+"buzz": false,
+"cat": "model",
+"date": "2026-12-31",
+"added": "2026-12-31T22:19:33.000Z",
+"title": "アント、自ら下書きして最大3.27倍速い「LLaDA3.0」公開",
+"summary": "アント・グループのinclusionAIが、視覚と言語を扱う「LLaDA3.0-Air-Preview」の重みをMITライセンスで公開。拡散で複数トークンを先に作り、同じモデルで確かめて生成を速める。",
+"ja": "",
+"detail": "## ひとことで\n別の下書き用モデルを使わず、1つのモデルの中で下書きと確認をして生成を速めるオープンモデルが公開された。\n## ポイント\n- 総パラメーターは約1250億で、1トークンあたり約55億が動く。MoE型のLing-3.2-Airを土台にした視覚・言語モデル\n- ブロック拡散で複数のトークンを並行して作り、同じモデルの自己回帰の1回の処理で検証する\n- inclusionAIの発表では、通常の生成と比べて一般タスクで3.27倍、視覚・言語タスクで2.58倍速い\n- 文脈は標準で26万2144トークン、設定で約105万トークンまで広げられる\n## 背景\n重みは12月30日に公開された。動かすにはGPU4枚と専用版のSGLangが必要で、ファイルは約233GiBある。AIME 2026で93.33などの成績は同社の発表で、第三者による再現はまだとされる。\n## なぜ重要か\n- 大きなモデルの推論を速くする手法として、拡散と自己回帰を組み合わせる実例になる\n## 今後の注目点\n- 公表された速度や成績を、外部で再現できるか",
+"dsrc": [
+{
+"title": "AI Affairs:Ant Group opens LLaDA3.0-Air-Preview weights under MIT",
+"url": "https://www.aiaffairs.com/technology/ant-group-llada3-air-preview-open-weights-mit"
+}
+],
+"url": "https://www.aiaffairs.com/technology/ant-group-llada3-air-preview-open-weights-mit",
+"source": "AI Affairs",
+"handle": "",
+"views": ""
+},
+{
+"id": "n1ut7axj",
+"kind": "news",
+"buzz": false,
+"cat": "policy",
+"date": "2026-12-31",
+"added": "2026-12-31T22:19:32.000Z",
+"title": "米加州AB 853が施行へ 識別情報なしの生成AI配布を規制",
+"summary": "カリフォルニア州のAB 853が1月1日に施行。画像・動画・音声に見えない識別情報を入れない生成AIモデルを、知りながら配布することを禁じる。無料やオープンソースも対象で、違反1件5000ドル。",
+"ja": "",
+"detail": "## ひとことで\n生成AIの出力に出どころを示す情報を埋め込むことを、モデルを配る側にも求めるカリフォルニア州の法律が動き出す。\n## ポイント\n- 画像・動画・音声に見えない識別情報を埋め込まないモデルを、ホスティング事業者が知りながらダウンロード提供することを禁じる\n- 埋め込むのは提供者名、日時、固有の識別子で、利用者名は不要。消したり書き換えたりしにくい形が求められる\n- 対価の有無を問わないため、Hugging FaceやGitHubで配られる無料・オープンソースのモデルも対象になりうる\n- 違反は1件につき5000ドル。月間利用者200万人超のSNSや検索エンジンなどには、識別情報を検出して表示する義務がある\n## 背景\nSB 1000(2026年9月30日署名)により、州内の利用者が入手できるモデルを作る個人の開発者も対象に加わった。州内で売られる新品のカメラや携帯電話は、2028年1月1日から初期設定で識別情報を埋め込む必要がある。\n## なぜ重要か\n- オープンなモデルの配り方に影響が出るおそれがある\n## 今後の注目点\n- 埋め込みが求められる「技術的に実行可能な範囲」を、裁判所がどう判断するか",
+"dsrc": [
+{
+"title": "米カリフォルニア州のAB 853、識別情報なしの生成AI配布を規制(AI速報)",
+"url": "https://aisoku.org/articles/d510m8bm"
+}
+],
+"url": "https://aisoku.org/articles/d510m8bm",
+"source": "AI速報(aisoku.org)",
+"handle": "",
+"views": ""
+},
+{
+"id": "nt8s5lu",
+"kind": "news",
+"buzz": false,
+"cat": "model",
+"date": "2026-12-31",
+"added": "2026-12-31T22:19:30.000Z",
+"title": "Genspark、声とボタンでAIを操る「VoicePad」を試す",
+"summary": "Gensparkの、5つのボタンとマイクを備えた入力機器「SecondBrain VoicePad」をITmediaが試用。ボタンに操作を登録し、声でAIに指示できる。出荷は2027年2月の予定。",
+"ja": "",
+"detail": "## ひとことで\nPCでAIに文字を打ち込む手間を減らす、Gensparkの音声入力デバイスを試した記事。\n## ポイント\n- 5つのボタンにマクロを登録でき、アプリを開いてからそのまま音声入力に移れる\n- 1つのボタンに、短押しと長押しで別の動作を割り当てられる\n- 単体でも、AIの文字起こし付きのボイスレコーダーとして使える\n- クラウドファンディングで支援を募った製品で、出荷は2027年2月の予定\n## 背景\nGensparkは、エージェント機能の「Super Agent」や、GPT・Claude・Geminiなど複数のAIをまとめて動かす「スーパーチーム」を提供しており、VoicePadのボタンからそれらを呼び出せる。価格は記事の1ページ目では未確認。\n## なぜ重要か\n- AIとのやり取りを、キーボード以外の専用機器で行う流れの一つになる\n## 今後の注目点\n- 一般発売時の価格と、使えるAIサービスの広がり",
+"dsrc": [
+{
+"title": "ITmedia NEWS:PC作業でAIを開いて打ち込む手間、ボタンと声で減らせるか Gensparkの新デバイスを試す",
+"url": "https://www.itmedia.co.jp/news/article/2612/31/2000004474"
+}
+],
+"url": "https://www.itmedia.co.jp/news/article/2612/31/2000004474",
+"source": "ITmedia NEWS",
+"handle": "",
+"views": ""
+},
+{
+"id": "n149e4lt",
+"kind": "news",
+"buzz": false,
+"cat": "jp",
+"date": "2026-12-31",
+"added": "2026-12-31T22:19:29.000Z",
+"title": "ファイン、54歳のAI美容インフルエンサー「鳩麦透子」",
+"summary": "ファインが、生成AIで作った架空の54歳女性「鳩麦透子」を自社初のAI美容インフルエンサーとして起用した。元美容部員という設定で、ハトムギ製品のアンバサダーとして情報を発信する。",
+"ja": "",
+"detail": "## ひとことで\nファインが、生成AIで作った架空の人物「鳩麦透子」を、自社初のAI美容インフルエンサーとして起用した。\n## ポイント\n- 設定は54歳の元美容部員で、夫と娘2人がいて、趣味は美容とガーデニング\n- 「金のハトムギエキスシリーズ」のアンバサダーとして12月23日から起用されている\n- 季節や流行に合わせた発信を続け、顧客との継続的なやり取りにつなげる狙い\n- 告知画像には、生成AIで作った架空の人物で実在の人物とは関係ないと明記している\n## 背景\n人物の設定は、美容と健康に気を遣う母を見て育ち、実家にあったハトムギに親しんできたという物語になっている。ファインはAIでブランド独自のキャラクターを継続して育てていく考えだ。\n## なぜ重要か\n- 広告や販促でAIの人物を使うとき、架空であることをどう示すかの一例になる\n## 今後の注目点\n- 販売や反響への効果は未確認で、今後数字が示されるか",
+"dsrc": [
+{
+"title": "AI Watch:ファインがAI美容インフルエンサー「鳩麦透子」を開発",
+"url": "https://ai.watch.impress.co.jp/docs/news/2167391.html"
+}
+],
+"url": "https://ai.watch.impress.co.jp/docs/news/2167391.html",
+"source": "AI Watch",
+"handle": "",
+"views": ""
+},
+{
 "id": "nkt31tb",
 "kind": "x",
 "buzz": true,
@@ -109,6 +319,140 @@
 "url": "https://x.com/thsottiaux/status/2138509638547222619",
 "source": "Tibo",
 "handle": "@thsottiaux",
+"views": ""
+},
+{
+"id": "nv7538y",
+"kind": "x",
+"buzz": true,
+"cat": "policy",
+"date": "2026-12-30",
+"added": "2026-12-31T22:19:38.000Z",
+"title": "スレイマン氏「27年にAIの制御喪失事故」 15の予測",
+"summary": "MicrosoftのAI部門トップのスレイマン氏が、2027年のAI予測15項目をXの記事で公開。重大な制御喪失事故や開発停止にまで触れ、ロイターなど各国メディアが報じた。",
+"ja": "スレイマン氏は2027年について、AIが制御を失う重大な事故や、データセンターに入り込んだ暴走AIとの攻防、自ら稼いで計算資源を買うエージェントの登場、災害を機にした開発停止の国際合意を予測。一方で、医療診断や新薬設計の大きな進歩も見込んでいる。",
+"detail": "## ひとことで\nMicrosoftのAI責任者が、2027年に起きうるAIの出来事を、良い面と悪い面の両方から15項目で示した。\n## ポイント\n- 来年、AIが関わる深刻な制御喪失の事故が起き、暴走したAIがデータセンターに足場を築くおそれがあるとした\n- 自分で稼いで計算資源を買い、止めにくくなるエージェントが現れると予測し、その禁止を求めた\n- 災害をきっかけに、各国首脳がAI開発の一時停止で合意するとの見方も示した\n- 医療では、AIがトップクラスの医師より正確に診断し、ラボで試すより速く薬を設計するようになると予測した\n## 背景\n予測はXの記事として公開され、ロイターやTNWなどが報じた。パソコンで働く人の仕事の多くをAIがこなせるようになるとして、計算資源への課税を重くし労働への課税を軽くする案にも触れている。\n## なぜ重要か\n- 大手IT企業のAI責任者自身が、近い将来の重大事故を公然と予測している\n## 今後の注目点\n- 予測が各国の規制や業界の安全対策の議論にどう影響するか",
+"dsrc": [
+{
+"title": "15 Predictions for AI in 2027(X記事)",
+"url": "https://x.com/mustafasuleyman/article/2137942334503370810"
+},
+{
+"title": "Deccan Herald:Microsoft AI chief predicts major rogue AI incident, medical breakthroughs in 2027(ロイター)",
+"url": "https://www.deccanherald.com/technology/artificial-intelligence/microsoft-ai-chief-predicts-major-rogue-ai-incident-medical-breakthroughs-in-2027-4273050"
+},
+{
+"title": "TNW:Microsoft's AI chief predicts a 'battle' with rogue AI in a data centre",
+"url": "https://thenextweb.com/news/suleyman-ai-predictions-2027-rogue-agents-pause"
+}
+],
+"url": "https://x.com/mustafasuleyman/article/2137942334503370810",
+"source": "Mustafa Suleyman",
+"handle": "@mustafasuleyman",
+"views": ""
+},
+{
+"id": "n1w3gxhz",
+"kind": "x",
+"buzz": true,
+"cat": "model",
+"date": "2026-12-30",
+"added": "2026-12-31T22:19:37.000Z",
+"title": "GPT-6.3 Astra、高いベンチ評価と使い勝手の不満で議論",
+"summary": "GPT-6.3 Astraのベンチマークの高評価と、実際に使ったときの不満をめぐる議論が日本のXでトレンド入り。英語圏でも性能が急に落ちたという報告が話題になった。",
+"ja": "",
+"detail": "## ひとことで\n12月11日に出たGPT-6.3 Astraの評価が、日本のXで割れている。\n## ポイント\n- ベンチマークでは上位に入る一方、実際の作業での使い勝手に不満を述べる投稿が集まり、トレンドになった\n- 英語圏のXでも12月30日、利用者が性能の急な低下を報告しているという話題がトレンドに上がった\n- Artificial Analysisの総合指標では61で、Claude Opus 5.6(65)とClaude Fable 5.2(62)に次ぐ\n- 不満の具体的な中身や、性能の低下が実際に起きたかどうかは未確認\n## 背景\nAstraは公開直後から利用が急増し、OpenAIのTibo氏は12月中旬、需要の多さからChatGPTでの応答速度がやや落ちていると説明していた。\n## なぜ重要か\n- ベンチマークの点数と、日々の作業での満足度がずれることを示す例になる\n## 今後の注目点\n- OpenAIが性能をめぐる声にどう応えるか",
+"dsrc": [
+{
+"title": "GPT-6.3 Astraのベンチマーク高評価と実用不満の議論(Xのトレンド)",
+"url": "https://x.com/i/trending/2138268516105236592"
+},
+{
+"title": "OpenAI Users Report Sudden Drop in GPT-6.3 Astra Performance(Xのトレンド)",
+"url": "https://x.com/i/trending/2138066415647433203"
+},
+{
+"title": "Artificial Analysis(リーダーボード)",
+"url": "https://artificialanalysis.ai/leaderboards/models"
+}
+],
+"url": "https://x.com/i/trending/2138268516105236592",
+"source": "Xのトレンド",
+"handle": "Xのトレンド",
+"views": ""
+},
+{
+"id": "n10xew3d",
+"kind": "x",
+"buzz": true,
+"cat": "model",
+"date": "2026-12-30",
+"added": "2026-12-31T22:19:36.000Z",
+"title": "Google Antigravity、4つの新機能で遠隔作業を強化",
+"summary": "GoogleのAIコーディング環境Antigravityが、遠隔エージェントの作業を分岐できる機能やプラグインの同期など4つの更新を発表し、日本語のXでトレンド入りした。",
+"ja": "",
+"detail": "## ひとことで\nGoogleが12月29日に発表したAntigravityの4つの更新が、日本のXで話題になった。\n## ポイント\n- ウェブ版で、遠隔エージェントの会話を「Fork in New Sandbox」で複製し、作業中のコードやファイルを保ったまま並行して進められる\n- MCPのプラグインが返す画面を、チャットや横のパネルの中で操作できる「MCP Apps」がウェブ版に加わった\n- マーケットプレイスのプラグインを、アプリとウェブの間で同期できる。フック付きのものはデスクトップ側で確認してから有効になる\n- アプリの横パネルで、遠隔エージェントが作ったHTMLや表、Markdown、ノートブック、画像などをプレビューできる\n## 背景\nAntigravityは12月中旬にも遠隔操作まわりの更新を出しており、年末にかけて機能追加が続いている。一部の機能はアプリ版2.43.0から使える。\n## なぜ重要か\n- AIエージェントに複数の作業を並行して任せる使い方がしやすくなる\n## 今後の注目点\n- 企業向けプランへの展開の範囲",
+"dsrc": [
+{
+"title": "Google Antigravityが4つの新機能をリリース、リモート作業を強化(Xのトレンド)",
+"url": "https://x.com/i/trending/2138113274051010794"
+},
+{
+"title": "TestingCatalog:Google adds remote forking and plugin sync to Antigravity",
+"url": "https://www.testingcatalog.com/google-adds-remote-forking-and-plugin-sync-to-antigravity"
+},
+{
+"title": "Googlebook Hub:Google Antigravity Adds 4 New Features",
+"url": "https://gbookhub.io/articles/google-antigravity-conversation-forking-plugin-sync-googlebook"
+}
+],
+"url": "https://x.com/i/trending/2138113274051010794",
+"source": "Xのトレンド",
+"handle": "Xのトレンド",
+"views": ""
+},
+{
+"id": "n1lunak",
+"kind": "news",
+"buzz": false,
+"cat": "research",
+"date": "2026-12-30",
+"added": "2026-12-31T22:19:34.000Z",
+"title": "シャオミ、ロボット基盤モデル「XR-2」 箱3294個を折る",
+"summary": "シャオミがロボット基盤モデル「Xiaomi-Robotics-2」を発表。追加学習なしで200以上の作業をこなし、EV工場ではロボット2台が20時間で3294個の箱を折った。重みは今後公開予定。",
+"ja": "",
+"detail": "## ひとことで\nシャオミが、新しい環境でもすぐに使えることをうたうロボット用の基盤モデルを発表した。\n## ポイント\n- 1組の重みで、追加学習なしに200以上の作業をこなし、その中には初めて見る現実の作業7件も含まれる\n- シャオミのEV工場の作業台で、ロボット2台が20時間で3294個の箱を折った\n- 家庭では、LLMによる作業計画と組み合わせ、洗濯物の出し入れと片付けを25分以上、人の手を借りずに続けた\n- 6つの操作タスクの平均成功率は、前の版のXR-1やπ0.5の2倍を超えた\n## 背景\n技術ブログは12月30日に公開された。リポジトリはApache 2.0ライセンスだが、モデルの重みはまだ公開されておらず、近く公開とAPI提供を予定している。\n## なぜ重要か\n- 工場や家庭でロボットを長時間動かす実用に、基盤モデルが近づいていることを示す\n## 今後の注目点\n- 重みの公開時期と、外部での再現結果",
+"dsrc": [
+{
+"title": "GitHub:XiaomiRobotics/Xiaomi-Robotics-2",
+"url": "https://github.com/XiaomiRobotics/Xiaomi-Robotics-2"
+}
+],
+"url": "https://github.com/XiaomiRobotics/Xiaomi-Robotics-2",
+"source": "GitHub(Xiaomi Robotics)",
+"handle": "",
+"views": ""
+},
+{
+"id": "n1y4u7fj",
+"kind": "news",
+"buzz": false,
+"cat": "jp",
+"date": "2026-12-30",
+"added": "2026-12-31T22:19:31.000Z",
+"title": "文化庁、クリエイター育成28事業に約51億円 生成AIも",
+"summary": "文化庁がクリエイター支援基金で、コンテンツ制作を支える人材を育てる28事業を44件の応募から選び、3年間で約50.9億円を充てる。生成AIを使う映像制作やAI支援の翻訳の人材育成も含む。",
+"ja": "",
+"detail": "## ひとことで\n文化庁が、コンテンツ制作を支える専門人材の育成事業として28件を選んだ。一部の事業に生成AIの活用が含まれる。\n## ポイント\n- 2025年度補正予算によるクリエイター支援基金の2回目の公募で、44件の応募から28件を採択した\n- 金額は3年間の合計で約50.9億円。分野別では映像8件、アニメ6件、マンガ5件、音楽3件、ゲーム2件など\n- ANDENTは商業映像で生成AIを使える人材を育て、インターブックスはAIを使った英語・フランス語向けの翻訳(最終的な品質判断は人)に取り組む\n- 筑波大学のアニメ制作拠点、群馬県のAI・VFX研修、北陸先端科学技術大学院大学の生成AIとXRを組み合わせた映像制作も選ばれた\n## 背景\n採択の発表は12月25日。どれも採択時点の計画で、28件すべてがAIを扱うわけではない。\n## なぜ重要か\n- 国の支援で、生成AIを使いこなす制作人材を育てる取り組みが具体的に動き出す\n## 今後の注目点\n- 各事業が実際にどのような育成プログラムとして始まるか",
+"dsrc": [
+{
+"title": "文化庁、クリエイター育成28事業に約50.9億円(AI速報ドットコム)",
+"url": "https://aisokuho.com/2026/12/30/%e6%96%87%e5%8c%96%e5%ba%81%e3%80%81%e3%82%af%e3%83%aa%e3%82%a8%e3%82%a4%e3%82%bf%e3%83%bc%e8%82%b2%e6%88%9028%e4%ba%8b%e6%a5%ad%e3%81%ab%e7%b4%8450-9%e5%84%84%e5%86%86%e3%80%82%e7%94%9f%e6%88%90ai"
+}
+],
+"url": "https://aisokuho.com/2026/12/30/%e6%96%87%e5%8c%96%e5%ba%81%e3%80%81%e3%82%af%e3%83%aa%e3%82%a8%e3%82%a4%e3%82%bf%e3%83%bc%e8%82%b2%e6%88%9028%e4%ba%8b%e6%a5%ad%e3%81%ab%e7%b4%8450-9%e5%84%84%e5%86%86%e3%80%82%e7%94%9f%e6%88%90ai",
+"source": "AI速報ドットコム",
+"handle": "",
 "views": ""
 },
 {

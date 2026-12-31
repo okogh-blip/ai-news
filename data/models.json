@@ -323,10 +323,10 @@
 "scores": {
 "aa": 65,
 "cost": 11.54,
-"time": 27.2
+"time": 27.1
 },
 "scoreAt": {
-"aa": "2026-12-31"
+"aa": "2027-01-01"
 },
 "src": [
 {
@@ -378,10 +378,10 @@
 "aa": 62,
 "arena": 1504,
 "cost": 32.67,
-"time": 52
+"time": 52.1
 },
 "scoreAt": {
-"aa": "2026-12-31",
+"aa": "2027-01-01",
 "arena": "2026-12-28"
 },
 "src": [
@@ -429,11 +429,11 @@
 "scores": {
 "aa": 61,
 "arena": 1551,
-"cost": 8.71,
-"time": 16.2
+"cost": 9.33,
+"time": 17.7
 },
 "scoreAt": {
-"aa": "2026-12-31",
+"aa": "2027-01-01",
 "arena": "2026-12-28"
 },
 "src": [
@@ -480,11 +480,11 @@
 "scores": {
 "aa": 59,
 "arena": 1519,
-"cost": 10.81,
-"time": 24.1
+"cost": 10.79,
+"time": 25.6
 },
 "scoreAt": {
-"aa": "2026-12-31",
+"aa": "2027-01-01",
 "arena": "2026-12-28"
 },
 "src": [
@@ -535,10 +535,10 @@
 "scores": {
 "aa": 59,
 "cost": 7.96,
-"time": 22.2
+"time": 22.4
 },
 "scoreAt": {
-"aa": "2026-12-31"
+"aa": "2027-01-01"
 },
 "src": [
 {
@@ -580,11 +580,11 @@
 "scores": {
 "aa": 55,
 "arena": 1531,
-"cost": 8.75,
-"time": 33.4
+"cost": 8.74,
+"time": 31.8
 },
 "scoreAt": {
-"aa": "2026-12-31",
+"aa": "2027-01-01",
 "arena": "2026-12-28"
 },
 "src": [
@@ -676,11 +676,11 @@
 "scores": {
 "aa": 55,
 "arena": 1496,
-"cost": 3.8,
-"time": 13.2
+"cost": 3.78,
+"time": 12.6
 },
 "scoreAt": {
-"aa": "2026-12-31",
+"aa": "2027-01-01",
 "arena": "2026-12-28"
 },
 "src": [
@@ -723,10 +723,10 @@
 "scores": {
 "aa": 54,
 "cost": 1.14,
-"time": 9.2
+"time": 9.4
 },
 "scoreAt": {
-"aa": "2026-12-31"
+"aa": "2027-01-01"
 },
 "src": [
 {
@@ -811,11 +811,11 @@
 "scores": {
 "aa": 51,
 "arena": 1498,
-"cost": 3.74,
-"time": 16.1
+"cost": 3.72,
+"time": 15.3
 },
 "scoreAt": {
-"aa": "2026-12-31",
+"aa": "2027-01-01",
 "arena": "2026-12-28"
 },
 "src": [
@@ -856,10 +856,10 @@
 "scores": {
 "aa": 47,
 "cost": 1.08,
-"time": 15
+"time": 15.2
 },
 "scoreAt": {
-"aa": "2026-12-31"
+"aa": "2027-01-01"
 },
 "src": [
 {
@@ -897,7 +897,7 @@
 "aa": 46
 },
 "scoreAt": {
-"aa": "2026-12-31"
+"aa": "2027-01-01"
 },
 "src": [
 {
@@ -935,11 +935,11 @@
 ],
 "scores": {
 "aa": 44,
-"cost": 1.64,
-"time": 34.9
+"cost": 1.13,
+"time": 33.2
 },
 "scoreAt": {
-"aa": "2026-12-31"
+"aa": "2027-01-01"
 },
 "src": [
 {
@@ -984,10 +984,10 @@
 "scores": {
 "aa": 43,
 "cost": 4.55,
-"time": 37.6
+"time": 36.7
 },
 "scoreAt": {
-"aa": "2026-12-31"
+"aa": "2027-01-01"
 },
 "src": [
 {
@@ -1025,10 +1025,10 @@
 "scores": {
 "aa": 43,
 "cost": 1.8,
-"time": 38.9
+"time": 38.2
 },
 "scoreAt": {
-"aa": "2026-12-31"
+"aa": "2027-01-01"
 },
 "src": [
 {
@@ -1073,10 +1073,10 @@
 "scores": {
 "aa": 41,
 "cost": 4.58,
-"time": 15.9
+"time": 16.2
 },
 "scoreAt": {
-"aa": "2026-12-31"
+"aa": "2027-01-01"
 },
 "src": [
 {
@@ -1115,10 +1115,10 @@
 "aa": 40,
 "arena": 1514,
 "cost": 8.32,
-"time": 7.5
+"time": 7.7
 },
 "scoreAt": {
-"aa": "2026-12-31",
+"aa": "2027-01-01",
 "arena": "2026-12-28"
 },
 "src": [
@@ -1161,10 +1161,10 @@
 "scores": {
 "aa": 40,
 "cost": 1.17,
-"time": 22
+"time": 21.8
 },
 "scoreAt": {
-"aa": "2026-12-31"
+"aa": "2027-01-01"
 },
 "src": [
 {
@@ -1201,10 +1201,10 @@
 "scores": {
 "aa": 39,
 "cost": 2.38,
-"time": 23
+"time": 22
 },
 "scoreAt": {
-"aa": "2026-12-31"
+"aa": "2027-01-01"
 },
 "src": [
 {
@@ -1248,10 +1248,10 @@
 "scores": {
 "aa": 38,
 "cost": 0.92,
-"time": 32.5
+"time": 31.5
 },
 "scoreAt": {
-"aa": "2026-12-31"
+"aa": "2027-01-01"
 },
 "src": [
 {
@@ -1291,10 +1291,10 @@
 "scores": {
 "aa": 37,
 "cost": 9.25,
-"time": 13
+"time": 13.1
 },
 "scoreAt": {
-"aa": "2026-12-31"
+"aa": "2027-01-01"
 },
 "src": [
 {
@@ -1332,10 +1332,10 @@
 "scores": {
 "aa": 37,
 "cost": 0.97,
-"time": 13.4
+"time": 12.5
 },
 "scoreAt": {
-"aa": "2026-12-31"
+"aa": "2027-01-01"
 },
 "src": [
 {
@@ -1377,7 +1377,7 @@
 "time": 6.7
 },
 "scoreAt": {
-"aa": "2026-12-31"
+"aa": "2027-01-01"
 },
 "src": [
 {
@@ -1414,10 +1414,10 @@
 "scores": {
 "aa": 37,
 "cost": 1.9,
-"time": 6.4
+"time": 6.3
 },
 "scoreAt": {
-"aa": "2026-12-31"
+"aa": "2027-01-01"
 },
 "src": [
 {
@@ -1458,7 +1458,7 @@
 "time": 9.9
 },
 "scoreAt": {
-"aa": "2026-12-31"
+"aa": "2027-01-01"
 },
 "src": [
 {
@@ -1495,10 +1495,10 @@
 "scores": {
 "aa": 34,
 "cost": 2.28,
-"time": 18.6
+"time": 18.5
 },
 "scoreAt": {
-"aa": "2026-12-31"
+"aa": "2027-01-01"
 },
 "src": [
 {
@@ -1534,11 +1534,11 @@
 ],
 "scores": {
 "aa": 34,
-"cost": 16.07,
-"time": 30.2
+"cost": 14.48,
+"time": 31.5
 },
 "scoreAt": {
-"aa": "2026-12-31"
+"aa": "2027-01-01"
 },
 "src": [
 {
@@ -1575,10 +1575,10 @@
 "scores": {
 "aa": 34,
 "cost": 0.57,
-"time": 8
+"time": 7.8
 },
 "scoreAt": {
-"aa": "2026-12-31"
+"aa": "2027-01-01"
 },
 "src": [
 {
@@ -1591,6 +1591,51 @@
 }
 ],
 "added": "2026-12-20T00:40:00.000Z"
+},
+{
+"id": "xing4-1-flash",
+"name": "Xing4.1-Flash",
+"company": "China Telecom",
+"country": "中国",
+"type": "llm",
+"tier": "中位(オープン)",
+"open": true,
+"released": "2026-12-30",
+"context": "100万トークン",
+"price": "",
+"desc": "中国電信(China Telecom)のAI子会社がXingChen AGI Labを通じて公開した、総2850億パラメーター(1トークンあたり170億が動作)のMoE型モデル。米国製GPUを使わず、ファーウェイのAscend 910Cを8192基使って学習した。エージェント作業やコーディング向けで、重みはApache 2.0で公開されている。",
+"can": [
+"エージェント作業とコーディング",
+"100万トークンの長い文脈を扱う",
+"重みを使った自社環境での運用"
+],
+"notes": [
+"Terminal-Bench 4.1:50(China Telecom発表)",
+"SWE-Bench ProMax:65.6(China Telecom発表)",
+"CyberGym:89.8(China Telecom発表)"
+],
+"keys": [
+"Xing4.1",
+"XingChen",
+"China Telecom"
+],
+"scores": {
+"aa": 33
+},
+"scoreAt": {
+"aa": "2027-01-01"
+},
+"src": [
+{
+"title": "Pandaily:China Telecom Open-Sources Xing4.1-Flash, a 285B Agentic Model Trained on Ascend 910C",
+"url": "https://pandaily.com/china-telecom-xing4-1-flash-285b-ascend-open-weight-release"
+},
+{
+"title": "Artificial Analysis(リーダーボード)",
+"url": "https://artificialanalysis.ai/leaderboards/models"
+}
+],
+"added": "2026-12-31T22:20:37.000Z"
 },
 {
 "id": "muse-glimmer-1-5",
@@ -1618,7 +1663,7 @@
 "time": 6.2
 },
 "scoreAt": {
-"aa": "2026-12-31"
+"aa": "2027-01-01"
 },
 "src": [
 {
@@ -1656,10 +1701,10 @@
 "aa": 27,
 "arena": 1481,
 "cost": 0.32,
-"time": 10.9
+"time": 11.6
 },
 "scoreAt": {
-"aa": "2026-12-31",
+"aa": "2027-01-01",
 "arena": "2026-12-21"
 },
 "src": [
@@ -1697,10 +1742,10 @@
 "scores": {
 "aa": 24,
 "cost": 0.27,
-"time": 10.6
+"time": 10.4
 },
 "scoreAt": {
-"aa": "2026-12-31"
+"aa": "2027-01-01"
 },
 "src": [
 {
@@ -1737,10 +1782,10 @@
 "scores": {
 "aa": 19,
 "cost": 0.72,
-"time": 31.6
+"time": 30.9
 },
 "scoreAt": {
-"aa": "2026-12-31"
+"aa": "2027-01-01"
 },
 "src": [
 {
@@ -2018,6 +2063,43 @@
 }
 ],
 "added": "2026-12-29T09:24:36.000Z"
+},
+{
+"id": "llada3-0-air-preview",
+"name": "LLaDA3.0-Air-Preview",
+"company": "Ant Group",
+"country": "中国",
+"type": "llm",
+"tier": "中位(オープン)",
+"open": true,
+"released": "2026-12-30",
+"context": "26万2144トークン(設定で約105万)",
+"price": "",
+"desc": "中国アント・グループのAI部門inclusionAIが公開した、総約1250億パラメーター(1トークンあたり約55億が動作)の視覚・言語モデル。ブロック拡散で複数のトークンを並行して下書きし、同じモデルの自己回帰処理で確かめることで、別の下書き用モデルなしに生成を速める。重みはMITライセンスで公開されている。",
+"can": [
+"画像と文章を読んで答える",
+"下書きと検証を同じモデルで行う高速な生成",
+"エージェント作業やコーディング"
+],
+"notes": [
+"AIME 2026:93.33(inclusionAI発表)",
+"SWE-bench Pro:51.98(inclusionAI発表)",
+"OmniDocBench 1.5:90.82(inclusionAI発表)"
+],
+"keys": [
+"LLaDA3.0",
+"LLaDA3",
+"LLaDA 3"
+],
+"scores": {},
+"scoreAt": {},
+"src": [
+{
+"title": "AI Affairs:Ant Group opens LLaDA3.0-Air-Preview weights under MIT",
+"url": "https://www.aiaffairs.com/technology/ant-group-llada3-air-preview-open-weights-mit"
+}
+],
+"added": "2026-12-31T22:20:37.000Z"
 },
 {
 "id": "minicpm-o-5-5",
