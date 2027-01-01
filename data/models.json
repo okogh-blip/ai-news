@@ -323,10 +323,10 @@
 "scores": {
 "aa": 65,
 "cost": 11.54,
-"time": 27.1
+"time": 27.3
 },
 "scoreAt": {
-"aa": "2027-01-01"
+"aa": "2027-01-02"
 },
 "src": [
 {
@@ -378,10 +378,10 @@
 "aa": 62,
 "arena": 1504,
 "cost": 32.67,
-"time": 52.1
+"time": 51.7
 },
 "scoreAt": {
-"aa": "2027-01-01",
+"aa": "2027-01-02",
 "arena": "2026-12-28"
 },
 "src": [
@@ -430,10 +430,10 @@
 "aa": 61,
 "arena": 1551,
 "cost": 9.33,
-"time": 17.7
+"time": 19.2
 },
 "scoreAt": {
-"aa": "2027-01-01",
+"aa": "2027-01-02",
 "arena": "2026-12-28"
 },
 "src": [
@@ -486,10 +486,10 @@
 "scores": {
 "aa": 60,
 "cost": 2.98,
-"time": 4.6
+"time": 4.8
 },
 "scoreAt": {
-"aa": "2027-01-01"
+"aa": "2027-01-02"
 },
 "src": [
 {
@@ -532,10 +532,10 @@
 "aa": 59,
 "arena": 1519,
 "cost": 10.79,
-"time": 25.6
+"time": 22.9
 },
 "scoreAt": {
-"aa": "2027-01-01",
+"aa": "2027-01-02",
 "arena": "2026-12-28"
 },
 "src": [
@@ -586,10 +586,10 @@
 "scores": {
 "aa": 59,
 "cost": 7.96,
-"time": 22.4
+"time": 22.5
 },
 "scoreAt": {
-"aa": "2027-01-01"
+"aa": "2027-01-02"
 },
 "src": [
 {
@@ -632,10 +632,10 @@
 "aa": 55,
 "arena": 1531,
 "cost": 8.74,
-"time": 31.8
+"time": 29
 },
 "scoreAt": {
-"aa": "2027-01-01",
+"aa": "2027-01-02",
 "arena": "2026-12-28"
 },
 "src": [
@@ -728,10 +728,10 @@
 "aa": 55,
 "arena": 1496,
 "cost": 3.78,
-"time": 12.6
+"time": 12.2
 },
 "scoreAt": {
-"aa": "2027-01-01",
+"aa": "2027-01-02",
 "arena": "2026-12-28"
 },
 "src": [
@@ -774,10 +774,10 @@
 "scores": {
 "aa": 54,
 "cost": 1.14,
-"time": 9.4
+"time": 9.5
 },
 "scoreAt": {
-"aa": "2027-01-01"
+"aa": "2027-01-02"
 },
 "src": [
 {
@@ -863,10 +863,10 @@
 "aa": 51,
 "arena": 1498,
 "cost": 3.72,
-"time": 15.3
+"time": 14.6
 },
 "scoreAt": {
-"aa": "2027-01-01",
+"aa": "2027-01-02",
 "arena": "2026-12-28"
 },
 "src": [
@@ -907,10 +907,10 @@
 "scores": {
 "aa": 47,
 "cost": 1.08,
-"time": 15.2
+"time": 15.5
 },
 "scoreAt": {
-"aa": "2027-01-01"
+"aa": "2027-01-02"
 },
 "src": [
 {
@@ -948,7 +948,7 @@
 "aa": 46
 },
 "scoreAt": {
-"aa": "2027-01-01"
+"aa": "2027-01-02"
 },
 "src": [
 {
@@ -987,10 +987,10 @@
 "scores": {
 "aa": 44,
 "cost": 1.13,
-"time": 33.2
+"time": 32.7
 },
 "scoreAt": {
-"aa": "2027-01-01"
+"aa": "2027-01-02"
 },
 "src": [
 {
@@ -1035,10 +1035,10 @@
 "scores": {
 "aa": 43,
 "cost": 4.55,
-"time": 36.7
+"time": 35.6
 },
 "scoreAt": {
-"aa": "2027-01-01"
+"aa": "2027-01-02"
 },
 "src": [
 {
@@ -1076,10 +1076,10 @@
 "scores": {
 "aa": 43,
 "cost": 1.8,
-"time": 38.2
+"time": 38.6
 },
 "scoreAt": {
-"aa": "2027-01-01"
+"aa": "2027-01-02"
 },
 "src": [
 {
@@ -1124,10 +1124,10 @@
 "scores": {
 "aa": 41,
 "cost": 4.58,
-"time": 16.2
+"time": 16.3
 },
 "scoreAt": {
-"aa": "2027-01-01"
+"aa": "2027-01-02"
 },
 "src": [
 {
@@ -1166,10 +1166,10 @@
 "aa": 40,
 "arena": 1514,
 "cost": 8.32,
-"time": 7.7
+"time": 8
 },
 "scoreAt": {
-"aa": "2027-01-01",
+"aa": "2027-01-02",
 "arena": "2026-12-28"
 },
 "src": [
@@ -1215,7 +1215,7 @@
 "time": 21.8
 },
 "scoreAt": {
-"aa": "2027-01-01"
+"aa": "2027-01-02"
 },
 "src": [
 {
@@ -1255,7 +1255,7 @@
 "time": 22
 },
 "scoreAt": {
-"aa": "2027-01-01"
+"aa": "2027-01-02"
 },
 "src": [
 {
@@ -1299,10 +1299,10 @@
 "scores": {
 "aa": 38,
 "cost": 0.92,
-"time": 31.5
+"time": 33
 },
 "scoreAt": {
-"aa": "2027-01-01"
+"aa": "2027-01-02"
 },
 "src": [
 {
@@ -1342,10 +1342,10 @@
 "scores": {
 "aa": 37,
 "cost": 9.25,
-"time": 13.1
+"time": 13.4
 },
 "scoreAt": {
-"aa": "2027-01-01"
+"aa": "2027-01-02"
 },
 "src": [
 {
@@ -1383,10 +1383,10 @@
 "scores": {
 "aa": 37,
 "cost": 0.97,
-"time": 12.5
+"time": 10
 },
 "scoreAt": {
-"aa": "2027-01-01"
+"aa": "2027-01-02"
 },
 "src": [
 {
@@ -1425,10 +1425,10 @@
 "scores": {
 "aa": 37,
 "cost": 0.0932,
-"time": 6.7
+"time": 6.8
 },
 "scoreAt": {
-"aa": "2027-01-01"
+"aa": "2027-01-02"
 },
 "src": [
 {
@@ -1468,7 +1468,7 @@
 "time": 6.3
 },
 "scoreAt": {
-"aa": "2027-01-01"
+"aa": "2027-01-02"
 },
 "src": [
 {
@@ -1509,7 +1509,7 @@
 "time": 9.9
 },
 "scoreAt": {
-"aa": "2027-01-01"
+"aa": "2027-01-02"
 },
 "src": [
 {
@@ -1546,10 +1546,10 @@
 "scores": {
 "aa": 34,
 "cost": 2.28,
-"time": 18.5
+"time": 18.4
 },
 "scoreAt": {
-"aa": "2027-01-01"
+"aa": "2027-01-02"
 },
 "src": [
 {
@@ -1626,10 +1626,10 @@
 "scores": {
 "aa": 34,
 "cost": 0.57,
-"time": 7.8
+"time": 7
 },
 "scoreAt": {
-"aa": "2027-01-01"
+"aa": "2027-01-02"
 },
 "src": [
 {
@@ -1674,7 +1674,7 @@
 "aa": 33
 },
 "scoreAt": {
-"aa": "2027-01-01"
+"aa": "2027-01-02"
 },
 "src": [
 {
@@ -1711,10 +1711,10 @@
 "scores": {
 "aa": 31,
 "cost": 2.77,
-"time": 6.2
+"time": 6.6
 },
 "scoreAt": {
-"aa": "2027-01-01"
+"aa": "2027-01-02"
 },
 "src": [
 {
@@ -1752,10 +1752,10 @@
 "aa": 27,
 "arena": 1481,
 "cost": 0.32,
-"time": 11.6
+"time": 13.9
 },
 "scoreAt": {
-"aa": "2027-01-01",
+"aa": "2027-01-02",
 "arena": "2026-12-21"
 },
 "src": [
@@ -1793,10 +1793,10 @@
 "scores": {
 "aa": 24,
 "cost": 0.27,
-"time": 10.4
+"time": 10.6
 },
 "scoreAt": {
-"aa": "2027-01-01"
+"aa": "2027-01-02"
 },
 "src": [
 {
@@ -1833,10 +1833,10 @@
 "scores": {
 "aa": 19,
 "cost": 0.72,
-"time": 30.9
+"time": 33.9
 },
 "scoreAt": {
-"aa": "2027-01-01"
+"aa": "2027-01-02"
 },
 "src": [
 {
@@ -2188,6 +2188,78 @@
 }
 ],
 "added": "2026-12-23T22:52:00.000Z"
+},
+{
+"id": "neo-flash-base",
+"name": "Neo-Flash-Base",
+"company": "Arcee AI",
+"country": "米国",
+"type": "llm",
+"tier": "大型ベースモデル(オープン)",
+"open": true,
+"released": "2027-01-01",
+"context": "52万トークン",
+"price": "",
+"desc": "米Arcee AIが第2世代Neoシリーズの最初に公開した、総4260億パラメーター(1回の処理で動くのは約70億)のMoE型の基盤モデル。中間の層を繰り返し使う仕組みが特徴で、対話用の調整はしていない。企業や研究者が追加学習する土台を想定し、重みはOpenMDW 1.1ライセンスで公開されている。",
+"can": [
+"追加学習や蒸留の土台",
+"52万トークンの長い文脈を扱う",
+"重みを使った自社環境での運用"
+],
+"notes": [
+"コード評価:Trinity Largeを5.16点上回る(Arcee発表)"
+],
+"keys": [
+"Neo-Flash",
+"Arcee"
+],
+"scores": {},
+"scoreAt": {},
+"src": [
+{
+"title": "Unite.AI:Arcee AI Makes Two Neo Base Models Available For Fine-Tuning",
+"url": "https://www.unite.ai/arcee-ai-makes-two-neo-base-models-available-for-fine-tuning"
+},
+{
+"title": "explainx:Arcee Neo-Lite: 65T-Token Open MoE Base (Jan 2027)",
+"url": "https://explainx.ai/blog/arcee-neo-flash-neo-lite-open-weights-65-trillion-tokens-january-2027"
+}
+],
+"added": "2027-01-01T22:21:01.000Z"
+},
+{
+"id": "neo-lite-base",
+"name": "Neo-Lite-Base",
+"company": "Arcee AI",
+"country": "米国",
+"type": "llm",
+"tier": "ベースモデル(オープン)",
+"open": true,
+"released": "2027-01-01",
+"context": "",
+"price": "",
+"desc": "米Arcee AIがNeo-Flashと同時に公開した、総2060億パラメーター(1トークンあたり約41億が動作)のMoE型の基盤モデル。65兆トークンという多量のデータで学習したのが特徴で、同社の前世代の大型モデルTrinity Largeの約4倍にあたるという。対話用の調整はしておらず、重みはOpenMDW 1.1ライセンスで公開されている。",
+"can": [
+"追加学習の土台",
+"重みを使った自社環境での運用"
+],
+"notes": [],
+"keys": [
+"Neo-Lite"
+],
+"scores": {},
+"scoreAt": {},
+"src": [
+{
+"title": "Unite.AI:Arcee AI Makes Two Neo Base Models Available For Fine-Tuning",
+"url": "https://www.unite.ai/arcee-ai-makes-two-neo-base-models-available-for-fine-tuning"
+},
+{
+"title": "explainx:Arcee Neo-Lite: 65T-Token Open MoE Base (Jan 2027)",
+"url": "https://explainx.ai/blog/arcee-neo-flash-neo-lite-open-weights-65-trillion-tokens-january-2027"
+}
+],
+"added": "2027-01-01T22:21:00.000Z"
 },
 {
 "id": "river-1-base",

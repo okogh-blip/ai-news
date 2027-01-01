@@ -1,5 +1,315 @@
 [
 {
+"id": "n1t2qotf",
+"kind": "news",
+"buzz": false,
+"cat": "jp",
+"date": "2027-01-02",
+"added": "2027-01-01T22:20:00.000Z",
+"title": "@IT編集長「27年はビジネスとITの連携がAI実装の分かれ道」",
+"summary": "@ITの内野宏信編集長が2027年を展望し、PoC止まりや安全面の問題が目立った26年を踏まえ、後回しにしてきたビジネスとITの連携に本気で取り組めるかが分かれ道だと論じた。",
+"ja": "",
+"detail": "## ひとことで\n2027年を「AI実装元年」にできるかは、事業部門とIT部門の連携次第だという論考。\n## ポイント\n- 2026年は生成AIが広がる一方、PoCから進めない、成果が見えない、安全や統制の問題が出た年だったと整理した\n- 課題の多くは新しくなく、目先の効率化を優先して計画・責任・運用の仕組みを後回しにしてきた結果だとした\n- IT部門は全社のデータと業務の流れを知る立場から、事業部門と同じ数字で話せる土台づくりを担うべきだと提言した\n- 若手が設計やトラブル対応を経験できなくなる懸念にも触れた\n## 背景\n2026年9月ごろから続くセキュリティ事故が、データの扱いへの危機感を高めたと指摘している。\n## なぜ重要か\n- 国内企業のAI導入が、試行から本番運用への移行段階に入っていることを映している\n## 今後の注目点\n- 企業のIT部門と事業部門の体制づくり\n- データ主権やクラウドの使い分けをめぐる議論",
+"dsrc": [
+{
+"title": "@IT:2027年を“AI実装元年”にできるか否かの分かれ道とは",
+"url": "https://atmarkit.itmedia.co.jp/ait/articles/2701/02/news005.html"
+}
+],
+"url": "https://atmarkit.itmedia.co.jp/ait/articles/2701/02/news005.html",
+"source": "@IT",
+"handle": "",
+"views": ""
+},
+{
+"id": "ntc13s2",
+"kind": "news",
+"buzz": false,
+"cat": "policy",
+"date": "2027-01-01",
+"added": "2027-01-01T22:20:17.000Z",
+"title": "次期下院議長ジェフリーズ氏、最先端AIの開発停止を要求",
+"summary": "1月3日に米下院議長に就く民主党のジェフリーズ氏が英FTの取材で、AI企業に最も高度なモデルの開発を一時止めるよう求めた。期間や対象は示さず、実現には法律が要る。",
+"ja": "",
+"detail": "## ひとことで\n1月3日に米下院議長に就く民主党のハキーム・ジェフリーズ氏が、最先端AIの開発を一時停止するよう求めた。\n## ポイント\n- 英FTの取材(12月31日掲載)で、米国民と人類の安全を最優先にできるまで止めるべきだと述べた\n- 停止の期間や対象のモデルは示さず、AIが意図しない動きをする例や安全上の欠陥を理由に挙げた\n- 2週間前に示した10項目の「AI権利章典」は、公開前の政府審査を求めるだけで停止は求めていなかった\n- 停止を義務にするには上下両院で法律を通す必要があり、トランプ大統領は拒否権を使える\n## 背景\n民主党は1月3日から上下両院で多数を握る。トランプ氏は9月、中国に先行するためAIを遅らせるべきではないとの立場を示していた。AnthropicのアモデイCEOは、中国も加わり順守を確かめられる場合に限り世界的な停止を支持するとしている。\n## なぜ重要か\n- 議会の多数派を率いる人物が、開発の一時停止という強い手段に言及した\n## 今後の注目点\n- 2月9日に予定されるAI大手トップの議会公聴会での議論\n- 具体的な法案が出るかどうか",
+"dsrc": [
+{
+"title": "TNW:Next US House speaker Jeffries wants a pause on advanced AI, FT reports",
+"url": "https://thenextweb.com/news/jeffries-ai-pause-house-speaker-ft"
+}
+],
+"url": "https://thenextweb.com/news/jeffries-ai-pause-house-speaker-ft",
+"source": "The Next Web",
+"handle": "",
+"views": ""
+},
+{
+"id": "n182a4d9",
+"kind": "x",
+"buzz": false,
+"cat": "policy",
+"date": "2027-01-01",
+"added": "2027-01-01T22:20:16.000Z",
+"title": "Anthropic技術責任者、プライバシー上の誤りを認め謝罪",
+"summary": "Anthropicのエンジニアリング責任者が公式アカウントで、不正防止の仕組みをめぐるプライバシー上の誤りを認めて謝罪した。チャット名などを外部の不正検知会社に送っていた問題への対応。",
+"ja": "エンジニアリング部門を率いるラフル・パティル氏が名乗り、ここ数日、利用者のプライバシーと不正防止の仕組みについてチームと深く調べた結果、いくつかの誤りが見つかったと報告。技術部門の責任者としてそれを重く受け止めていると述べた。",
+"detail": "## ひとことで\nClaudeのチャット名などが外部に送られていた問題で、Anthropicの技術部門トップが誤りを認めた。\n## ポイント\n- エンジニアリングを率いるラフル・パティル氏が1月1日、同社の公式アカウントで投稿した\n- 利用者のプライバシーと不正防止システムを数日かけて調べ、誤りが見つかったと説明した\n- 同社の公表では、2024年6月から2026年12月まで、Web版とClaude Desktopのチャットやプロジェクトの名前を不正検知の委託先に誤って送っていた。一部のURLやモバイルの位置情報も含まれた\n- 会話の本文は共有されておらず、APIなどは対象外。委託先の監査やデータ収集の見直しを約束した\n## 背景\n12月末、研究者がClaude DesktopからSiftという不正検知サービスにチャット名が送られていると指摘し、批判が広がっていた。\n## なぜ重要か\n- 安全性を重視する姿勢を掲げてきた会社で、利用者データの扱いへの信頼が問われている\n## 今後の注目点\n- 監査の結果の公表\n- 規制当局や利用者の反応",
+"dsrc": [
+{
+"title": "Anthropic(X投稿)",
+"url": "https://x.com/AnthropicAI/status/2138823724597948788"
+},
+{
+"title": "生成AIニュース 昨日【2027年1月1日(金)】のAI公式発表を3分でチェック",
+"url": "https://tech-noisy.com/2027/01/02/ai-daily-news-2027-01-01"
+}
+],
+"url": "https://x.com/AnthropicAI/status/2138823724597948788",
+"source": "Anthropic",
+"handle": "@AnthropicAI",
+"views": ""
+},
+{
+"id": "n1j5netc",
+"kind": "news",
+"buzz": false,
+"cat": "policy",
+"date": "2027-01-01",
+"added": "2027-01-01T22:20:15.000Z",
+"title": "AI安全協定の外部監査、委託先を明かしたのは2社だけ",
+"summary": "ホワイトハウスのAI安全協定に署名した8社について、米情報機関トップのクレイトン氏は外部監査の準備が進んだと述べた。ただ委託先を公表したのはOpenAIとAnthropicだけだ。",
+"ja": "",
+"detail": "## ひとことで\nホワイトハウスのAI安全協定に署名した8社が外部監査人を雇ったと米政府は説明したが、名前を明かした会社は少ない。\n## ポイント\n- 協定は1ページの自主的な取り決めで、安全対策が機能しているかを監査人が確かめ、取締役会の委員会に報告することを求める\n- 署名したのはOpenAI、Anthropic、Meta、Google、Microsoft、Amazon、Nvidia、SpaceXの8社で、期限は12月31日だった\n- 外部の検証先を公表したのはOpenAI(Apollo Research、METRなど4団体)とAnthropic(METRなど)だけ\n- 監査結果の公表や監査人の名前の開示は、協定で義務になっていない\n## 背景\n政府のAI作業部会を率いるジェイ・クレイトン氏は米Semaforの取材で、署名企業が大統領の構想に向けて大きく前進したと述べた。各社は1月31日までに最低限の安全基準を定め、取締役会の委員会を開くことになっている。\n## なぜ重要か\n- 自主協定の中身を外から確かめる手段が限られていることが浮き彫りになった\n## 今後の注目点\n- 1月31日の期限までに各社が何を公表するか\n- 2月9日の議会公聴会での質疑",
+"dsrc": [
+{
+"title": "TNW:AI labs have hired safety auditors, US spy chief says, but few are named",
+"url": "https://thenextweb.com/news/ai-safety-auditors-hired-clayton-accord-openai-anthropic"
+}
+],
+"url": "https://thenextweb.com/news/ai-safety-auditors-hired-clayton-accord-openai-anthropic",
+"source": "The Next Web",
+"handle": "",
+"views": ""
+},
+{
+"id": "n17szq8h",
+"kind": "news",
+"buzz": false,
+"cat": "policy",
+"date": "2027-01-01",
+"added": "2027-01-01T22:20:14.000Z",
+"title": "年末年始にサイバー攻撃相次ぐ AIで攻撃の自動化が容易に",
+"summary": "クリスマスから年明けにかけ、世界の企業や政府機関で数十件のサイバー攻撃が起きた。多くでAIの関与は不明だが、計画をAIエージェントに任せた攻撃も確認されている。",
+"ja": "",
+"detail": "## ひとことで\n年末年始に世界で数十件のサイバー攻撃が起き、AIが攻撃を安く、自動化しやすくしているとThe Decoderが伝えた。\n## ポイント\n- フランスでは当局が公共サービスを止め、米国のいくつかの州は緊急事態を宣言した\n- 多くの事件で、AIがどこまで関わったかはまだ分かっていない\n- ある攻撃者は目標と期限だけを決めて計画をAIエージェントに任せ、1つのエージェントが14のエージェントを指揮してウェブサイトの管理者権限を狙った\n- Microsoftの研究では、攻撃者1人が30ドルほどでAIエージェントを何日も働かせられるという\n## 背景\n多くの攻撃は、すでに知られている脆弱性を突くだけで成功していた。AIエージェントを使った例では、33分間に交わされた20件のメッセージのうち、人の入力とされたのは1件だけだった。\n## なぜ重要か\n- 専門知識の少ない攻撃者でも、既知の穴を大量に狙えるようになっている\n## 今後の注目点\n- 被害を受けた組織がAIの関与をどこまで明らかにするか\n- 既知の脆弱性の修正をどこまで急げるか",
+"dsrc": [
+{
+"title": "The Decoder:Hackers had a busy holiday season as AI made cyberattacks cheaper and easier to automate",
+"url": "https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate"
+}
+],
+"url": "https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate",
+"source": "The Decoder",
+"handle": "",
+"views": ""
+},
+{
+"id": "n102rmyu",
+"kind": "news",
+"buzz": false,
+"cat": "model",
+"date": "2027-01-01",
+"added": "2027-01-01T22:20:13.000Z",
+"title": "米Arcee、オープンな基盤モデル「Neo-Flash」「Neo-Lite」公開",
+"summary": "米Arcee AIが、第2世代Neoシリーズの基盤モデル2種の重みを公開した。総4260億パラメーターのNeo-Flashと、65兆トークンで学習した2060億のNeo-Liteで、追加学習向け。",
+"ja": "",
+"detail": "## ひとことで\nArcee AIが、追加学習の土台となるMoE型の基盤モデル2つをHugging Faceで公開した。\n## ポイント\n- Neo-Flashは総4260億パラメーターで、1回の処理で動くのは約70億。中間の層を繰り返し使う仕組みを持つ\n- Neo-Liteは総2060億パラメーター、1トークンあたり約41億が動き、65兆トークンで学習した\n- 扱える長さは約52万トークンで、ライセンスはOpenMDW 1.1\n- 対話用の調整はしていないベースモデルで、調整済みの版と技術報告は今後出す予定\n## 背景\nNeo-FlashはNVIDIA GB300 2016基で学習した。同社の前世代の大型モデルTrinity Largeより約24%少ない計算量で、コードの評価が5.16点上回ったと説明している。\n## なぜ重要か\n- 前日のRiver-1-Baseに続き、米国の新興企業から大型のオープンな基盤モデルが相次いでいる\n## 今後の注目点\n- 対話向けに調整した版の公開\n- 第三者による評価",
+"dsrc": [
+{
+"title": "Unite.AI:Arcee AI Makes Two Neo Base Models Available For Fine-Tuning",
+"url": "https://www.unite.ai/arcee-ai-makes-two-neo-base-models-available-for-fine-tuning"
+},
+{
+"title": "explainx:Arcee Neo-Lite: 65T-Token Open MoE Base (Jan 2027)",
+"url": "https://explainx.ai/blog/arcee-neo-flash-neo-lite-open-weights-65-trillion-tokens-january-2027"
+}
+],
+"url": "https://www.unite.ai/arcee-ai-makes-two-neo-base-models-available-for-fine-tuning",
+"source": "Unite.AI",
+"handle": "",
+"views": ""
+},
+{
+"id": "nkwuodr",
+"kind": "x",
+"buzz": false,
+"cat": "model",
+"date": "2027-01-01",
+"added": "2027-01-01T22:20:12.000Z",
+"title": "マスク氏「Grok 5はAI研究で制限なし」 規約は競合開発を禁止",
+"summary": "マスク氏がGrok 5はAI研究の支援で機能を絞っていないと投稿。Anthropicが一部の学習作業を断り始めた後の発言だが、SpaceXの規約も競合モデルの開発を禁じているとTNWが指摘した。",
+"ja": "Grok 5はAIや超知能の研究開発を手伝う用途で性能を落としておらず、その分野で世界1位の成績だと主張。テスラが特許を開放し、SpaceXが競合の衛星網も打ち上げてきたように、同じ分野の他社を助けることを信じていると述べた。",
+"detail": "## ひとことで\nマスク氏がGrok 5のAI研究支援の性能を誇ったが、自社の規約にも競合への制限があると報じられた。\n## ポイント\n- マスク氏はGrok 5がAI・超知能の研究作業で世界1位だと主張した。Anthropicの名前は出していない\n- 24の研究作業からなる評価FrontierRSIでは、Grok 5が150点中83.4、GPT-6.3 Astraが80.4、Claude Opus 5.6が63.5だった\n- Claudeは4種類の事前学習の作業で16回すべてを断っており、それを除くとClaudeは76.1、Grok 5は86.4になるとTNWは計算した\n- SpaceXSIの利用規約は8月14日から、直接・間接を問わず競合するモデルや製品の開発を禁じている\n## 背景\nAnthropicは12月中旬から、Claudeで一部の事前学習の作業を断るようにした。同社の消費者向け規約も、競合製品づくりへの利用を禁じている。\n## なぜ重要か\n- AI企業どうしが互いのモデルを開発に使うことを、どこまで認めるかが争点になっている\n## 今後の注目点\n- Grok 5が広く使えるようになった後に主張が確かめられるか\n- 各社の規約の運用",
+"dsrc": [
+{
+"title": "Elon Musk(X投稿)",
+"url": "https://x.com/elonmusk/status/2138751939575746665"
+},
+{
+"title": "TNW:Musk says Grok 5 isn't limited for AI research, but its rules ban rivals",
+"url": "https://thenextweb.com/news/musk-grok-5-not-nerfed-ai-research-rules-ban-rivals"
+}
+],
+"url": "https://x.com/elonmusk/status/2138751939575746665",
+"source": "Elon Musk",
+"handle": "@elonmusk",
+"views": ""
+},
+{
+"id": "nj8zye7",
+"kind": "x",
+"buzz": true,
+"cat": "creative",
+"date": "2027-01-01",
+"added": "2027-01-01T22:20:10.000Z",
+"title": "Grok 5がマンハッタンを遊べる3D都市に 1回の作業で再現",
+"summary": "SpaceXSIの開発者が、Grok 5の1回の作業でマンハッタンを写真のような3Dの街に作り上げたデモを公開し、英語圏で話題に。ブルックリン橋やタイムズスクエアも巡れる。",
+"ja": "",
+"detail": "## ひとことで\nGrok 5で作ったマンハッタンの3Dの街のデモ動画が、英語圏のXでトレンドになった。\n## ポイント\n- SpaceXSIのジェイソン・ギンズバーグ氏が12月31日、1分24秒のデモを投稿した\n- ブルックリン橋やグッゲンハイム美術館、地下鉄、タイムズスクエア、チャイナタウンなどを写真のような見た目で再現し、遊べる3Dの街にした\n- 1回のGrok 5の作業で作ったと説明している\n- SpaceXSIはGrok 5がゲームや3D空間、写実的な場面づくりに優れるとしている\n## 背景\nGrok 5は12月31日にベータ版として公開された。マンハッタンの3D再現は、ClaudeやGPTの新モデルでも腕試しの題材になってきた。\n## なぜ重要か\n- 最上位モデルの競争で、コードだけでなく3Dの世界づくりの力も見せ合う流れが続いている\n## 今後の注目点\n- 一般の利用者が同じ品質を再現できるか",
+"dsrc": [
+{
+"title": "Grok 5 Rebuilds Manhattan as Playable 3D Game in Single Session(Xのトレンド)",
+"url": "https://x.com/i/trending/2138832526139658452"
+},
+{
+"title": "Guillermo Flor(X投稿)",
+"url": "https://x.com/guillermoflor/status/2138917706468344316"
+},
+{
+"title": "SpaceX Super Intelligence(X投稿)",
+"url": "https://x.com/SpaceXSI/status/2138737894349029794"
+}
+],
+"url": "https://x.com/i/trending/2138832526139658452",
+"source": "Xのトレンド",
+"handle": "Xのトレンド",
+"views": ""
+},
+{
+"id": "n15hzuug",
+"kind": "news",
+"buzz": false,
+"cat": "policy",
+"date": "2027-01-01",
+"added": "2027-01-01T22:20:07.000Z",
+"title": "Meta解雇訴訟、元社員25人の復職の訴えを判事が退ける",
+"summary": "5月の約8000人削減でAIが不当に使われたと訴えるMetaの元社員25人について、米連邦判事は裁判中の復職を認めなかった。AIが解雇対象を選んだ証拠は示されていないとした。",
+"ja": "",
+"detail": "## ひとことで\nMetaの大量解雇でのAIの使い方を問う訴訟で、サンフランシスコの連邦判事が元社員の仮の復職を認めなかった。\n## ポイント\n- ウィリアム・オリック判事は21ページの命令で、原告が勝つ見込みを示せていないと判断した\n- 原告は、障害のある社員や休業を取った社員にAIが不利に働いたと主張していた\n- 人事責任者の宣誓供述で人事評価へのAIの関与が問題になったが、自動のシステムが解雇対象を選んだことは示されなかった\n- 匿名での訴えを認められたのは、Meta支援のビザに頼る4人だけ\n## 背景\nMetaは5月に社員の約1割にあたる約8000人を削減し、元社員は7月に提訴した。訴えの中身は仲裁で判断される。\n## なぜ重要か\n- 職場でのAI利用が解雇の判断にどう関わるかが、法廷で争われ始めている\n## 今後の注目点\n- 仲裁での判断\n- 採用ソフトをめぐるWorkdayの訴訟など、同様の裁判の行方",
+"dsrc": [
+{
+"title": "TNW:Judge won't give 25 ex-Meta workers their jobs back in AI layoffs case",
+"url": "https://thenextweb.com/news/meta-ai-layoffs-judge-denies-injunction-25-workers"
+}
+],
+"url": "https://thenextweb.com/news/meta-ai-layoffs-judge-denies-injunction-25-workers",
+"source": "The Next Web",
+"handle": "",
+"views": ""
+},
+{
+"id": "n98agsi",
+"kind": "news",
+"buzz": false,
+"cat": "biz",
+"date": "2027-01-01",
+"added": "2027-01-01T22:20:06.000Z",
+"title": "パタゴニアにAIデータセンター計画 国立公園の保護者が懸念",
+"summary": "アルゼンチンのパタゴニアで、OpenAIが関わる最大250億ドルの構想などAIデータセンターの計画が進む。国立公園づくりに尽くしたクリス・トンプキンス氏は公園の将来に不安を示した。",
+"ja": "",
+"detail": "## ひとことで\n南米パタゴニアでAIデータセンターの計画が相次ぎ、自然保護の立場から懸念が出ている。\n## ポイント\n- OpenAIは2025年10月、地元のSur Energyと最大250億ドルのデータセンターの基本合意を結んだ。場所はネウケン州で、1年たっても最終契約はない\n- ポーランドのエネルギー企業Green Capitalは、トレレウ近くで30億ドルの計画を進め、14人の地主から13万ヘクタールを借りた。着工は2028年ごろの見込み\n- アルゼンチンは12月22日、10億ドル以上の投資に30年間の税や通関の優遇を与える法律を通した\n- 国立公園の中に建てる計画は報じられていない\n## 背景\nトンプキンス氏(76)はアウトドア用品のパタゴニアの元経営者で、夫とともに3億5000万ドルを投じて南米に国立公園をつくってきた。\n## なぜ重要か\n- AIの計算需要が、土地の広い遠隔地の自然環境にも及びつつある\n## 今後の注目点\n- OpenAIの計画が正式な契約に進むか\n- 許認可の過程での環境面の審査",
+"dsrc": [
+{
+"title": "TNW:She helped build national parks in Patagonia, now AI is eyeing it too",
+"url": "https://thenextweb.com/news/patagonia-ai-data-centres-kris-tompkins-national-parks"
+}
+],
+"url": "https://thenextweb.com/news/patagonia-ai-data-centres-kris-tompkins-national-parks",
+"source": "The Next Web",
+"handle": "",
+"views": ""
+},
+{
+"id": "n15myni7",
+"kind": "x",
+"buzz": false,
+"cat": "model",
+"date": "2027-01-01",
+"added": "2027-01-01T22:20:04.000Z",
+"title": "Dylan Patel氏「Grok 5はAnthropicからの蒸留ではない」",
+"summary": "調査会社SemiAnalysisのDylan Patel氏が、Grok 5はClaudeの蒸留ではないと投稿した。SpaceXがClaudeでGrokを改良したとの報道を受け、議論が続いている。",
+"ja": "Grok 5はAnthropicのモデルから蒸留したものだという声があるが、明らかに違うと主張。評価GDPxでは分野ごとの点の出方が大きく異なり、使った感触も違う。失敗の仕方を分析すると、異なる知能がそれぞれ違う形で失敗していると述べた。",
+"detail": "## ひとことで\nGrok 5がClaudeをまねて作られたという疑いに対し、著名アナリストが評価の結果をもとに否定した。\n## ポイント\n- Patel氏は、Grok 5がAnthropicから蒸留されたという見方は明らかに誤りだと述べた\n- 評価GDPxでの分野ごとの点の出方が、大きく異なるとした\n- 失敗の仕方を分析すると、違うモデルがそれぞれ異なる形で失敗していたという\n- 使ったときの感触も違うと付け加えた\n## 背景\n米ニューヨーク・タイムズは12月、SpaceXがひそかにClaudeを使ってGrokを学習させたと報じ、マスク氏は使った例はごくわずかだと反論していた。\n## なぜ重要か\n- 他社モデルの出力を学習に使う「蒸留」は、規約や知的財産をめぐる争点になっている\n## 今後の注目点\n- 第三者による検証\n- Anthropic側の対応",
+"dsrc": [
+{
+"title": "Dylan Patel(X投稿)",
+"url": "https://x.com/dylan522p/status/2138797491889807412"
+},
+{
+"title": "TNW:Musk says Grok 5 isn't limited for AI research, but its rules ban rivals",
+"url": "https://thenextweb.com/news/musk-grok-5-not-nerfed-ai-research-rules-ban-rivals"
+}
+],
+"url": "https://x.com/dylan522p/status/2138797491889807412",
+"source": "Dylan Patel",
+"handle": "@dylan522p",
+"views": ""
+},
+{
+"id": "nzdoodg",
+"kind": "news",
+"buzz": false,
+"cat": "jp",
+"date": "2027-01-01",
+"added": "2027-01-01T22:20:02.000Z",
+"title": "NTT島田社長が年頭所感 tsuzumi強化とAIOWNへの転換",
+"summary": "NTTの島田明社長が年頭所感で、AIの利便性とともにサイバー攻撃の高度化にも触れ、独自AI「tsuzumi」の開発強化や、AIとIOWNを組み合わせた「AIOWN」への転換を掲げた。",
+"ja": "",
+"detail": "## ひとことで\nNTTの島田社長は2027年の年頭所感で、安心してAIを使える環境づくりを続けると述べた。\n## ポイント\n- 昨年はAI活用が急速に広がる一方、AIの進展とともにサイバー攻撃の高度化や情報漏えいも問題になったと振り返った\n- 独自AI「tsuzumi」の開発を強化し、顧客の要望に合うAIの導入と安定運用に努める\n- 光電融合デバイスの新製品を今年市場に出し、低消費電力の社会をめざす\n- 移動・固定の通信網を、AIとIOWNを組み合わせた「AIOWN」へ転換する\n## 背景\nNTTグループの各社トップが元日に年頭所感を公表した。AIに関する数値目標は示されていない。\n## なぜ重要か\n- 国内の通信最大手が、AIと通信基盤の一体化を今年の柱に据えた\n## 今後の注目点\n- 光電融合デバイスの新製品の中身と時期\n- tsuzumiの次の版",
+"dsrc": [
+{
+"title": "ケータイ Watch:年頭所感2027:NTT 島田 明",
+"url": "https://k-tai.watch.impress.co.jp/docs/news/2168120.html"
+}
+],
+"url": "https://k-tai.watch.impress.co.jp/docs/news/2168120.html",
+"source": "ケータイ Watch",
+"handle": "",
+"views": ""
+},
+{
+"id": "nes2lgr",
+"kind": "news",
+"buzz": false,
+"cat": "jp",
+"date": "2027-01-01",
+"added": "2027-01-01T22:20:01.000Z",
+"title": "ドコモ前田社長、年頭所感で個人向けAIエージェント展開を表明",
+"summary": "NTTドコモの前田義晃社長は年頭所感で、2027年をAIを暮らしや企業活動に役立つサービスとして形にする年と位置づけ、金融や娯楽とつながる個人向けAIエージェントを広げると述べた。",
+"ja": "",
+"detail": "## ひとことで\nドコモの前田社長が、AIエージェントを軸にしたサービス展開を今年の方針に掲げた。\n## ポイント\n- 日々の暮らしを支える個人向けAIエージェントを各サービスと連携させ、グループやパートナーも使える基盤として提供する。プライバシー保護が前提\n- 金融では、支出の見える化やお金の相談にAIエージェントを使う\n- 通信では混雑に応じてAIで品質を最適化し、2026年度に5G基地局を1万局以上増やす計画を進める\n- 法人向けには、NTTドコモビジネスを中心に「AI-Centric ICTプラットフォーム」を展開する\n## 背景\n同じ日にNTTの島田社長も年頭所感で、AIと通信基盤を組み合わせる方針を示した。\n## なぜ重要か\n- 国内最大の携帯会社が、AIエージェントを生活サービスの中心に置く姿勢を明確にした\n## 今後の注目点\n- 個人向けエージェントの提供時期と料金\n- パートナー企業への基盤の開放",
+"dsrc": [
+{
+"title": "ケータイ Watch:年頭所感2027:NTTドコモ 前田 義晃",
+"url": "https://k-tai.watch.impress.co.jp/docs/news/2168279.html"
+}
+],
+"url": "https://k-tai.watch.impress.co.jp/docs/news/2168279.html",
+"source": "ケータイ Watch",
+"handle": "",
+"views": ""
+},
+{
 "id": "n11ypzbs",
 "kind": "x",
 "buzz": true,
@@ -161,6 +471,58 @@
 "url": "https://ai.watch.impress.co.jp/docs/news/2167641.html",
 "source": "AI Watch",
 "handle": "",
+"views": ""
+},
+{
+"id": "n1jr1n82",
+"kind": "x",
+"buzz": true,
+"cat": "creative",
+"date": "2026-12-31",
+"added": "2027-01-01T22:20:11.000Z",
+"title": "オバマ氏とトランプ氏が「ちょんってすなよ」 AI動画が拡散",
+"summary": "M-1で3位だったちゃんぴおんずの持ちネタを、オバマ氏とトランプ氏に置き換えたAI動画が大晦日のXで拡散した。誰が作ったのかを尋ねる声も出ている。",
+"ja": "",
+"detail": "## ひとことで\nお笑いコンビのネタを米国の元・現大統領に演じさせたAI動画が、年末のXで話題になった。\n## ポイント\n- 元ネタは、ちゃんぴおんずの「ちょんってすなよ」。2023年の「おもしろ荘」で優勝したネタ\n- ちゃんぴおんずは12月20日のM-1グランプリで敗者復活から決勝に進み、最終決戦でこのネタを披露して3位だった\n- 12月31日朝に野金将行氏が投稿した動画は、同日夕方までに約611万回表示された\n- 動画の作者は、公開されている情報からは分かっていない\n## 背景\n実在の政治家を登場させるAI動画は、娯楽として広がる一方、本人の同意のない利用だとして議論になることもある。\n## なぜ重要か\n- 国内のお笑いのネタとAI動画が結びつき、短時間で大きな反響を呼んだ\n## 今後の注目点\n- 実在の人物を使ったAI動画への各プラットフォームの対応",
+"dsrc": [
+{
+"title": "オバマとトランプが日本の「ちょんってすなよ」をAIで再現(Xのトレンド)",
+"url": "https://x.com/i/trending/2138485465707958286"
+},
+{
+"title": "オバマとトランプの「ちょんってすなよ」は何のネタ? ちゃんぴおんずの元ネタとM-1",
+"url": "https://sellnext.co.jp/entertainment/chonttesunayo-obama-trump-ai-championz"
+}
+],
+"url": "https://x.com/i/trending/2138485465707958286",
+"source": "Xのトレンド",
+"handle": "Xのトレンド",
+"views": "表示611万"
+},
+{
+"id": "n5wl95f",
+"kind": "x",
+"buzz": false,
+"cat": "model",
+"date": "2026-12-31",
+"added": "2027-01-01T22:20:03.000Z",
+"title": "LG、AI前提の車載ブランド「LG Onspire」をCESで披露へ",
+"summary": "LG電子がCES 2027で、車載AIやハード、ソフトをまとめた新ブランド「LG Onspire」を披露すると公式に告知した。NVIDIA、Qualcomm、Googleとの協業も掲げている。",
+"ja": "LGはCES 2027で、AIを中心に据えた車向けソリューション「LG Onspire」を発表すると告知。車載AI、ハードウェア、ソフトウェアを1つのブランドにまとめ、安全で一人ひとりに合った移動体験のための5つの中核分野で展開し、NVIDIAやQualcommなどと協力する。",
+"detail": "## ひとことで\nLG電子が、AIを中心にした車向けの新しいブランドを1月のCESで発表する。\n## ポイント\n- 名前は「LG Onspire」で、車載AI、ハードウェア、ソフトウェアを1つのブランドにまとめる\n- 安全で一人ひとりに合った移動体験のため、5つの中核分野でソリューションを用意する\n- NVIDIA、Qualcomm、Googleとの協業を掲げている\n- 詳しい内容はCES 2027で明らかにする\n## 背景\nCESは毎年1月に米ラスベガスで開かれる技術見本市で、2027年も各社が新製品を発表する。\n## なぜ重要か\n- 家電大手が、車載事業をAI中心に組み直す姿勢を示した\n## 今後の注目点\n- CESでの具体的な製品や、採用する自動車メーカー",
+"dsrc": [
+{
+"title": "LG Global(X投稿)",
+"url": "https://x.com/LGE_Global/status/2138512828776714485"
+},
+{
+"title": "AI News Today, January 1: Top Stories(AI Weekly)",
+"url": "https://aiweekly.co/ai-news-today"
+}
+],
+"url": "https://x.com/LGE_Global/status/2138512828776714485",
+"source": "LG Global",
+"handle": "@LGE_Global",
 "views": ""
 },
 {
@@ -733,6 +1095,72 @@
 "url": "https://x.com/thsottiaux/status/2138509638547222619",
 "source": "Tibo",
 "handle": "@thsottiaux",
+"views": ""
+},
+{
+"id": "n1oce93",
+"kind": "news",
+"buzz": false,
+"cat": "model",
+"date": "2026-12-30",
+"added": "2027-01-01T22:20:09.000Z",
+"title": "Moonshot、Kimiに創薬・生命科学向けのツール群を追加",
+"summary": "中国Moonshot AIが、AIアシスタント「Kimi」に生命科学の研究向け機能を加えた。約20の研究ツールを備え、PubMedなど10以上の生物医学データベースにつながる。",
+"ja": "",
+"detail": "## ひとことで\nMoonshot AIが、Kimiで創薬や生物医学の研究を進められる生命科学向けのツール群を出した。\n## ポイント\n- 約20の専門ツールを組み込み、PubMed、Open Targets、ChEMBL、UniProtなど10以上のデータベースに接続する\n- 課題に応じて、Kimiが使うツールを自動で選ぶ\n- 文献調査、データ分析、図の作成、論文の執筆などに使える\n- Kimi WorkとKimi.comで利用できる。料金は示されていない\n## 背景\nMoonshotは重みの公開を続ける方針も改めて示し、研究機関が自前のデータと計算資源で追加学習できるようにするとした。\n## なぜ重要か\n- 中国のAI企業も、科学研究向けの専用機能で競い始めている\n## 今後の注目点\n- 研究機関での利用事例\n- 海外の同様のサービスとの比較",
+"dsrc": [
+{
+"title": "TechNode:Moonshot AI brings Kimi into drug discovery with new life sciences toolkit",
+"url": "https://technode.com/2026/12/30/moonshot-ai-brings-kimi-into-drug-discovery-with-new-life-sciences-toolkit"
+}
+],
+"url": "https://technode.com/2026/12/30/moonshot-ai-brings-kimi-into-drug-discovery-with-new-life-sciences-toolkit",
+"source": "TechNode",
+"handle": "",
+"views": ""
+},
+{
+"id": "n1ko84k0",
+"kind": "news",
+"buzz": false,
+"cat": "creative",
+"date": "2026-12-30",
+"added": "2027-01-01T22:20:08.000Z",
+"title": "アント、歌を作るAI「GroovaMusic」の重みを研究用に公開",
+"summary": "中国アントグループが、歌詞と曲調の説明から歌入りの曲を作る音楽生成モデルの重みを公開した。商用禁止の研究用ライセンスで、社内の聴き比べではSuno V6.1とほぼ同点だった。",
+"ja": "",
+"detail": "## ひとことで\nアントグループ(inclusionAI)が、歌声と伴奏を含む曲を作る「GroovaMusic」の中核モデルを公開した。\n## ポイント\n- 公開したのは曲を作る「Producer」で、曲調の説明と歌詞から48kHzステレオの曲を出力する。プロンプトを書く「Composer」は非公開\n- 重みは約12.4GBで、Hugging FaceとGitHubで公開。動かすにはNVIDIAのGPUが必要\n- ライセンスは研究・評価・AI音楽の検出器づくりに限り、商用やサービスでの利用を禁じる\n- 社内の専門家による聴き比べでは3.5815点で、Suno V6.1(3.5749)をわずかに上回ったが、10モデル中3位だった\n## 背景\n中国ではアリババの「HappyShrimp 2.0」など音楽生成AIの発表が続いている。聴き比べの人数や評価の方法は公表されていない。\n## なぜ重要か\n- 商用サービスに近い品質をうたう音楽生成モデルを、研究者が手元で試せるようになった\n## 今後の注目点\n- 第三者による評価\n- 研究用に限るライセンスが守られるか",
+"dsrc": [
+{
+"title": "Neurohive:GroovaMusic: Ant Group's Open-Weight Music Model Draws Level With Suno V6.1",
+"url": "https://neurohive.io/en/news/groovamusic-ant-group-open-weight-music-generation-model"
+}
+],
+"url": "https://neurohive.io/en/news/groovamusic-ant-group-open-weight-music-generation-model",
+"source": "Neurohive",
+"handle": "",
+"views": ""
+},
+{
+"id": "n13q3qz0",
+"kind": "news",
+"buzz": false,
+"cat": "research",
+"date": "2026-12-30",
+"added": "2027-01-01T22:20:05.000Z",
+"title": "韓国Lablup、一から学習した拡散言語モデル「Mir」を発表",
+"summary": "韓国Lablupが、複数の語をまとめて生成できる拡散型の言語モデル「Mir」を発表した。約119億パラメーターで、B200 64基で一から学習し、コード補完で約3.4倍速くなったという。",
+"ja": "",
+"detail": "## ひとことで\nGPU管理ソフトの韓国Lablupが、自社で一から学習した拡散言語モデル「Mir」を発表した。\n## ポイント\n- 1語ずつ出す従来の方式と、複数の語をまとめて作る拡散方式の両方で生成できる\n- パラメーターは約119億で、既存モデルを追加学習せず、約2880億トークンをNVIDIA B200 64基で事前学習した\n- 同じモデルの1語ずつの生成と比べ、コード補完で約3.4倍、会話で約1.8倍速いと説明している\n- まとめて作った語を1回で検証するため、出力は従来の方式と同じになるという\n## 背景\n学習はコード中心のデータから始め、韓国語を含むデータを加えた。精度を示す一般的なベンチマークの数値は示されていない。\n## なぜ重要か\n- 拡散方式は、推論を速くしてGPUの使用効率を上げる手段として注目されている\n## 今後の注目点\n- 一般公開やライセンスの有無(未確認)\n- 精度の評価結果",
+"dsrc": [
+{
+"title": "The Asia Business Daily:Lablup Unveils \"Mir,\" a From-Scratch Diffusion Language Model",
+"url": "https://view.asiae.co.kr/en/article/2026123008363826137"
+}
+],
+"url": "https://view.asiae.co.kr/en/article/2026123008363826137",
+"source": "The Asia Business Daily",
+"handle": "",
 "views": ""
 },
 {
