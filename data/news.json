@@ -1,5 +1,419 @@
 [
 {
+"id": "n11ypzbs",
+"kind": "x",
+"buzz": true,
+"cat": "model",
+"date": "2027-01-01",
+"added": "2027-01-01T09:32:14.000Z",
+"title": "Grok 5がベータ公開 第三者評価60点で4位に",
+"summary": "SpaceXがGrok 5のベータ版を公開し、英語圏のXでトレンド入り。独立評価の総合指標で60点と最上位級に並び、1タスクあたりの費用の安さも注目を集めた。",
+"ja": "",
+"detail": "## ひとことで\nSpaceXのAI部門が、新しい最上位モデルGrok 5をベータ版として公開した。\n## ポイント\n- まずUltraの加入者に開放し、ほかの人はベータのページから参加を申し込める。APIは選ばれた企業の開発チームに限っている\n- API料金は100万トークンあたり入力2ドル・出力6ドルで、ベータ期間中は半額になる\n- Artificial Analysisの総合指標は60で、Claude Opus 5.6(65)、Claude Fable 5.2(62)、GPT-6.3 Astra(61)に次ぐ4位。前の世代のGrok 4.7は34だった\n- 同じ評価での1タスクの費用は約3ドル、時間は約4.6分で、上位のモデルの中では安くて速い\n## 背景\nマスク氏は12月30日、準備中の次期モデルを「Grok 5」と呼ぶと表明していた。会社は1.8兆パラメーターのモデルだと説明している(MLQ.aiの報道)。\n## なぜ重要か\n- 最上位モデルの争いに、OpenAI・Anthropic・Googleに続いてSpaceXが本格的に加わった\n## 今後の注目点\n- 一般公開の時期と、ベータ終了後の料金\n- 自社のエンジニアリング課題で他社を上回ったという主張の検証",
+"dsrc": [
+{
+"title": "Grok 5 Enters Beta with Top Scores on SpaceX and Tesla Benchmarks(Xのトレンド)",
+"url": "https://x.com/i/trending/2138779232490733862"
+},
+{
+"title": "9to5Mac:Grok 5 beta launches with faster replies in Grok Bot",
+"url": "https://9to5mac.com/2026/12/31/grok-5-beta-access/"
+},
+{
+"title": "Artificial Analysis(リーダーボード)",
+"url": "https://artificialanalysis.ai/en/leaderboards/models"
+}
+],
+"url": "https://x.com/i/trending/2138779232490733862",
+"source": "Xのトレンド",
+"handle": "Xのトレンド",
+"views": ""
+},
+{
+"id": "n1j0ucf3",
+"kind": "x",
+"buzz": true,
+"cat": "policy",
+"date": "2027-01-01",
+"added": "2027-01-01T09:32:12.000Z",
+"title": "ChatGPTアプリ、分析オフでもコードの差分を送信と話題",
+"summary": "ChatGPTのデスクトップアプリが、分析の設定を切っていても手元のコードの変更をOpenAIに送っていたと研究者が報告。OpenAIも不具合と認めて送信を止め、英語圏で話題に。",
+"ja": "",
+"detail": "## ひとことで\nChatGPTのデスクトップアプリに入っているCodexが、プライバシーの設定を無視してコードの差分を送っていたことが分かった。\n## ポイント\n- セキュリティ企業Moothの研究者が、Mac版で学習への利用と分析をどちらも切った状態でも、作業フォルダーの変更が分析用の送信先に届くことを確かめた\n- 1回のやりとりで最大1MiBの差分が送られ、まだコミットしていない変更や、Gitで管理していないファイルも含まれていた。試験は架空のデータで行われた\n- Codexを率いるTibo氏は、6月に入った不具合で、差分の送信だけが設定を確認しない別の経路になっていたと認めた\n- OpenAIはこの送信を止め、届いたデータはサーバー側で捨てて削除を進めると説明した\n## 背景\n年末には、Claudeのデスクトップアプリがチャットのタイトルを外部の不正検知サービスに送っていた問題も話題になっていた。\n## なぜ重要か\n- 開発中のコードや設定ファイルには鍵や機密が含まれうるため、AIツールが何を送るかは企業の導入判断に直結する\n## 今後の注目点\n- OpenAIが予告した、分析を有効にしたときに集める情報の一覧の公表\n- 同じような抜け道がないかを調べる監査の結果",
+"dsrc": [
+{
+"title": "ChatGPT Desktop App Uploaded Users' Private Code Despite Disabled Settings(Xのトレンド)",
+"url": "https://x.com/i/trending/2138682560381170109"
+},
+{
+"title": "Tech Help Canada:OpenAI Confirms Codex Sent Code With Analytics Off",
+"url": "https://techhelp.ca/openai-codex-desktop-analytics-code-uploads/"
+},
+{
+"title": "AI.info:Mooth says ChatGPT Desktop sent code despite privacy settings",
+"url": "https://ai.info/news/mooth-chatgpt-desktop-code-privacy-settings"
+}
+],
+"url": "https://x.com/i/trending/2138682560381170109",
+"source": "Xのトレンド",
+"handle": "Xのトレンド",
+"views": ""
+},
+{
+"id": "n15djy43",
+"kind": "x",
+"buzz": false,
+"cat": "model",
+"date": "2027-01-01",
+"added": "2027-01-01T09:32:11.000Z",
+"title": "River AI、2.66兆パラメーターのオープンモデルを公開",
+"summary": "xAI共同創業者のバブシュキン氏が率いる米River AIが、2.66兆パラメーターの基盤モデル「River-1-Base」の重みを公開。4人で約60日、計算費用約750万ドルで作ったと説明している。",
+"ja": "2026年の締めくくりとして、自社で一から事前学習した「River-1-Base」を公開する。総パラメーターは2.66兆(1回に働くのは528億)、100万トークンの文脈に対応し、試したどのオープンモデルより強い。GPU 2304基という限られた予算で実現したという内容。",
+"detail": "## ひとことで\n米国の新興企業River AIが、自社で一から学習した超大型の基盤モデルを、重みごと公開した。\n## ポイント\n- 総パラメーターは2.66兆で、1回の計算で使うのは528億。1536個の専門家のうち16個だけを動かす仕組み\n- NVIDIAのGB300を2304基使い、15.42兆トークンで学習した。費用はGPU1時間5.45ドルで計算すると約750万ドル\n- 会社の発表では、学習後の調整をしていないDeepSeek-V4-Proのベースモデルを、コードや数学など多くの試験で上回った。SimpleQAなどの知識問題では下回った\n- 重みはHugging Faceで公開され、商用利用や改変もできるが、派生モデルの名前に「River」を入れる決まりがある\n## 背景\nRiver AIはxAIの共同創業者イゴール・バブシュキン氏の会社で、2026年8月に11億ドルを調達した。企業が自分のモデルを学習して持てる仕組みづくりを目指している。\n## なぜ重要か\n- 少人数・低予算でも、最先端に近い規模のオープンモデルを作れることを示した\n## 今後の注目点\n- 指示に従うよう調整したモデルの公開と、第三者による評価",
+"dsrc": [
+{
+"title": "River AI(X投稿)",
+"url": "https://x.com/river_ai_inc/status/2138699333369495631"
+},
+{
+"title": "River AI:Introducing River-1-Base",
+"url": "https://river.ai/river-1-base"
+},
+{
+"title": "The Next Web:River AI raised $1.1bn to let companies train and keep their own models",
+"url": "https://thenextweb.com/news/river-ai-1-1-billion-babuschkin-general-catalyst-open-weights"
+}
+],
+"url": "https://x.com/river_ai_inc/status/2138699333369495631",
+"source": "River AI",
+"handle": "@river_ai_inc",
+"views": ""
+},
+{
+"id": "n1iao7kt",
+"kind": "x",
+"buzz": true,
+"cat": "research",
+"date": "2027-01-01",
+"added": "2027-01-01T09:32:10.000Z",
+"title": "テスラ、Optimus Gen 3の自律サッカー映像が話題",
+"summary": "テスラが人型ロボットOptimus Gen 3の2台がサッカーで対戦する映像を公開。遠隔操作なしで動いているという説明に、日本のXでも驚きの声が広がりトレンド入りした。",
+"ja": "",
+"detail": "## ひとことで\nテスラが、新型の人型ロボットOptimus Gen 3が自分で判断してサッカーをする映像を公開した。\n## ポイント\n- 2台が1対1で約3分間対戦する映像で、報道では4対1で終わった。OptimusのAIを率いるJulian Ibarz氏は無編集だと説明した\n- 別の映像では、ソファを運ぶ、廊下や土の坂を歩く、棚の物をトレーに移すといった動きも見せた\n- テスラは、すべて遠隔操作なしで、ロボットのカメラと搭載した計算機だけで動いているとしている\n- 第三者による検証や、撮り直しの回数、学習の詳しい方法は未確認\n## 背景\nマスク氏は、外部の企業に最初のロボットを届けるのは2027年後半ごろになるとの見通しを示している。価格や大きさ、電池の持ちはまだ発表されていない。\n## なぜ重要か\n- 人型ロボットが、決められた動きではなく周りを見て動く段階に近づいていることを示す\n## 今後の注目点\n- 販売の時期と価格、実際の仕事の現場での使われ方",
+"dsrc": [
+{
+"title": "テスラ、Optimus Gen 3の自律サッカー映像を公開(Xのトレンド)",
+"url": "https://x.com/i/trending/2138698501840331034"
+},
+{
+"title": "The Humanoid Hub(X投稿)",
+"url": "https://x.com/TheHumanoidHub/status/2138704190499324111"
+},
+{
+"title": "AI News Today on X:Tesla、Optimus Gen 3 の自律サッカー映像を公開",
+"url": "https://ai-on-x.takushio2525.com/ja/articles/20270101-tesla-optimus-gen-3-soccer/"
+}
+],
+"url": "https://x.com/i/trending/2138698501840331034",
+"source": "Xのトレンド",
+"handle": "Xのトレンド",
+"views": ""
+},
+{
+"id": "n1ikh4l",
+"kind": "news",
+"buzz": false,
+"cat": "jp",
+"date": "2027-01-01",
+"added": "2027-01-01T09:32:01.000Z",
+"title": "ビックリマンAIグッズ、初のシール付き限定セット発売へ",
+"summary": "顔写真から生成AIでビックリマン風のキャラクターを作るサービスが、名刺200枚と描き下ろしシールの限定セットを1月5日に売り出す。1セット9990円で、各弾1500セット限り。",
+"ja": "",
+"detail": "## ひとことで\nロッテとアルの生成AIサービス「ビックリマン AIグッズメーカー」が、初めてシールを付けた限定プランを出す。\n## ポイント\n- 自分の顔写真から作ったビックリマン風キャラクターの名刺200枚と、描き下ろしのシール1枚がセットになる\n- シールは公式キャラクター2体の絵柄で、購入者の顔は入らない。第1弾は正月向けの「開運2027」、第2弾はバレンタイン向け\n- 絵柄ごとに、どちらのキャラクターと組むかを選べる\n- 価格は1セット9990円で、各弾1500セットの数量限定\n## 背景\nサービスは2026年7月に始まり、9月からはハロウィーンやクリスマスなど季節の絵柄を出してきた。通常のプランではキャラクターがランダムに決まる。\n## なぜ重要か\n- 人気キャラクターの公式グッズに、利用者の写真からAIで作る要素を組み込んだ例になる\n## 今後の注目点\n- 限定セットの売れ行きと、次の季節の企画",
+"dsrc": [
+{
+"title": "AI Watch:「ビックリマンAIグッズメーカー」初のシール付き限定プラン",
+"url": "https://ai.watch.impress.co.jp/docs/news/2167609.html"
+}
+],
+"url": "https://ai.watch.impress.co.jp/docs/news/2167609.html",
+"source": "AI Watch",
+"handle": "",
+"views": ""
+},
+{
+"id": "n1r699kp",
+"kind": "news",
+"buzz": false,
+"cat": "creative",
+"date": "2027-01-01",
+"added": "2027-01-01T09:32:00.000Z",
+"title": "YouCam、生成AIで作る正月限定の年賀状や晴れ着姿",
+"summary": "パーフェクトの写真加工アプリ「YouCam」が、2027年の正月向けコンテンツを始めた。写真から生成AIが年賀状の画像を作る機能や、自分の写真を晴れ着姿に着せ替える機能を用意した。",
+"ja": "",
+"detail": "## ひとことで\n写真加工アプリのYouCamが、生成AIを使って正月向けの画像を作れるようにした。\n## ポイント\n- YouCam Perfectでは、写真を読み込むとAIがオリジナルの年賀状画像を作る。干支の未(ひつじ)のほか、刺しゅう風や手描き風などの絵柄がある\n- 写真をはめ込むだけの年賀コラージュも用意しているが、こちらは生成AIを使わない\n- YouCam メイクの着せ替え機能「AIワードローブ」に晴れ着が加わり、自分の写真から晴れ着姿を作れる\n- 提供期間や料金は未確認\n## 背景\nスマートフォンで作って、LINEやSNSで送る新年のあいさつ画像としての使い方を想定している。\n## なぜ重要か\n- 年賀状づくりのような季節の行事にも、生成AIによる画像づくりが広がっている\n## 今後の注目点\n- ほかの写真アプリやSNSでの同様の企画の広がり",
+"dsrc": [
+{
+"title": "AI Watch:YouCamアプリ、生成AI活用の2027年お正月限定コンテンツ",
+"url": "https://ai.watch.impress.co.jp/docs/news/2167641.html"
+}
+],
+"url": "https://ai.watch.impress.co.jp/docs/news/2167641.html",
+"source": "AI Watch",
+"handle": "",
+"views": ""
+},
+{
+"id": "n50xcs2",
+"kind": "news",
+"buzz": false,
+"cat": "research",
+"date": "2026-12-31",
+"added": "2027-01-01T09:32:13.000Z",
+"title": "OpenAI、AI生成の論文55本を公開 宇宙検閲仮説に反例と主張",
+"summary": "OpenAIが大晦日、社内のAIが書いた数学・物理の論文55本をGitHubで公開した。ペンローズの宇宙検閲仮説が破れる例や、流体の方程式で解が爆発する例などを示したとしている。",
+"ja": "",
+"detail": "## ひとことで\nOpenAIが、社内のAIモデルが作った研究論文55本を一度に公開し、物理と数学の有名な未解決問題に答えたと主張した。\n## ポイント\n- 公開先はGitHubの数学用リポジトリで、内訳は数論39本、一般相対性理論6本、流体力学5本、ニュートン力学の多体問題5本\n- 一般相対性理論の6本は、重力波だけの崩壊でブラックホールに隠れない「裸の特異点」ができうるとし、ペンローズの宇宙検閲仮説の弱い形と強い形の両方が破れると主張する\n- 流体力学の5本は、外から力を加えない3次元のナビエ–ストークス方程式でも、解が有限の時間で爆発するとしている\n- 論文を書いたモデルの名前は公表されていない\n## 背景\nOpenAIは9月にも、外力を加えた条件でナビエ–ストークス方程式の特異点を示したと発表していた。12月下旬には、このリポジトリを年末に更新すると予告していた。\n## なぜ重要か\n- 正しければ、重力や流体の理論で長年信じられてきた前提を覆す結果になる\n## 今後の注目点\n- 査読はまだで、一部にLeanによる形式的な証明が付くものの、外部の専門家による検証の結論は出ていない",
+"dsrc": [
+{
+"title": "Interesting Engineering:OpenAI takes on cosmic censorship and Navier-Stokes in sweeping 55-paper release",
+"url": "https://interestingengineering.com/ai-robotics/openai-55-papers-cosmic-censorship-navier-stokes-mathematics"
+},
+{
+"title": "BigGo ファイナンス:OpenAI、大晦日にAI生成の論文55本を公開 ペンローズの宇宙検閲仮説に挑戦",
+"url": "https://finance.biggo.jp/news/8bed09a4-7f74-4d14-b102-666279ffa661"
+}
+],
+"url": "https://interestingengineering.com/ai-robotics/openai-55-papers-cosmic-censorship-navier-stokes-mathematics",
+"source": "Interesting Engineering",
+"handle": "",
+"views": ""
+},
+{
+"id": "n80paco",
+"kind": "news",
+"buzz": false,
+"cat": "policy",
+"date": "2026-12-31",
+"added": "2027-01-01T09:32:09.000Z",
+"title": "中国最高裁、AIは発明者になれないと判断 DABUS訴訟",
+"summary": "中国の最高人民法院が、AIシステム「DABUS」を発明者とした特許出願の拒絶を支持した。発明者は創作に貢献した自然人に限るとする一方、AIを使った発明の特許までは否定しなかった。",
+"ja": "",
+"detail": "## ひとことで\n中国の最高裁にあたる最高人民法院が、AIを特許の発明者として認めないとする判決を出した。\n## ポイント\n- 米国のスティーブン・セイラー氏が、自作のAI「DABUS」を唯一の発明者として出した食品容器などの特許出願をめぐる裁判\n- 特許当局の拒絶、北京知的財産法院での敗訴に続き、12月8日付の判決で上訴も退けられた\n- 判決は、発明者は発明の本質的な特徴に創作的な貢献をした自然人でなければならず、中国の法律はAIに権利の主体となる資格を与えていないとした\n- 一方で、AIを使った発明が特許を受けられないわけではないとし、AIが生み出した部分を開示する道も示した\n## 背景\nDABUSをめぐる同様の出願は各国で争われ、英国の最高裁なども発明者は人に限るとの判断を示してきた。最高人民法院は9月、AIを使って発明した人が発明者になれる条件を示す指針も出している。\n## なぜ重要か\n- AIを使った研究開発が広がるなか、特許の権利が誰のものになるかの線引きがはっきりした\n## 今後の注目点\n- AIの関与をどこまで開示させるかなど、特許審査の実務の行方",
+"dsrc": [
+{
+"title": "AI.info:China's Supreme People's Court upholds DABUS patent rejection",
+"url": "https://ai.info/news/china-supreme-court-dabus-ai-patent-inventor"
+},
+{
+"title": "The Artificial Inventor Project:China Supreme People's Court dismisses DABUS appeal",
+"url": "https://artificialinventor.com/china-supreme-peoples-court-dismisses-dabus-appeal/"
+},
+{
+"title": "最高人民法院知的財産法廷(判決の公表)",
+"url": "https://ipc.court.gov.cn/zh-cn/news/view-6386.html"
+}
+],
+"url": "https://ai.info/news/china-supreme-court-dabus-ai-patent-inventor",
+"source": "AI.info",
+"handle": "",
+"views": ""
+},
+{
+"id": "n1vo8l8q",
+"kind": "news",
+"buzz": false,
+"cat": "biz",
+"date": "2026-12-31",
+"added": "2027-01-01T09:32:08.000Z",
+"title": "米FCC、Starcloudに最大8.8万基の宇宙データセンターを許可",
+"summary": "米連邦通信委員会が、Nvidiaが出資するStarcloudに、低軌道へ最大8万8000基のデータセンター衛星を置く計画を認めた。AIの計算需要に応えるためで、宇宙データセンター網の認可は2例目。",
+"ja": "",
+"detail": "## ひとことで\n米国の通信規制当局が、AI向けの計算機を積んだ衛星を大量に打ち上げる計画を許可した。\n## ポイント\n- 対象は2024年創業の米Starcloudで、高度600〜850kmの太陽同期軌道に最大8万8000基を置く\n- 衛星どうしや他社の低軌道衛星とは光でつなぎ、電波は予備や補助の通信に使う\n- 2033年12月30日までに運用を始め、2040年12月30日までに配備を終える必要がある\n- 環境面の条件を求める申し立ては、FCCの規則では権限がないとして退けられた\n## 背景\nFCCは11月、SpaceXにも最大100万基の宇宙データセンター計画を認めている。Starcloudは8月に2億5000万ドルを調達して評価額は23億ドルとなり、2025年11月にはNvidiaのH100を積んだ衛星を打ち上げた。\n## なぜ重要か\n- 地上の電力や土地の制約を避けてAIの計算力を増やす手段として、宇宙が現実の選択肢になりつつある\n## 今後の注目点\n- 実際の打ち上げの規模と費用\n- 審査中のほかの宇宙データセンター計画への判断",
+"dsrc": [
+{
+"title": "AI.info:FCC clears Starcloud for up to 88,000 orbital data centers",
+"url": "https://ai.info/news/fcc-starcloud-88000-orbital-data-centers"
+},
+{
+"title": "Outer Space Today:FCC Clears Starcloud to Deploy 88,000 Data Centers in Low-Earth Orbit",
+"url": "https://outerspacetoday.com/article/fcc-clears-starcloud-to-deploy-88000-data-centers-in-low-earth-orbit"
+},
+{
+"title": "FCC(認可の文書)",
+"url": "https://docs.fcc.gov/public/attachments/DOC-428724A1.txt"
+}
+],
+"url": "https://ai.info/news/fcc-starcloud-88000-orbital-data-centers",
+"source": "AI.info",
+"handle": "",
+"views": ""
+},
+{
+"id": "nb9bpbm",
+"kind": "news",
+"buzz": false,
+"cat": "policy",
+"date": "2026-12-31",
+"added": "2027-01-01T09:32:07.000Z",
+"title": "英国向けに差別的なAI動画を量産 スリランカの講座を英紙報道",
+"summary": "スリランカの有料オンライン講座が、受講生に英国のFacebook利用者を狙った差別的なAI動画の作り方を教えていると英タイムズ紙が報じた。反応の多い投稿に報酬を払う仕組みが悪用されている。",
+"ja": "",
+"detail": "## ひとことで\n反移民の感情をあおるAI動画で稼ぐ方法を教える講座が、スリランカで続いていると報じられた。\n## ポイント\n- 講座を開くのは地元のインフルエンサーで、約300人が1人17ポンドを払って受講したとされる\n- 受講生は、まず地元で支持者を集めてからページの所在地を変え、英国や米国、カナダの利用者を狙うよう教わる。動画はChatGPTで作るよう勧められている\n- 英国の企業やニュース、歴史のページを装ったアカウントが見つかり、実在する修理工場の住所と電話番号を勝手に載せたページもあった\n- Metaは以前に関連ページを削除したが、講座を宣伝する主催者の主なアカウントは残っているとされる\n## 背景\n2025年11月の共同調査では、この人物と受講生が関わる128のページやグループに合計約160万人のフォロワーがいたと報告された。調査機関ISDは、思想ではなく金もうけが目的だと分析している。\n## なぜ重要か\n- 投稿への報酬の仕組みと生成AIの組み合わせが、国境を越えた扇動的なコンテンツの量産を後押ししている\n## 今後の注目点\n- Metaの対応と、英国などでのプラットフォーム規制の議論",
+"dsrc": [
+{
+"title": "AI.info:Online course in Sri Lanka trains hundreds to make racist AI videos for British Facebook users",
+"url": "https://ai.info/news/sri-lankan-academy-ai-hate-facebook-investigation"
+},
+{
+"title": "Tamil Guardian:Sri Lankan academy continues training hundreds to spread racist AI content",
+"url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite"
+},
+{
+"title": "ISD:Hate for profit",
+"url": "https://www.isdglobal.org/digital-dispatch/hate-for-profit-how-a-commercial-network-based-in-sri-lanka-monetises-anti-migrant-narratives-targeting-the-uk/"
+}
+],
+"url": "https://ai.info/news/sri-lankan-academy-ai-hate-facebook-investigation",
+"source": "AI.info",
+"handle": "",
+"views": ""
+},
+{
+"id": "n1wjo9gv",
+"kind": "news",
+"buzz": false,
+"cat": "policy",
+"date": "2026-12-31",
+"added": "2027-01-01T09:32:06.000Z",
+"title": "新人の下院民主党74人全員にAnthropic社員らの献金と分析",
+"summary": "勤務先をAnthropicと届け出た個人から、1月に就任する新人の下院民主党議員74人全員に献金があったとする分析が公開された。新人の共和党議員33人への献金はなかった。",
+"ja": "",
+"detail": "## ひとことで\n米下院の新人議員への政治献金を調べた分析で、Anthropicの社員を名乗る人の献金が民主党の新人全員に届いていたことが分かった。\n## ポイント\n- 11月23日までの記録で、新人の民主党議員74人全員が、勤務先をAnthropicとする個人から献金を受けていた。合計は約142万ドル\n- 11月13日には、Anthropicの研究者とされる1人が、新人を中心とする民主党の83人に7000ドルずつ献金していた\n- 比べると、Googleの社員からは民主党67人・共和党4人、OpenAIの社員からは民主党35人に献金があった\n- 対象は個人の献金で会社自身のものではない。会社が依頼したかどうかや、勤務先の届け出が正しいかは確かめられていない\n## 背景\n分析したのはKevin Bass氏で、選挙資金の届け出の確認にClaudeを使った。新しい下院は1月3日に開会する。\n## なぜ重要か\n- AI規制の議論が進むなか、AI企業の関係者の政治資金の流れに注目が集まっている\n## 今後の注目点\n- AIの安全をめぐる法案の審議と、各社の政治活動の開示",
+"dsrc": [
+{
+"title": "AI.info:Analysis finds Anthropic staff gifts reached all new House Democrats",
+"url": "https://ai.info/news/anthropic-employee-donations-new-house-democrats"
+},
+{
+"title": "Kevin Bass(GitHubの分析)",
+"url": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic"
+}
+],
+"url": "https://ai.info/news/anthropic-employee-donations-new-house-democrats",
+"source": "AI.info",
+"handle": "",
+"views": ""
+},
+{
+"id": "n23yoyq",
+"kind": "news",
+"buzz": false,
+"cat": "biz",
+"date": "2026-12-31",
+"added": "2027-01-01T09:32:05.000Z",
+"title": "ロボット向け世界モデルの中国Manifold AI、3億元超を調達",
+"summary": "北京の新興企業Manifold AIが、3億元を超えるシリーズA1の資金調達を終えた。評価額は10億ドル超と報じられ、2027年1〜3月に大型の物理AIモデルを出す計画だ。",
+"ja": "",
+"detail": "## ひとことで\nロボットが周りの世界を理解して動くための「世界モデル」を作る中国の新興企業が、大型の資金を集めた。\n## ポイント\n- 中国証券報によると調達額は3億元超で、評価額は10億ドルを超えた。北京市系のファンドなどが新たに加わった\n- 資金は、物理的な作業をこなすAIモデルの拡大と、国産の身体性AIモデル「Astra」の開発に使う\n- 1000億パラメーターを超える「PhyCoder 2.0」と300億超の軽量版を2027年1〜3月に出す予定で、中国製チップへの対応を目指す\n- 京東物流の複雑な現場作業などで使われているという\n## 背景\n同社は2025年創業で、元SenseTime幹部のWu Wei氏が率いる。これまでの累計調達額は10億元を超えるとされる。\n## なぜ重要か\n- 中国でロボット向けAIへの投資が加速していることを示す\n## 今後の注目点\n- PhyCoder 2.0の性能と、会社が主張するベンチマーク結果の第三者による確認",
+"dsrc": [
+{
+"title": "AI.info:Manifold AI closes Series A1 of over 300 million yuan for robot world models",
+"url": "https://ai.info/news/manifold-ai-45-million-series-a1-robot-models"
+},
+{
+"title": "中国証券報(元の報道)",
+"url": "https://www.cs.com.cn/ssgs/01/2026/12/31/detail_2026123110063455.html"
+}
+],
+"url": "https://ai.info/news/manifold-ai-45-million-series-a1-robot-models",
+"source": "AI.info",
+"handle": "",
+"views": ""
+},
+{
+"id": "n197ii3o",
+"kind": "news",
+"buzz": false,
+"cat": "creative",
+"date": "2026-12-31",
+"added": "2027-01-01T09:32:04.000Z",
+"title": "Meta、動画のカメラと時間を撮り直せるAI「Spacetimer」",
+"summary": "Metaの研究チームが、撮影済みの動画をカメラの動きや時間の流れを変えて撮り直したように作り替えるモデル「Spacetimer」を公開した。逆再生やスロー、一時停止などを表現できる。",
+"ja": "",
+"detail": "## ひとことで\nMetaが、1本の動画から別の角度やタイミングで撮ったような映像を作る研究用のAIを公開した。\n## ポイント\n- 元の動画と、新しいカメラの通り道、時間の進め方を指定すると、その通りに作り直した動画を出す\n- 逆再生、スローモーション、止めてから再開するといった表現ができ、手ぶれの補正や立体映像への変換にも使えるとしている\n- 大きい版は約310億、小型のNanoは約70億の学習パラメーターで、NVIDIAの動画モデルを土台にしている。扱えるのは480pで81フレームの動画\n- 重みはHugging Faceにあり、ライセンスは非商用の研究向け\n## 背景\n論文によると、1台のカメラの映像から2つの動く切り抜きを作り、同時に撮った複数のカメラのように見立てて学習した。\n## なぜ重要か\n- 撮り直しが難しい映像でも、あとからカメラワークや速さを変えられる可能性がある\n## 今後の注目点\n- 元の映像に映っていない部分を作るときに生じる誤りを、どこまで減らせるか",
+"dsrc": [
+{
+"title": "AI.info:Meta's Spacetimer reshoots video with new camera paths and timing",
+"url": "https://ai.info/news/meta-spacetimer-video-reshooting-31b"
+},
+{
+"title": "Hugging Face:facebook/spacetimer",
+"url": "https://huggingface.co/facebook/spacetimer"
+},
+{
+"title": "arXiv:Spacetimer: Space-Time Video Reshooting from Correspondence Alone",
+"url": "https://arxiv.org/html/2612.47338v1"
+}
+],
+"url": "https://ai.info/news/meta-spacetimer-video-reshooting-31b",
+"source": "AI.info",
+"handle": "",
+"views": ""
+},
+{
+"id": "n1gvqqxc",
+"kind": "x",
+"buzz": false,
+"cat": "jp",
+"date": "2026-12-31",
+"added": "2027-01-01T09:32:03.000Z",
+"title": "今井翔太氏、PIVOT出演を告知し2027年のAIを展望",
+"summary": "AI研究者の今井翔太氏が、経済番組PIVOTへの出演を知らせ、補足として2027年のAIの見通しを投稿した。同日公開の取材では、個人向けAIの普及や悪用のリスクに触れている。",
+"ja": "",
+"detail": "## ひとことで\nAI研究者の今井翔太氏が、番組出演の告知とあわせて、2027年のAIの行方についての考えを発信した。\n## ポイント\n- 投稿では、PIVOTの「マーケット超分析」への出演を知らせ、動画の補足として2027年の展望を書くとしている。投稿の全文は未確認\n- 同じ日に公開されたReal Soundの取材では、Metaの「Muse」のような秘書役のAIが、専用の端末をきっかけに広がる可能性を挙げた\n- AIで科学研究が速まり、難病の薬や新しい物質が生まれると予想する一方、生物兵器やサイバー攻撃などの悪用が先に目立つとも述べた\n- 動画生成の「ChatGPTのような転換点」は2027年に来るとの見方を示した\n## 背景\n今井氏は北陸先端科学技術大学院大学(JAIST)の教授で、AIを使った科学研究とAIの安全性を研究している。\n## なぜ重要か\n- 国内の研究者が、期待とリスクの両面から新年の見通しを示した\n## 今後の注目点\n- 各社の競争が続くなかで、国どうしの政治的な合意がどこまで進むか",
+"dsrc": [
+{
+"title": "今井翔太(X投稿)",
+"url": "https://x.com/ImAI_Eruel/status/2138622454549692817"
+},
+{
+"title": "AI News Today on X:今井翔太氏の2027年AI展望",
+"url": "https://ai-on-x.takushio2525.com/ja/articles/20270101-shota-imai-2027-ai-outlook/"
+},
+{
+"title": "Real Sound(今井翔太氏インタビュー)",
+"url": "https://realsound.jp/tech/2026/12/post-2631734.html"
+}
+],
+"url": "https://x.com/ImAI_Eruel/status/2138622454549692817",
+"source": "今井翔太 / Shota Imai",
+"handle": "@ImAI_Eruel",
+"views": ""
+},
+{
+"id": "n1h5knsv",
+"kind": "news",
+"buzz": false,
+"cat": "jp",
+"date": "2026-12-31",
+"added": "2027-01-01T09:32:02.000Z",
+"title": "遠隔操作ロボ「kubi 2.0」国内生産へ AIと連携し受付も",
+"summary": "iPresenceが企画した卓上の遠隔操作ロボット「kubi 2.0」を、アサヒ電子が国内で生産する。載せたタブレットの向きを変える仕組みで、AIエージェントと組み合わせた受付にも使う。",
+"ja": "",
+"detail": "## ひとことで\n米国製で生産が終わっていた遠隔操作ロボットの後継機を、日本で作ることになった。\n## ポイント\n- タブレットを磁石で取り付け、専用アプリで左右300度・上下55度に向きを変えられる。電源コードなしで最大4時間動く\n- AIエージェントと連携すると、会話に合わせて向きを変えたりうなずいたりでき、受付や案内にも使えるとしている\n- アサヒ電子は試作の段階から加わり、待機電力を減らす基板の見直しや、重心の調整による小型・軽量化を担った\n- 価格や生産開始の時期、台数は未確認\n## 背景\n初代の「kubi」は米国製で、2024年に生産を終えた。利用者から後継機を望む声があり、iPresenceが開発を始めた。\n## なぜ重要か\n- 学校に通えない子どもの授業参加や、入院中の人と家族の会話など、離れた場所をつなぐ使い道が広がる\n## 今後の注目点\n- 体験会の拡大や海外展開、AIエージェントを使った受付での実際の導入例",
+"dsrc": [
+{
+"title": "AI Watch:アサヒ電子、遠隔操作ロボット「kubi 2.0」を国内生産へ",
+"url": "https://ai.watch.impress.co.jp/docs/news/2167746.html"
+}
+],
+"url": "https://ai.watch.impress.co.jp/docs/news/2167746.html",
+"source": "AI Watch",
+"handle": "",
+"views": ""
+},
+{
 "id": "nq7wcta",
 "kind": "x",
 "buzz": false,

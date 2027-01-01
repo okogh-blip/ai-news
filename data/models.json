@@ -457,6 +457,57 @@
 "added": "2026-12-20T00:40:00.000Z"
 },
 {
+"id": "grok-5",
+"name": "Grok 5",
+"company": "SpaceXAI",
+"country": "米国",
+"type": "llm",
+"tier": "最上位",
+"open": false,
+"released": "2026-12-31",
+"context": "50万トークン",
+"price": "$2 / $6(ベータ中は半額)",
+"desc": "イーロン・マスク氏のSpaceXのAI部門(SpaceX Super Intelligence、旧xAI)が出した最新のフラッグシップで、2026年12月31日にベータ版として公開された。コーディングとエンジニアリング、知識作業を主な用途とし、Artificial Analysisの総合指標ではAnthropicとOpenAIの最上位モデルに次ぐ位置につけた。上位のモデルの中では1タスクあたりの費用が安く、処理も速い。",
+"can": [
+"コーディングとエンジニアリング作業",
+"表計算・スライド・メモなどの知識作業",
+"ゲームや3D空間の制作",
+"検索やコード実行などのツール利用"
+],
+"notes": [
+"Terminal-Bench 4.1:67.7%(SpaceX発表)",
+"AA-Briefcase:1822(SpaceX発表)",
+"TeslaBench:85.3%(SpaceX発表)"
+],
+"keys": [
+"Grok 5",
+"grok-5"
+],
+"scores": {
+"aa": 60,
+"cost": 2.98,
+"time": 4.6
+},
+"scoreAt": {
+"aa": "2027-01-01"
+},
+"src": [
+{
+"title": "9to5Mac:Grok 5 beta launches with faster replies in Grok Bot",
+"url": "https://9to5mac.com/2026/12/31/grok-5-beta-access/"
+},
+{
+"title": "MLQ.ai:SpaceX Super Intelligence launches Grok 5 beta with 50% API discount",
+"url": "https://mlq.ai/news/spacex-super-intelligence-launches-grok-5-beta-with-50-api-discount/"
+},
+{
+"title": "Artificial Analysis(リーダーボード)",
+"url": "https://artificialanalysis.ai/leaderboards/models"
+}
+],
+"added": "2027-01-01T09:33:01.000Z"
+},
+{
 "id": "gemini-4-neon",
 "name": "Gemini 4 Neon",
 "company": "Google",
@@ -2137,6 +2188,46 @@
 }
 ],
 "added": "2026-12-23T22:52:00.000Z"
+},
+{
+"id": "river-1-base",
+"name": "River-1-Base",
+"company": "River AI",
+"country": "米国",
+"type": "llm",
+"tier": "大型ベースモデル(オープン)",
+"open": true,
+"released": "2026-12-31",
+"context": "100万トークン",
+"price": "",
+"desc": "xAI共同創業者のイゴール・バブシュキン氏が率いる米River AIが公開した、総パラメーター2.66兆(1トークンあたり528億が動作)のMoE型の基盤モデル。指示に従うための調整をしていないベースモデルで、企業が追加学習して自分のモデルを作る土台を想定している。4人のチームが約60日、GPU 2304基で学習したとされ、重みは独自のRiver Open Model Licenseで公開されている。",
+"can": [
+"追加学習や蒸留の土台",
+"100万トークンの長い文脈を扱う",
+"重みを使った自社環境での運用"
+],
+"notes": [
+"SWE-bench Verified Func:59.91%(River AI発表、ベースモデル)",
+"MATH 4-shot:82.18%(River AI発表)",
+"GPQA Diamond:57.07%(River AI発表)"
+],
+"keys": [
+"River-1-Base",
+"River-1"
+],
+"scores": {},
+"scoreAt": {},
+"src": [
+{
+"title": "River AI:Introducing River-1-Base",
+"url": "https://river.ai/river-1-base"
+},
+{
+"title": "River AI(X投稿)",
+"url": "https://x.com/river_ai_inc/status/2138699333369495631"
+}
+],
+"added": "2027-01-01T09:33:00.000Z"
 },
 {
 "id": "edama-petit-0-1",
