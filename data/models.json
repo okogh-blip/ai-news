@@ -1928,6 +1928,47 @@
 "added": "2026-12-20T00:40:00.000Z"
 },
 {
+"id": "apodex-flash-1-0",
+"name": "Apodex Flash 1.0",
+"company": "Apodex",
+"country": "米国",
+"type": "llm",
+"tier": "軽量・高速",
+"open": null,
+"released": "2027-01-01",
+"context": "",
+"price": "$0.15 / $0.60",
+"desc": "シリコンバレー発のApodexが出した、科学研究向けに一から学習した基盤モデル。総パラメーター約2000億のMoE型で、1トークンあたりに動くのは約70億と軽く、生命科学や物理、数学などの実行可能な研究環境で学習したとしている。文献調査から仮説の検証、コードやデータの分析までを想定し、APIで安く使える。",
+"can": [
+"文献の調査と整理",
+"仮説の立案と検証",
+"研究用のコード作成とデバッグ",
+"データ分析と結果の確認"
+],
+"notes": [
+"FrontierPhysics:4.00%(強化学習前の旧版、Apodex発表)",
+"Terminal-Bench 4.1:43.00%(強化学習前の旧版、Apodex発表)",
+"Artificial Analysis Intelligence Index:31(旧版・暫定値、Apodex発表)"
+],
+"keys": [
+"Apodex Flash",
+"Apodex"
+],
+"scores": {},
+"scoreAt": {},
+"src": [
+{
+"title": "AI.info:Apodex releases Flash 1.0 model for scientific research",
+"url": "https://ai.info/news/apodex-flash-1-scientific-research-model"
+},
+{
+"title": "PR Newswire:Introducing Apodex Flash 1.0",
+"url": "https://www.prnewswire.com/news-releases/introducing-apodex-flash-1-0--the-first-foundation-model-of-2027--born-in-silicon-valley-and-built-for-scientific-discovery-302977212.html"
+}
+],
+"added": "2027-01-02T09:31:00.000Z"
+},
+{
 "id": "dory2-0-4b",
 "name": "Dory2.0 4B",
 "company": "NVIDIA",

@@ -1,5 +1,53 @@
 [
 {
+"id": "n11d2vnw",
+"kind": "news",
+"buzz": false,
+"cat": "policy",
+"date": "2027-01-02",
+"added": "2027-01-02T09:30:18.000Z",
+"title": "AIレコーダーのPlaudに不正アクセス 録音や要約が流出か",
+"summary": "AIボイスレコーダーのPlaudが、クラウドの保管庫への不正アクセスで、一部利用者の録音・文字起こし・AI要約が第三者に見られたと公表した。検知は12月15日で、対象の人数は明かしていない。",
+"ja": "",
+"detail": "## ひとことで\n録音を自動で文字起こし・要約するPlaudで、一部の利用者のデータが外部の何者かに見られていたことが分かった。\n## ポイント\n- 12月15日にAWS上のクラウド保管庫で不審な動きを検知し、12月31日に影響のあるワークスペースを特定した\n- 見られた可能性があるのは録音、文字起こし、AI要約で、中身は利用者ごとに異なる\n- 影響を受けた人数や件数は公表しておらず、The Vergeの質問にも答えなかった\n- 対象者には90日分の無料利用などを用意し、どのファイルが見られたかをアプリで示す予定\n## 背景\nPlaudは会議の録音と議事録づくりを自動化する機器で人気を集め、世界の利用者は300万人を超えるとされる。同社は侵入を遮断し、捜査当局への通報と外部の専門家による調査を行ったと説明している。\n## なぜ重要か\n- 会話の録音は機密や私的な内容を含みやすく、AI要約付きのクラウド保存の危うさが表に出た\n- 録音された側の人は利用者ではないため、補償の対象にならないという指摘もある\n## 今後の注目点\n- 影響の規模や、侵入が続いた期間が明らかになるか",
+"dsrc": [
+{
+"title": "AIボイスレコーダーのPlaudに不正アクセス、録音データ・文字起こし・AI要約が流出か - GIGAZINE",
+"url": "https://gigazine.net/news/20270102-plaud-hacker-accessed-private-recordings-conversations"
+},
+{
+"title": "Plaud says intruder accessed customer recordings and AI summaries - AI.info",
+"url": "https://ai.info/news/plaud-breach-customer-recordings-ai-summaries"
+}
+],
+"url": "https://gigazine.net/news/20270102-plaud-hacker-accessed-private-recordings-conversations",
+"source": "GIGAZINE",
+"handle": "",
+"views": ""
+},
+{
+"id": "nr7xgud",
+"kind": "news",
+"buzz": false,
+"cat": "jp",
+"date": "2027-01-02",
+"added": "2027-01-02T09:30:00.000Z",
+"title": "東大野球部の学生アナリスト、AIで相手を分析し戦略提案",
+"summary": "東京大学野球部の学生アナリスト組織が、AIで相手打者の傾向や投手の球質を分析し、守備位置などを提案している。メンバーの多くは野球もプログラミングも未経験だという。",
+"ja": "",
+"detail": "## ひとことで\n東京六大学野球で長く最下位が続く東大が、学生によるデータ分析とAIで戦い方を工夫している。\n## ポイント\n- 分析組織は2020年12月にでき、相手打者の傾向や投手の球質をAIで分析している\n- 分析の結果をもとに、守備位置など戦略面の提案をしている\n- メンバーの多くは野球やプログラミングの経験がない\n- 2027年度から「チーフアナリスト」の役職を新設し、中学・高校で陸上部だった3年生が就いた\n## 背景\n東大にはスポーツ推薦がなく、1998年春以降ほぼ最下位が続いてきた。2026年5月には9年ぶりに勝ち点を挙げ、春のリーグでは29年ぶりだった。\n## なぜ重要か\n- 専門の経験がなくてもAIを使って高度な分析に取り組める例として、スポーツ以外の組織にも参考になる\n## 今後の注目点\n- 組織運営の具体的な工夫(記事の2ページ目以降の内容は未確認)と、分析が成績にどうつながるか",
+"dsrc": [
+{
+"title": "プログラミングも野球も未経験、それでもAIで戦略を立案 「東大野球部」学生アナリスト組織運営の工夫 - ITmedia NEWS",
+"url": "https://www.itmedia.co.jp/news/article/2701/02/2000004289"
+}
+],
+"url": "https://www.itmedia.co.jp/news/article/2701/02/2000004289",
+"source": "ITmedia NEWS",
+"handle": "",
+"views": ""
+},
+{
 "id": "n1t2qotf",
 "kind": "news",
 "buzz": false,
@@ -19,6 +67,368 @@
 "url": "https://atmarkit.itmedia.co.jp/ait/articles/2701/02/news005.html",
 "source": "@IT",
 "handle": "",
+"views": ""
+},
+{
+"id": "n1jur0ny",
+"kind": "news",
+"buzz": false,
+"cat": "policy",
+"date": "2027-01-01",
+"added": "2027-01-02T09:30:17.000Z",
+"title": "NY州がAI開発企業の登録簿を公開 大手6社が名を連ねる",
+"summary": "ニューヨーク州のAI安全法が施行され、州が最先端AI開発企業の登録簿を公開した。OpenAIやAnthropic、Googleなど6社が載り、市民の事故通報窓口も開いた。",
+"ja": "",
+"detail": "## ひとことで\nニューヨーク州でAI安全法が動き出し、対象となる大手AI開発企業6社の名前が公表された。\n## ポイント\n- 登録簿にはAnthropic、Google、Meta、Microsoft、OpenAI、SpaceX(旧xAIの事業)が載った。週の前半には4社だけとされていた\n- 年間売上5億ドル超で最も強力なモデルを作る企業が対象で、2年ごとに登録を更新する\n- 重大な事故は72時間以内の報告が必要で、社内モデルのリスクを3カ月ごとにまとめて出す\n- 市民もNY.govのアカウントで、モデルの制御喪失や盗難などの重大事故を州に通報できる\n## 背景\n監督は州の部局DIGITが担い、費用は開発企業が負担する。企業の報告や四半期の要約は情報公開の対象外で、2028年から匿名化した年ごとの集計が公表される予定。\n## なぜ重要か\n- 米国で州による最先端AIの規制が、実際に動き始めた具体例になる\n## 今後の注目点\n- 最初の事故報告や、州が各社の安全計画をどう点検するか",
+"dsrc": [
+{
+"title": "All six big AI developers join New York's register as public reports open - The Next Web",
+"url": "https://thenextweb.com/news/new-york-ai-register-six-developers-public-reports"
+}
+],
+"url": "https://thenextweb.com/news/new-york-ai-register-six-developers-public-reports",
+"source": "The Next Web",
+"handle": "",
+"views": ""
+},
+{
+"id": "ndypshw",
+"kind": "news",
+"buzz": false,
+"cat": "policy",
+"date": "2027-01-01",
+"added": "2027-01-02T09:30:16.000Z",
+"title": "中国、AI法草案の全文を公開 最大1000万元の罰金も",
+"summary": "中国の全人代常務委員会が、81条からなるAI法草案の全文を公開し、1月29日まで意見を募っている。制御不能などの極端なリスクへの備えを求め、特に重大な違反には最大1000万元の罰金を科す。",
+"ja": "",
+"detail": "## ひとことで\n中国が初めての包括的なAI法の草案を全文公開し、30日間の意見募集を始めた。\n## ポイント\n- 草案は6章・81条で、12月28日の第1読会から3日後の12月31日に公開された\n- 開発者と提供者に、AIの制御喪失や生物・化学兵器などへの悪用、自律的なサイバー攻撃といった極端なリスクへの対策を求める\n- 特に重大な違反には200万〜1000万元の罰金を科し、AIの停止や破棄を命じられる規定もある\n- 中国に差別的なAI規制を課す国や地域に対して、対抗措置をとれる条文も入った\n## 背景\n中国の利用者にAIを提供する海外の組織や個人も対象になる。一方で、第三者による安全性の試験は義務づけず、公開前の自己評価が中心になっている。\n## なぜ重要か\n- 世界有数のAI市場で、罰則付きの包括的なルールが形になりつつある\n- 海外企業への適用や対抗措置の規定は、米中のAI競争にも影響しうる\n## 今後の注目点\n- 1月29日までの意見募集を経て、条文がどう修正されるか",
+"dsrc": [
+{
+"title": "China Publishes Full Draft AI Law With Loss-of-Control Rules and Powers to Counter Foreign Curbs - AI Brief",
+"url": "https://dailyaibrief.com/news/china-publishes-full-draft-ai-law-loss-of-control-foreign-curbs-TQrY5hBg"
+},
+{
+"title": "China's draft AI law allows fines up to 10 million yuan and AI shutdowns - MLQ.ai",
+"url": "https://mlq.ai/news/china-sends-81-article-draft-ai-law-to-top-legislature-for-first-reading"
+}
+],
+"url": "https://dailyaibrief.com/news/china-publishes-full-draft-ai-law-loss-of-control-foreign-curbs-TQrY5hBg",
+"source": "AI Brief",
+"handle": "",
+"views": ""
+},
+{
+"id": "n1pntcgs",
+"kind": "x",
+"buzz": true,
+"cat": "model",
+"date": "2027-01-01",
+"added": "2027-01-02T09:30:15.000Z",
+"title": "PewDiePie氏、自作AIモデル「Ajax」を公開し話題に",
+"summary": "世界的な人気YouTuberが、約1年かけて作った自前のAIモデルを誰でも使える形で公開したため。開発中にOpenAIからアカウントを2度止められたと語っていたことも注目を集めた。",
+"ja": "PewDiePie氏が、Qwen 3.5 9Bを土台に調整したAIモデル「Ajax-9B」をHugging Faceで公開した。自ら作る自己ホスト型のAIワークスペース「Odysseus」向けで、家庭のGPUでも動く軽い版も用意した。",
+"detail": "## ひとことで\n世界的な人気YouTuberのPewDiePie氏が、自分で作ったAIモデルを無料で公開した。\n## ポイント\n- モデル名はAjax-9Bで、AlibabaのQwen 3.5 9Bを土台に調整した。ライセンスはApache 2.0\n- 48GBのGPU向けのフル版のほか、5.8GBからの軽い版やMac向けの版も用意した\n- 作者側の発表では、GAIAのスコアが土台のモデル(OpenClaw内)の26.2から54.7に上がった。第三者による再現は未確認\n- 自ら開発する自己ホスト型のAIワークスペース「Odysseus」で使うことを想定している\n## 背景\n同氏は10月にAjaxを予告した際、開発中にOpenAIからアカウントを2度停止されたと語り、話題になっていた。\n## なぜ重要か\n- 個人の配信者でも、公開モデルを土台に実用的なAIを作って配れるようになっている\n## 今後の注目点\n- 第三者による性能の検証と、拒否を取り除いた設計への評価",
+"dsrc": [
+{
+"title": "PewDiePie Releases Open-Source AI Model Ajax After Year-Long Development - Xのトレンド",
+"url": "https://x.com/i/trending/2138880229154431456"
+},
+{
+"title": "PewDiePie's Ajax-9B model is available on Hugging Face - AI.info",
+"url": "https://ai.info/news/pewdiepie-ajax-9b-hugging-face"
+},
+{
+"title": "PewDiePie unveils uncensored Ajax AI model built to run on home PCs - Tom's Hardware",
+"url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/pewdiepie-unveils-uncensored-ajax-ai-model-built-to-run-on-home-pcs-creator-says-openai-banned-him-twice-while-making-it"
+}
+],
+"url": "https://x.com/i/trending/2138880229154431456",
+"source": "Xのトレンド",
+"handle": "Xのトレンド",
+"views": ""
+},
+{
+"id": "n1psludp",
+"kind": "news",
+"buzz": false,
+"cat": "model",
+"date": "2027-01-01",
+"added": "2027-01-02T09:30:14.000Z",
+"title": "米Apodex、研究向けの基盤モデル「Flash 1.0」を公開",
+"summary": "シリコンバレー発のApodexが、科学研究向けに一から学習した基盤モデル「Flash 1.0」をAPIで公開した。約2000億パラメーターのMoEで、料金は100万トークンあたり出力0.6ドル。",
+"ja": "",
+"detail": "## ひとことで\n研究の仕事を手伝うことに特化した新しい基盤モデルが、年明けとともにAPIで使えるようになった。\n## ポイント\n- 総パラメーターは約2000億で、1トークンを作るときに動くのは約70億のMoE方式\n- 生命科学、物理学、地球科学、数学にわたる数百万の実行できる研究環境で学習したとしている\n- 料金は100万トークンあたり入力0.15ドル、出力0.60ドルで、時間帯による割増はない\n- 公表されたベンチマークは強化学習前の旧版の値で、FrontierPhysicsは4.00%、Terminal-Bench 4.1は43.00%\n## 背景\nApodexはこれまで、深いリサーチ向けのエージェント「Apodex 1.x」を出してきた。9カ月で100人超の研究者・技術者を集め、GPUクラスターを組んで今回のモデルを学習したと説明している。\n## なぜ重要か\n- 文献の調査から仮説の検証、コードやデータの分析まで、研究の一連の作業を狙うモデルが安い料金で出てきた\n## 今後の注目点\n- 1月に公開予定の技術レポートと、正式版の第三者による評価",
+"dsrc": [
+{
+"title": "Apodex releases Flash 1.0 model for scientific research - AI.info",
+"url": "https://ai.info/news/apodex-flash-1-scientific-research-model"
+}
+],
+"url": "https://ai.info/news/apodex-flash-1-scientific-research-model",
+"source": "AI.info",
+"handle": "",
+"views": ""
+},
+{
+"id": "n1e7dhmf",
+"kind": "x",
+"buzz": true,
+"cat": "creative",
+"date": "2027-01-01",
+"added": "2027-01-02T09:30:12.000Z",
+"title": "xQc、年越し配信でGrok 5とゲーム制作 同時視聴70万人",
+"summary": "人気配信者xQcが年越しの配信でベータ版のGrok 5を使ってゲームを作り、同時視聴者が約70万人に達したため。AIでのゲーム作りが大人数に見られる娯楽になったと注目された。",
+"ja": "xQcが大みそかから元日にかけての配信で、ベータ版のGrok 5を使ってその場でゲームを作り、約70万人が同時に視聴した。本人はGrok 5の計算能力や速さ、音楽と絵のテーマを保てる点を評価した。",
+"detail": "## ひとことで\n人気配信者xQcが、年越しの配信でGrok 5を使ったゲーム作りを見せ、大勢の視聴者を集めた。\n## ポイント\n- 使ったのはSpaceXAIのGrok 5のベータ版\n- 同時視聴者は約70万人で、Twitchの統計サイトでは最高71万2055人と記録された\n- Grokに関わるLauren Tan氏も配信に加わった\n- xQcはXで、Grok 5の計算能力や仮想マシンの利用、速さ、音楽と絵の統一感を評価した\n## 背景\nxQcは12月上旬からAIでゲームを作る配信を続けており、ClaudeやCodexも使ってきた。12月13日の配信の同時視聴は約8万人だった。\n## なぜ重要か\n- AIによるゲーム制作が、娯楽として大人数に見られるコンテンツになってきた\n## 今後の注目点\n- AI各社が人気配信者との協力をモデルの宣伝にどう生かすか",
+"dsrc": [
+{
+"title": "xQc Draws 700K Viewers Building Games Live with Grok 5 on New Year's Eve - Xのトレンド",
+"url": "https://x.com/i/trending/2139054431102799908"
+},
+{
+"title": "xQc Nearly Hits 700K Viewers While Building Games With Grok 5 During New Year's Stream - NDTV Sports(KioskNews)",
+"url": "https://kiosknews.app/article/68c4f06525d937ae"
+}
+],
+"url": "https://x.com/i/trending/2139054431102799908",
+"source": "Xのトレンド",
+"handle": "Xのトレンド",
+"views": "同時視聴 約70万人"
+},
+{
+"id": "nc621ii",
+"kind": "news",
+"buzz": false,
+"cat": "research",
+"date": "2027-01-01",
+"added": "2027-01-02T09:30:11.000Z",
+"title": "AIの論文監査で乱数疑いが約750本 米保健省が調査",
+"summary": "AIを使った論文の一斉点検で、実データの代わりに乱数のような数値を載せた疑いのある論文が約750本見つかった。米保健福祉省は、NIHの資金を受けた研究の不正疑惑を調べている。",
+"ja": "",
+"detail": "## ひとことで\nAIで大量の論文を調べたところ、データのねつ造が疑われる論文が数百本見つかり、米政府も調査に動いている。\n## ポイント\n- 研究公正の企業BlacklightはClaudeを使い、乱数生成器の出力と一致する数値を含む論文を約500本特定した\n- 非営利のMetascience Observatoryも約400本を特定し、うち150本は重なる。合わせて約750本になる\n- 両団体が調べた研究物は合計で約900万件とされる\n- NIHのバッタチャリヤ所長は、不正が確かめられれば研究費の返還を求める考えを示した\n## 背景\nノーベル化学賞を受けたデイビッド・ベイカー氏は、指摘された論文について謝罪し、自分の研究室でもAIで追加の問題を見つけた。一方で、説明のためのシミュレーションで結論には影響しないと反論する研究者もいる。\n## なぜ重要か\n- AIが研究の不正を見つける道具として使われ始め、科学の検証が大規模に進む可能性がある\n- 誤検知もありうるため、人による確認が欠かせないという声も多い\n## 今後の注目点\n- 保健福祉省の調査の結果と、研究全体への不信をあおる材料にされないか",
+"dsrc": [
+{
+"title": "AI paper audits spur fraud debate as US health agency investigates - AI.info",
+"url": "https://ai.info/news/ai-scientific-paper-audits-fraud-debate"
+}
+],
+"url": "https://ai.info/news/ai-scientific-paper-audits-fraud-debate",
+"source": "AI.info",
+"handle": "",
+"views": ""
+},
+{
+"id": "n1dswm0w",
+"kind": "news",
+"buzz": false,
+"cat": "biz",
+"date": "2027-01-01",
+"added": "2027-01-02T09:30:10.000Z",
+"title": "Gemini 3.8 FlashのAPI料金が2倍に 導入価格が終了",
+"summary": "GoogleがGemini 3.8 FlashのAPI料金を1月1日から2倍にした。100万トークンあたり入力1.5ドル、出力7.5ドルで、導入価格の期限が切れた。",
+"ja": "",
+"detail": "## ひとことで\nGoogleの軽量モデルGemini 3.8 Flashの導入価格が12月末で終わり、API料金が倍になった。\n## ポイント\n- 標準の料金は100万トークンあたり、入力が0.75ドルから1.50ドル、出力が3.75ドルから7.50ドルになった\n- キャッシュ入力は0.075ドルから0.15ドル、キャッシュの保存は1時間0.50ドルから1.00ドルになった\n- バッチとFlexも倍になったが、標準料金の半額という関係は変わらない\n- Google Cloudの料金表では、Gemini 3.6 Flashと3.7 Flashも同じ日に引き上げとされている\n## 背景\nGoogleは9月にモデルを出した時点で、導入価格は2026年12月31日までと告知していた。\n## なぜ重要か\n- 安さで選ばれてきた軽量モデルの費用が上がり、ほかの低価格モデルとの比べ直しが起きそう\n## 今後の注目点\n- 競合各社の軽量モデルの価格と、Googleの次のFlashモデルの料金",
+"dsrc": [
+{
+"title": "Google doubles Gemini 3.8 Flash API prices as introductory rates end - TS2",
+"url": "https://ts2.tech/en/google-doubles-gemini-3-8-flash-api-prices-as-introductory-rates-end"
+},
+{
+"title": "生成AIニュース 昨日【2027年1月1日(金)】のAI公式発表を3分でチェック",
+"url": "https://tech-noisy.com/2027/01/02/ai-daily-news-2027-01-01"
+}
+],
+"url": "https://ts2.tech/en/google-doubles-gemini-3-8-flash-api-prices-as-introductory-rates-end",
+"source": "TS2 Tech",
+"handle": "",
+"views": ""
+},
+{
+"id": "n1qxm4li",
+"kind": "news",
+"buzz": false,
+"cat": "research",
+"date": "2027-01-01",
+"added": "2027-01-02T09:30:08.000Z",
+"title": "MIT、AIで超電導材料の欠陥配置を設計 電流密度向上",
+"summary": "MITのチームが強化学習とシミュレーションを組み合わせ、超電導薄膜に入れる微小な欠陥の配置をAIに探させた。流せる電流の上限が欠陥のない場合より約50%高まり、核融合炉の磁石などへの応用を見込む。",
+"ja": "",
+"detail": "## ひとことで\nAIに材料の「傷」の入れ方を考えさせ、超電導体により大きな電流を流せるようにする研究が発表された。\n## ポイント\n- 強化学習のエージェントが欠陥を足したり動かしたりしながら、臨界電流密度が上がる配置を探した\n- シミュレーションの結果を予測する別のモデルも使い、探索を速めた\n- 欠陥のない材料より臨界電流密度が約50%高く、ランダムな配置と比べると最大15倍になった\n- 論文は12月31日付で学術誌Newtonに掲載された\n## 背景\n超電導体に流せる電流を増やせれば、核融合炉や粒子加速器、医療用の画像装置の磁石を小さく安くできる。成果はシミュレーション上のもので、実験での確認はこれから。\n## なぜ重要か\n- 試行錯誤に頼ってきた材料の設計を、AIで効率よく進められる例になる\n## 今後の注目点\n- 実際の材料で同じ効果が出るか、製造の工程に組み込めるか",
+"dsrc": [
+{
+"title": "MIT team uses AI to model defects in fusion-magnet materials - AI.info",
+"url": "https://ai.info/news/mit-ai-defect-design-superconducting-fusion-magnets"
+}
+],
+"url": "https://ai.info/news/mit-ai-defect-design-superconducting-fusion-magnets",
+"source": "AI.info",
+"handle": "",
+"views": ""
+},
+{
+"id": "n5e7o4y",
+"kind": "news",
+"buzz": false,
+"cat": "creative",
+"date": "2027-01-01",
+"added": "2027-01-02T09:30:07.000Z",
+"title": "動画AIの物理表現を追加学習なしで改善 CMUが新手法",
+"summary": "カーネギーメロン大学のチームが、動画生成の途中でLLMがコードを書いて内部の状態を直す手法「LSP」を発表した。MiniMax-H3の物理再現のスコアが39.8%から64.9%に上がったという。",
+"ja": "",
+"detail": "## ひとことで\n動画生成AIが苦手な「物理的に正しい動き」を、モデルを作り直さずに良くする方法が示された。\n## ポイント\n- 動画モデルの重みは固定したまま、LLMが生成途中の潜在状態を読み書きするプログラムを書く\n- LLMはできあがった映像を見てコードを直し、最大5回まで試す\n- 評価法Physics-IQ Verifiedで、MiniMax-H3単体の39.8%が、LLMのAstra 6.3と組み合わせると64.9%になった\n- 課題は、物理実験の静止画1枚と説明文から、続く5秒間の映像を作るもの\n## 背景\n研究の発表は12月29日で、論文の全文は近日公開の予定。スコアは実写の映像との一致度を表すもので、「正しく再現できた割合」ではない。\n## なぜ重要か\n- 既存の動画モデルに後から手を加えて質を上げられれば、映像制作などに広く使える\n## 今後の注目点\n- 論文の公開と追試、計算量をそろえた比較でも効果が残るか",
+"dsrc": [
+{
+"title": "動画生成AIの不自然な動きを追加学習なしで改善、物理スコアが39.8%から64.9%に - XenoSpectrum",
+"url": "https://xenospectrum.com/latent-space-programming-video-physics"
+}
+],
+"url": "https://xenospectrum.com/latent-space-programming-video-physics",
+"source": "XenoSpectrum",
+"handle": "",
+"views": ""
+},
+{
+"id": "n1ultoj6",
+"kind": "news",
+"buzz": false,
+"cat": "biz",
+"date": "2027-01-01",
+"added": "2027-01-02T09:30:06.000Z",
+"title": "ファーウェイ、DeepSeekをカード1枚で毎秒5000トークン超",
+"summary": "ファーウェイは、AIチップAtlas 650EでDeepSeek-V4.1-Flashを動かし、128Kの文脈でカード1枚あたり毎秒5000トークン超の生成速度を出したと発表した。実験段階の結果だ。",
+"ja": "",
+"detail": "## ひとことで\n中国ファーウェイが、自社のAIチップでDeepSeekの最新モデルを速く動かせたと数字で示した。\n## ポイント\n- 128K入力・1K出力の条件で、カード1枚あたり毎秒5078トークンの生成速度を記録した\n- 出力1トークンあたりの平均時間は8.1ミリ秒で、サーバー2台・16枚のカードを使った\n- 前の版のソフトと比べ、生成の性能は61.7%、全体の処理性能は44.6%上がったとしている\n- 8枚のサーバー1台でも、最大100万トークンの文脈でモデル全体を動かせるという\n## 背景\n中国のAI企業の間ではファーウェイ製チップの利用が広がっている。今回の数値はファーウェイ自身の発表で、第三者による検証は確認されていない。試験は模擬的な負荷の条件で行われた。\n## なぜ重要か\n- 中国製のチップで最先端のモデルを実用的な速さで動かせるかは、米中のAI競争の行方に関わる\n## 今後の注目点\n- 検証用の環境の公開と、改良がvLLM-Ascendの本体に取り込まれるか",
+"dsrc": [
+{
+"title": "Huawei reports 5,000 tokens/s per-card decode in DeepSeek test - AI.info",
+"url": "https://ai.info/news/huawei-atlas-650e-deepseek-decode-test"
+}
+],
+"url": "https://ai.info/news/huawei-atlas-650e-deepseek-decode-test",
+"source": "AI.info",
+"handle": "",
+"views": ""
+},
+{
+"id": "n1t2kf8f",
+"kind": "x",
+"buzz": true,
+"cat": "creative",
+"date": "2027-01-01",
+"added": "2027-01-02T09:30:05.000Z",
+"title": "東京の年越しに「ゴジラ花火」 AI生成の動画が再び拡散",
+"summary": "東京の年越しの花火にゴジラが現れたように見える動画が世界で広がったため。実際は1年前にAIで作られた映像で、今回の年越し行事とは関係がない。",
+"ja": "日本が花火とAIで作られたゴジラの映像とともに2027年を迎えた、という話題。水面の上に花火でゴジラの姿が描かれたように見える動画が、東京の年越しの様子として共有された。",
+"detail": "## ひとことで\n東京の年越しの花火でゴジラが現れたかのような動画が広がったが、AIで作られた古い映像だった。\n## ポイント\n- 動画は、水面の上に花火でゴジラの形が浮かび、背後に街並みが見えるもの\n- もとはTikTokの利用者がAIで作った映像で、2025年12月30日にはすでに出回っていた\n- 2026年1月にも、事実確認の記事が本物ではないと指摘していた\n- TikTokで数百万回再生されたとされ、Xでも年越しの話題としてトレンドになった\n## 背景\n実際の東京の年越し行事「TOKYO NEW YEAR'S EVE '26/27」はお台場で予定されていたが、悪天候の予報で会場の催しは中止になり、花火などは観客なしで行われて配信された。\n## なぜ重要か\n- 行事のたびにAI映像が本物として出回る状況が続き、見分け方への関心が高まっている\n## 今後の注目点\n- SNS各社がAI生成の表示をどこまで徹底できるか",
+"dsrc": [
+{
+"title": "Japan Rings in 2027 with Stunning Fireworks and AI-Generated Godzilla - Xのトレンド",
+"url": "https://x.com/i/trending/2138658493548646425"
+},
+{
+"title": "Espectáculo de Godzilla en Japón: ¿el video de Año Nuevo 2027 es falso? - Almanaque",
+"url": "https://almanaquerevista.com/entretenimiento/espectaculo-de-godzilla-en-japon"
+},
+{
+"title": "Godzilla protagoniza el espectáculo de Año Nuevo 2027 en Tokio - SDP Noticias",
+"url": "https://www.sdpnoticias.com/sorprendente/godzilla-protagoniza-el-espectaculo-de-ano-nuevo-2027-en-tokio"
+}
+],
+"url": "https://x.com/i/trending/2138658493548646425",
+"source": "Xのトレンド",
+"handle": "Xのトレンド",
+"views": "TikTokで数百万回再生"
+},
+{
+"id": "ndeoifs",
+"kind": "x",
+"buzz": false,
+"cat": "research",
+"date": "2027-01-01",
+"added": "2027-01-02T09:30:04.000Z",
+"title": "Neuralink共同創業者、埋め込みの参加者は30人超と報告",
+"summary": "Neuralinkの共同創業者DJ Seo氏が新年の手紙をXに投稿し、脳に埋め込む装置の参加者が最初の手術から3年で30人を超えたと明かした。2027年は開発が大きく加速すると述べた。",
+"ja": "最初の手術から3年で、参加者は1人から30人超に増えた。参加者は考えるだけでパソコンやロボットアームを動かし、ALSの人の中には再び話せるようになった人もいる。12月には承認に向けた重要な試験で最初の埋め込みを行ったという内容。",
+"detail": "## ひとことで\n脳とコンピューターをつなぐNeuralinkの装置を使う人が30人を超えたと、共同創業者が明かした。\n## ポイント\n- 最初の手術から3年で、参加者は1人から30人超になった。9月時点ではマスク氏が21人と話していた\n- 参加者は考えるだけでパソコンやロボットアームを操作し、ALSで話せなくなった人が再び話せた例もある\n- 承認に向けた重要な試験「LINK」の最初の埋め込みを12月に行った\n- 病理と化学分析の研究室を社内に作り、結果が出るまでを数日から数時間に縮めた\n## 背景\n手紙では正確な人数や試験の場所、新しい安全性のデータは示されていない。未発表の取り組みもあり、2027年は開発が大きく加速するとしている。\n## なぜ重要か\n- 脳の信号で機器を操る技術が、試験の段階から実用に近づきつつある\n## 今後の注目点\n- LINK試験の進み具合と、安全性のデータの公表",
+"dsrc": [
+{
+"title": "DJ Seo on X(新年の手紙)",
+"url": "https://x.com/djseo/status/2139012168167096805"
+},
+{
+"title": "DJ Seo Says Neuralink Has 30+ Participants, New Labs for 2027 - Tesla North",
+"url": "https://teslanorth.com/2027/01/01/dj-seo-neuralink-30-participants-labs-2027"
+}
+],
+"url": "https://x.com/djseo/status/2139012168167096805",
+"source": "DJ Seo",
+"handle": "@djseo",
+"views": ""
+},
+{
+"id": "n1poiyg5",
+"kind": "news",
+"buzz": false,
+"cat": "jp",
+"date": "2027-01-01",
+"added": "2027-01-02T09:30:03.000Z",
+"title": "ソフトバンク宮川社長、年頭所感でAIの社会実装を強調",
+"summary": "ソフトバンクの宮川潤一社長が年頭所感を公表した。2026年をAIエージェントが仕事を担い始めた年と振り返り、AI-RANの商用化やMWCへの初出展などで世界展開を本格化させる方針を示した。",
+"ja": "",
+"detail": "## ひとことで\nソフトバンクのトップが新年のあいさつで、AIを全事業に広げ、海外展開を強める考えを示した。\n## ポイント\n- 2026年は、AIエージェントが自律的に動き、仕事の一部を担い始めた年だったと振り返った\n- 通信とAIを組み合わせる「AI-RAN」は、商用化に向けて順調に進んでいるとした\n- AIデータセンター向けのソフト「Infrinia AI Cloud OS」を開発したことにも触れた\n- 3月のMWC Barcelonaに初めて出展し、海外の通信会社がAI基盤を持つのを支援する\n## 背景\n国が進める国産のマルチモーダル基盤モデルの開発に、株主の1社として関わるとした。AIでサイバー攻撃が高度になっているとして、防御の強化にも取り組む。\n## なぜ重要か\n- 国内の通信大手がAIを成長の柱に据え、通信網そのものをAIの基盤に変えようとしている\n## 今後の注目点\n- AI-RANの商用化の時期と、MWCでの発表内容",
+"dsrc": [
+{
+"title": "年頭所感2027:ソフトバンク 宮川 潤一 - ケータイ Watch",
+"url": "https://k-tai.watch.impress.co.jp/docs/news/2168673.html"
+}
+],
+"url": "https://k-tai.watch.impress.co.jp/docs/news/2168673.html",
+"source": "ケータイ Watch",
+"handle": "",
+"views": ""
+},
+{
+"id": "n1u2d2c1",
+"kind": "x",
+"buzz": false,
+"cat": "creative",
+"date": "2027-01-01",
+"added": "2027-01-02T09:30:02.000Z",
+"title": "Grok 5が3Dエンジンから自作 60fpsのシーン10本",
+"summary": "テツメモ氏が、Lauren Tan氏がGrok 5で作った3Dシーン10本を紹介した。描画エンジンもシーンごとにGrok 5が書き、外部ライブラリなしで60fps以上で動くという。",
+"ja": "",
+"detail": "## ひとことで\nGrok 5が、ライブラリに頼らず3D描画の仕組みから書き上げたシーンが日本語で紹介された。\n## ポイント\n- 紹介されたのは、Lauren Tan氏(@poteto)がGrok 5で作った3Dシーン10本\n- 嵐の灯台、ガラスの温室、マンタのいるサンゴ礁、軌道上の工場などがある\n- すべてリアルタイムで描かれ、60fps以上で動くとしている\n- 中身はJavaScriptとシェーダーのコードだけで、3Dのライブラリを使っていない\n## 背景\nGrok 5はSpaceXAIが大みそかにベータ版を公開したモデルで、ゲームや3D空間を作る例が次々に投稿されている。\n## なぜ重要か\n- AIが描画の土台から書けるなら、小さなチームでも凝った3D表現を作りやすくなる\n## 今後の注目点\n- 一般に公開された後、ほかの利用者も同じような結果を再現できるか",
+"dsrc": [
+{
+"title": "テツメモ on X(Grok 5の3Dシーン紹介)",
+"url": "https://x.com/tetumemo/status/2138982035448533276"
+}
+],
+"url": "https://x.com/tetumemo/status/2138982035448533276",
+"source": "テツメモ｜AI図解×検証｜Newsletter",
+"handle": "@tetumemo",
+"views": ""
+},
+{
+"id": "nsg3rjx",
+"kind": "x",
+"buzz": false,
+"cat": "creative",
+"date": "2027-01-01",
+"added": "2027-01-02T09:30:01.000Z",
+"title": "AI FUSION FES、PixVerseと正月のAI動画企画を開始",
+"summary": "AIアートと動画・音楽のイベント「AI FUSION FES」が、動画生成AIのPixVerseと組んだ「お正月編」を元日に始めた。15秒からの映像で年賀状を作ろうと呼びかけている。",
+"ja": "",
+"detail": "## ひとことで\nAIクリエイター向けのイベントが、AI動画で作る年賀状の企画を新年の始まりに合わせて始めた。\n## ポイント\n- 企画名は「AI FUSION PRESENT お正月編」で、動画生成AIのPixVerseと組んだ\n- 「今年の年賀状は、15秒からの映画で」と呼びかけ、新年のあいさつ動画を募っている\n- 参加特典として先着100人にクレジットを配るとしている(額は投稿では10,000とされるが、詳しい条件は未確認)\n- クリスマス編に続く企画で、お正月編からの初参加も歓迎としている\n## 背景\n投稿は日本時間の元日0時ちょうどに出された。応募の締め切りや審査の方法は未確認。\n## なぜ重要か\n- 年賀状のような季節の習慣にも、動画生成AIを使った楽しみ方が広がっている\n## 今後の注目点\n- 集まる作品の数や内容",
+"dsrc": [
+{
+"title": "AI FUSION FES on X(お正月編の告知)",
+"url": "https://x.com/ai_fusion_fes/status/2138651427790848026"
+}
+],
+"url": "https://x.com/ai_fusion_fes/status/2138651427790848026",
+"source": "AI FUSION FES - AI Art × AI Video × AI Music",
+"handle": "@ai_fusion_fes",
 "views": ""
 },
 {
@@ -471,6 +881,58 @@
 "url": "https://ai.watch.impress.co.jp/docs/news/2167641.html",
 "source": "AI Watch",
 "handle": "",
+"views": ""
+},
+{
+"id": "n1nt1m58",
+"kind": "x",
+"buzz": true,
+"cat": "model",
+"date": "2026-12-31",
+"added": "2027-01-02T09:30:13.000Z",
+"title": "未公開のGemini 4 Neon 2、Linuxの未修正バグを発見",
+"summary": "未公開のGoogleの新モデルが、Linuxカーネルのコード審査の試験で見落とされていたデッドロックを見つけたと報じられたため。次期モデルの実力を示す例として注目された。",
+"ja": "オープンソースのコード審査システムSashikoと組み合わせた試験で、gemini-4-neon-2-highと表示されたモデルがLinuxカーネルの変更14件を審査し、Intelの音声ドライバーにある未修正のデッドロックを指摘した。",
+"detail": "## ひとことで\n未発表のGemini 4 Neon 2とみられるモデルが、Linuxの実際の不具合を見つけたことが分かり話題になった。\n## ポイント\n- 試験はLinuxカーネルへの変更を自動で審査するオープンソースのSashikoで行われた\n- モデルの名前は「gemini-4-neon-2-high」と表示され、仕様を検証するTLA+やTLCと組み合わされた\n- 変更14件を伏せた状態で審査し、IntelのCATPT音声ドライバーで、タイミング次第で起きるデッドロックを指摘した\n- この問題は最新の開発版でも直っていないとされる。既知の問題があった10件では、元の問題を見つけたのは4件だった\n## 背景\nGemini 4 Neon 2は公開前から存在がうわさされてきた。報道の時点でGoogleのコメントはなく、この問題にCVE番号は付いていない。\n## なぜ重要か\n- AIが大規模なソフトウェアの見つけにくい不具合を探す役割を担い始めている\n## 今後の注目点\n- Gemini 4 Neon 2の正式な公開時期と、指摘がカーネル側でどう扱われるか",
+"dsrc": [
+{
+"title": "Google's Unreleased Gemini 4 Neon 2 Catches Linux Kernel Bugs in Blind Test - Xのトレンド",
+"url": "https://x.com/i/trending/2138582060272943459"
+},
+{
+"title": "Google's Unreleased Gemini 4 Neon 2 AI Discovers Unfixed Linux Kernel Deadlock - Cyber Security News",
+"url": "https://cybersecuritynews.com/gemini-4-neon-2"
+}
+],
+"url": "https://x.com/i/trending/2138582060272943459",
+"source": "Xのトレンド",
+"handle": "Xのトレンド",
+"views": ""
+},
+{
+"id": "n9ac3ov",
+"kind": "x",
+"buzz": false,
+"cat": "model",
+"date": "2026-12-31",
+"added": "2027-01-02T09:30:09.000Z",
+"title": "Gemini 4 Neonが軽いモデルにすり替わる? 開発者が指摘",
+"summary": "開発者のSuhail氏が、Gemini 4 Neonの呼び出しが知らせなく軽量モデルに切り替わっているようだと指摘した。公式な確認はなく、Googleのキルパトリック氏が調べると返信した。",
+"ja": "Gemini 4 Neonを呼び出しているのに、知らせなく軽量なモデルに切り替えられているのではないか、と問題を提起する内容。ほかの開発者からも似た指摘が出ており、Google側が調べると応じた。",
+"detail": "## ひとことで\nGoogleのGemini 4 Neonで、知らないうちに軽いモデルに回されているのではという疑いが開発者から出た。\n## ポイント\n- Suhail氏が、Gemini 4 Neonの呼び出しが通知なしに軽量モデルへ切り替わっているようだと投稿した\n- ほかの開発者からも同じような指摘が出ている\n- Googleからの公式な確認はまだない\n- Googleのローガン・キルパトリック氏が、調べると返信した\n## 背景\nGemini 4 NeonはGoogleの上位モデルの1つで、Artificial Analysisの総合指標では59点とされている。\n## なぜ重要か\n- 上位モデルにお金を払う開発者にとって、実際にどのモデルが答えているかは品質と料金に直結する\n## 今後の注目点\n- Googleの調査の結果と説明",
+"dsrc": [
+{
+"title": "Suhail on X",
+"url": "https://x.com/Suhail/status/2138604859645374620"
+},
+{
+"title": "Anthropic が Claude のプライバシー事案を謝罪など、1/2 の AI ニュース - Qiita",
+"url": "https://qiita.com/xdaily/items/b370628b3aee4f9e0d80"
+}
+],
+"url": "https://x.com/Suhail/status/2138604859645374620",
+"source": "Suhail",
+"handle": "@Suhail",
 "views": ""
 },
 {
